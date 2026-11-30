@@ -175,6 +175,155 @@
             "url": "https://calhoun.nps.edu/bitstream/handle/10945/5346/10Jun_Smith_Justin.pdf?sequence=1"
           }
         ]
+      },
+      {
+        "id": "SD-E008",
+        "livello": "confermato",
+        "titolo": "Montreux e i limiti al rinforzo della flotta russa",
+        "motivazione": "Delanoë ricostruisce le funzioni della flotta russa nei primi mesi dell’invasione. Nel febbraio 2022 Ankara riconobbe lo stato di guerra e applicò l’articolo 19 della Convenzione di Montreux. Il regime limita il transito delle navi da guerra dei belligeranti e prevede un’eccezione per il rientro alla propria base.",
+        "fonti": [
+          {
+            "nome": "Igor Delanoë, FPRI — Russia’s Black Sea Fleet in the “Special Military Operation” in Ukraine",
+            "url": "https://www.fpri.org/article/2024/02/russias-black-sea-fleet-in-the-special-military-operation-in-ukraine/",
+            "data": "2024-02-07"
+          },
+          {
+            "nome": "Convenzione di Montreux sul regime degli stretti, art. 19",
+            "url": "https://cdn.turdef.com/files/articles/1348/v1680275680/1936_Montreux_Convention_Regarding_the_Regime_of_the_Straits_63eaffc902.pdf",
+            "data": "1936-07-20"
+          },
+          {
+            "nome": "Thomas de Waal, Carnegie Europe — Managing Montreux",
+            "url": "https://carnegieendowment.org/research/2026/07/managing-montreux-turkey-and-the-russia-ukraine-war-in-the-black-sea",
+            "data": "2026-07-01"
+          }
+        ]
+      },
+      {
+        "id": "SD-E009",
+        "livello": "confermato",
+        "titolo": "Moskva, arretramento della flotta e abbandono dell’Isola dei Serpenti",
+        "motivazione": "Sutton attribuisce l’affondamento del Moskva ai Neptune e ricostruisce l’arretramento delle unità russe. USNI News documenta la disponibilità in giugno degli Harpoon danesi. Il Centre for Information Resilience ricostruisce la pressione militare sull’Isola dei Serpenti e il successivo ritiro russo. Il peso relativo dei singoli fattori nella decisione di ritirarsi resta incerto.",
+        "fonti": [
+          {
+            "nome": "H. I. Sutton, RUSI — Uncrewed Platforms Have Been Critical to Ukraine’s Success in the Black Sea",
+            "url": "https://www.rusi.org/explore-our-research/publications/commentary/uncrewed-platforms-have-been-critical-ukraines-success-black-sea",
+            "data": "2024-08-20"
+          },
+          {
+            "nome": "USNI News — U.S. Sending Vehicle-Mounted Harpoon Launchers for Ukraine Coastal Defense",
+            "url": "https://news.usni.org/2022/06/15/u-s-sending-vehicle-mounted-harpoon-launchers-for-ukraine-coastal-defense",
+            "data": "2022-06-15"
+          },
+          {
+            "nome": "Centre for Information Resilience — Indagine sull’Isola dei Serpenti",
+            "url": "https://www.info-res.org/app/uploads/2024/11/INV48-Snake-Island-.pdf"
+          }
+        ]
+      },
+      {
+        "id": "SD-E010",
+        "livello": "confermato",
+        "titolo": "Interdizione nel Mar Nero nord-occidentale e accordo sul grano",
+        "motivazione": "Sutton e Delanoë documentano la restrizione delle operazioni di superficie russe in parte del Mar Nero nord-occidentale e la prosecuzione dei lanci contro obiettivi terrestri. L’ONU documenta l’accordo del luglio 2022, mediato da ONU e Turchia, e il passaggio concordato per determinate merci da tre porti ucraini.",
+        "fonti": [
+          {
+            "nome": "H. I. Sutton, RUSI — Uncrewed Platforms Have Been Critical to Ukraine’s Success in the Black Sea",
+            "url": "https://www.rusi.org/explore-our-research/publications/commentary/uncrewed-platforms-have-been-critical-ukraines-success-black-sea",
+            "data": "2024-08-20"
+          },
+          {
+            "nome": "Igor Delanoë, FPRI — Russia’s Black Sea Fleet in the “Special Military Operation” in Ukraine",
+            "url": "https://www.fpri.org/article/2024/02/russias-black-sea-fleet-in-the-special-military-operation-in-ukraine/",
+            "data": "2024-02-07"
+          },
+          {
+            "nome": "ONU — Operational Update from the Office of the UN Coordinator for the Black Sea Grain Initiative",
+            "url": "https://www.ungeneva.org/en/news-media/press-release/2023/07/operational-update-office-un-coordinator-black-sea-grain",
+            "data": "2023-07-15"
+          }
+        ]
+      },
+      {
+        "id": "SD-E011",
+        "livello": "confermato",
+        "titolo": "Estensione della pressione in Crimea e trasferimento di unità navali",
+        "motivazione": "Sutton ricostruisce l’impiego pubblico degli USV a Sebastopoli nell’ottobre 2022 e il ruolo degli attacchi missilistici nella campagna contro le forze navali russe. Il rapporto statunitense del terzo trimestre 2024 documenta il trasferimento verso Novorossijsk e altri porti orientali. Reuters riporta l’attribuzione del trasferimento agli attacchi ucraini da parte di un funzionario russo.",
+        "fonti": [
+          {
+            "nome": "H. I. Sutton, RUSI — Uncrewed Platforms Have Been Critical to Ukraine’s Success in the Black Sea",
+            "url": "https://www.rusi.org/explore-our-research/publications/commentary/uncrewed-platforms-have-been-critical-ukraines-success-black-sea",
+            "data": "2024-08-20"
+          },
+          {
+            "nome": "Lead Inspector General — Operation Atlantic Resolve, Quarterly Report to Congress, 1 luglio–30 settembre 2024, «UAF Pushes Russia’s Black Sea Fleet out of Crimea»",
+            "url": "https://media.defense.gov/2024/Nov/13/2003583230/-1/-1/1/OAR_Q4_SEP2024_FINAL_508.PDF",
+            "data": "2024-11-13"
+          },
+          {
+            "nome": "Reuters — Ukraine attacks forced Black Sea Fleet to move warships from Sevastopol, Russian official says",
+            "url": "https://www.reuters.com/world/europe/ukraine-attacks-forced-black-sea-fleet-move-warships-sevastopol-russian-official-2024-10-20/",
+            "data": "2024-10-20"
+          }
+        ]
+      },
+      {
+        "id": "SD-E012",
+        "livello": "confermato",
+        "titolo": "La valutazione DIA sulle capacità della Flotta del Mar Nero",
+        "motivazione": "Il rapporto al Congresso riporta la valutazione della Defense Intelligence Agency per luglio–settembre 2024. La flotta russa risultava incapace di condurre assalti anfibi e attacchi ravvicinati a causa della pressione ucraina. I lanci di missili da crociera contro obiettivi terrestri restavano il suo ruolo principale. La valutazione riguarda le capacità della flotta nel periodo osservato.",
+        "fonti": [
+          {
+            "nome": "Lead Inspector General — Operation Atlantic Resolve, Quarterly Report to Congress, 1 luglio–30 settembre 2024, «UAF Pushes Russia’s Black Sea Fleet out of Crimea»",
+            "url": "https://media.defense.gov/2024/Nov/13/2003583230/-1/-1/1/OAR_Q4_SEP2024_FINAL_508.PDF",
+            "data": "2024-11-13"
+          }
+        ]
+      },
+      {
+        "id": "SD-E013",
+        "livello": "confermato",
+        "titolo": "Il corridoio commerciale ucraino, i volumi e l’assicurazione",
+        "motivazione": "L’annuncio ucraino dell’agosto 2023 seguì il ritiro russo dall’accordo sul grano. Nel gennaio 2026 il ministero ucraino riportò 168,9 milioni di tonnellate di merci, di cui 100 milioni di cereali, nella propria serie cumulata da settembre 2023. Marsh documenta la copertura assicurativa Unity e la sua estensione nel 2024. I volumi sono quelli dichiarati dal ministero.",
+        "fonti": [
+          {
+            "nome": "Amministrazione marittima ucraina — Temporary corridors for merchant ships sailing to/from Ukrainian ports have been announced",
+            "url": "https://marad.gov.ua/en/news/temporary-corridors-merchant-ships-sailing-ukrainian-ports-have-been-announced",
+            "data": "2023-08-17"
+          },
+          {
+            "nome": "Governo ucraino — Some 100 million tonnes of grain transported via Ukrainian maritime corridor",
+            "url": "https://www.kmu.gov.ua/en/news/ukrainskym-morskym-korydorom-perevezeno-100-milioniv-tonn-zerna-oleksii-kuleba",
+            "data": "2026-01-23"
+          },
+          {
+            "nome": "Marsh — Unity insurance facility expanded to cover all shipping to and from Ukrainian ports",
+            "url": "https://www.marsh.com/en/corp/about/news/unity-insurance-facility-expanded-to-cover-all-shipping-to-and-from-Ukrainian-ports.html"
+          }
+        ]
+      },
+      {
+        "id": "SD-E014",
+        "livello": "confermato",
+        "titolo": "Contrazione dei flussi commerciali ucraini e russi nel 2026",
+        "motivazione": "La Commissione europea registra circa 3,5 milioni di tonnellate nell’ottobre 2025 e 0,2 milioni nell’ottobre 2026 per cereali, semi oleosi e prodotti collegati dal corridoio marittimo ucraino. OSW stima circa 310.000 barili giornalieri di greggio russo dai porti del Mar Nero nell’agosto 2026, quasi 600.000 in meno rispetto a giugno. Le due fonti misurano merci, unità e intervalli differenti. I volumi documentano le contrazioni, mentre il peso delle singole cause resta indeterminato.",
+        "fonti": [
+          {
+            "nome": "Commissione europea, DG MOVE — Solidarity Lanes, ottobre 2025",
+            "url": "https://transport.ec.europa.eu/news-events/news/solidarity-lanes-latest-figures-october-2025-2025-12-03_en",
+            "data": "2025-12-03"
+          },
+          {
+            "nome": "Commissione europea, DG MOVE — Solidarity Lanes, ottobre 2026",
+            "url": "https://transport.ec.europa.eu/news-events/news/solidarity-lanes-latest-figures-october-2026-2026-11-19_en",
+            "data": "2026-11-19"
+          },
+          {
+            "nome": "Iwona Wiśniewska e Filip Rudnik, OSW — Ukraine’s Black Sea attacks take a toll on Russia’s economy",
+            "url": "https://www.osw.waw.pl/en/publikacje/analizy/2026-09-14/ataki-ukrainskie-na-morzu-czarnym-uderzaja-w-rosyjska-gospodarke",
+            "data": "2026-09-14"
+          }
+        ]
       }
     ]
   }
