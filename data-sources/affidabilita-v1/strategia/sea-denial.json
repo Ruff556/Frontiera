@@ -1,0 +1,181 @@
+{
+  "versione": 1,
+  "dataset": "sea-denial",
+  "ambiti": {
+    "contenuti/analisi/sea-denial.md": [
+      {
+        "id": "SD-E001",
+        "livello": "confermato",
+        "titolo": "Dalla sproporzione iniziale al trasferimento di unità russe",
+        "motivazione": "Delanoë documenta la sproporzione iniziale e il mutamento della postura navale russa. Sutton ricostruisce le prime restrizioni alle operazioni russe nel 2022. Nel 2024 Reuters riporta il riconoscimento del trasferimento di navi da Sebastopoli da parte di un funzionario russo, insieme alle dichiarazioni ucraine sullo spostamento verso Novorossijsk. L’indicatore riguarda il trasferimento di una parte della flotta.",
+        "fonti": [
+          {
+            "nome": "Igor Delanoë, FPRI — Russia’s Black Sea Fleet in the “Special Military Operation” in Ukraine",
+            "url": "https://www.fpri.org/article/2024/02/russias-black-sea-fleet-in-the-special-military-operation-in-ukraine/",
+            "data": "2024-02-07"
+          },
+          {
+            "nome": "H. I. Sutton, RUSI — Uncrewed Platforms Have Been Critical to Ukraine’s Success in the Black Sea",
+            "url": "https://www.rusi.org/explore-our-research/publications/commentary/uncrewed-platforms-have-been-critical-ukraines-success-black-sea",
+            "data": "2024-08-20"
+          },
+          {
+            "nome": "Reuters — Ukraine attacks forced Black Sea Fleet to move warships from Sevastopol, Russian official says",
+            "url": "https://www.reuters.com/world/europe/ukraine-attacks-forced-black-sea-fleet-move-warships-sevastopol-russian-official-2024-10-20/",
+            "data": "2024-10-20"
+          }
+        ]
+      },
+      {
+        "id": "SD-E002",
+        "livello": "plausibile",
+        "titolo": "Il sea denial e le dimensioni del caso ucraino",
+        "motivazione": "La dottrina marittima britannica definisce l’interdizione in funzione della possibilità di ostacolare l’uso del mare da parte dell’avversario. Corbett discute i modi di contestare il controllo marittimo. Delanoë e Sutton documentano il mutamento della postura russa e l’evoluzione delle capacità ucraine. Durata, estensione geografica e diversificazione sono le dimensioni con cui l’articolo interpreta questa evoluzione.",
+        "fonti": [
+          {
+            "nome": "UK Ministry of Defence — UK Maritime Power, JDP 0-10, cap. 3, §§ 3.31–3.35",
+            "url": "https://assets.publishing.service.gov.uk/media/697c9848edc921ef1a24524a/JDP_0_10_UK_Maritime_Power_WEB.pdf"
+          },
+          {
+            "nome": "Julian S. Corbett — Some Principles of Maritime Strategy, parti II e III",
+            "url": "https://classic-literature.net/julian-stafford-corbett-1854-1922/some-principles-of-maritime-strategy/"
+          },
+          {
+            "nome": "Igor Delanoë, FPRI — Russia’s Black Sea Fleet in the “Special Military Operation” in Ukraine",
+            "url": "https://www.fpri.org/article/2024/02/russias-black-sea-fleet-in-the-special-military-operation-in-ukraine/",
+            "data": "2024-02-07"
+          },
+          {
+            "nome": "H. I. Sutton, RUSI — Uncrewed Platforms Have Been Critical to Ukraine’s Success in the Black Sea",
+            "url": "https://www.rusi.org/explore-our-research/publications/commentary/uncrewed-platforms-have-been-critical-ukraines-success-black-sea",
+            "data": "2024-08-20"
+          }
+        ]
+      },
+      {
+        "id": "SD-E003",
+        "livello": "confermato",
+        "titolo": "Wonsan, ritardo dello sbarco e rifornimento aereo",
+        "motivazione": "La storia navale britannica e il rapporto del Comando ONU documentano il ritardo rispetto al 20 ottobre 1950, con riferimenti al 25 e al 26 ottobre per l’arrivo e lo sbarco. Cagle e Manson documentano dodici giorni di rifornimento aereo per l’aviazione dei Marines a fronte dei tre previsti. Lo scarto nel calendario dello sbarco e la durata del rifornimento aereo misurano due effetti distinti.",
+        "fonti": [
+          {
+            "nome": "Royal Navy, Naval Staff History — British Commonwealth Naval Operations, Korea 1950–53, cap. 4, pp. 82–84",
+            "url": "https://sccd.royalnavy.mod.uk/-/media/rnweb/locations-and-operations/navy-historical-branch/pdfs/naval-staff-history-british-commonwealth-naval-operations-korea/naval-staff-history---british-commonwealth-naval-operations-korea-1950-53---low-resolution.pdf?rev=bdb6ffd980b14321a24cf789a978ccff"
+          },
+          {
+            "nome": "Malcolm W. Cagle e Frank A. Manson — The Sea War in Korea, «Marine Air Comes to Wonsan»",
+            "url": "https://www.marines.mil/Portals/1/Publications/The%20Sea%20Services%20in%20the%20Korean%20War%201950-1953%20%20PCN%2019000412100_1.pdf?ver=2012-10-11-164123-027"
+          },
+          {
+            "nome": "Comando ONU in Corea — Ottavo rapporto sulle operazioni, pp. 105–106",
+            "url": "https://digitallibrary.un.org/nanna/record/605772/files/S_SUPP_1950_3--%5EOR_SC_1950_3%5E-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0"
+          }
+        ]
+      },
+      {
+        "id": "SD-E004",
+        "livello": "confermato",
+        "titolo": "Bab el-Mandeb e la mediazione sui transiti verso Eilat",
+        "motivazione": "Refaat ricostruisce l’azione egiziana sui collegamenti israeliani. Il memorandum dell’8 novembre 1973 include lo stretto nelle disposizioni per il cessate il fuoco. Il telegramma del 16 novembre e la nota relativa al giorno successivo documentano il seguito della mediazione statunitense sulla ripresa dei transiti verso Eilat.",
+        "fonti": [
+          {
+            "nome": "Ashraf M. Refaat — The Egyptian Navy in the 1973 October War, Naval Forces",
+            "url": "https://archive.kippur-center.org/arab-sources/ar-egyptian-navy-1973-october-war-1998.pdf"
+          },
+          {
+            "nome": "U.S. Department of State, FRUS, vol. XXV, doc. 327 — Testo concordato del memorandum",
+            "url": "https://history.state.gov/historicaldocuments/frus1969-76v25/d327",
+            "data": "1973-11-08"
+          },
+          {
+            "nome": "U.S. Department of State, FRUS, vol. XXV, doc. 344 — Messaggio sul passaggio nello stretto",
+            "url": "https://history.state.gov/historicaldocuments/frus1969-76v25/d344",
+            "data": "1973-11-16"
+          }
+        ]
+      },
+      {
+        "id": "SD-E005",
+        "livello": "plausibile",
+        "titolo": "Falkland, scorta di Exocet e perdita di capacità di trasporto",
+        "motivazione": "Jordan riporta cinque Exocet aviolanciati all’inizio del conflitto e ricostruisce l’embargo francese. Il SIPRI Yearbook 1983 riporta invece sei missili consegnati prima della guerra. Il National Army Museum documenta la perdita dell’Atlantic Conveyor, Badsey la sopravvivenza di un solo Chinook da trasporto pesante e l’atto di resa del 14 giugno l’esito della campagna nelle isole.",
+        "fonti": [
+          {
+            "nome": "David Jordan, Air and Space Power Review — Corporate Lessons?, pp. 44–46",
+            "url": "https://www.raf.mod.uk/what-we-do/centre-for-air-and-space-power-studies/aspr/aspr-vol24-iss1-4-pdf/"
+          },
+          {
+            "nome": "SIPRI Yearbook 1983 — The Falklands/Malvinas conflict",
+            "url": "https://www.sipri.org/sites/default/files/SIPRI%20Yearbook%201983.pdf"
+          },
+          {
+            "nome": "National Army Museum — The Atlantic Conveyor, Falklands War, 1982",
+            "url": "https://collection.nam.ac.uk/detail.php?acc=2004-12-35-1"
+          },
+          {
+            "nome": "Stephen Badsey, National Institute for Defense Studies — The Logistics of the British Recovery of the Falkland Islands 1982, pp. 110–113",
+            "url": "https://www.nids.mod.go.jp/english/event/forum/pdf/2013/08.pdf"
+          },
+          {
+            "nome": "ONU, Consiglio di sicurezza, S/15231 — Instrument of Surrender, allegato",
+            "url": "https://digitallibrary.un.org/record/31421/files/S_15231-EN.pdf",
+            "data": "1982-06-17"
+          }
+        ]
+      },
+      {
+        "id": "SD-E006",
+        "livello": "confermato",
+        "titolo": "Guerra delle petroliere, premi assicurativi e scorte",
+        "motivazione": "Lo Strauss Center documenta la variazione dei premi assicurativi per destinazione e ricostruisce la richiesta kuwaitiana di protezione esterna. Il GAO documenta l’operazione di scorta e il ricorso alla bandiera statunitense per parte delle petroliere kuwaitiane. Il traffico continuò con rischi e costi variabili per rotta e periodo.",
+        "fonti": [
+          {
+            "nome": "Robert Strauss Center — Strait of Hormuz: Insurance Market",
+            "url": "https://www.strausscenter.org/strait-of-hormuz-insurance-market/"
+          },
+          {
+            "nome": "Robert Strauss Center — Strait of Hormuz: Tanker War",
+            "url": "https://www.strausscenter.org/strait-of-hormuz-tanker-war/"
+          },
+          {
+            "nome": "U.S. General Accounting Office — Burden Sharing: Allied Protection of Ships in the Persian Gulf in 1987 and 1988",
+            "url": "https://www.gao.gov/assets/nsiad-90-282br.pdf",
+            "data": "1990-09-06"
+          }
+        ]
+      },
+      {
+        "id": "SD-E007",
+        "livello": "plausibile",
+        "titolo": "Sea Tigers, continuità organizzativa e declino",
+        "motivazione": "Richards data al luglio 1992 la costituzione dei Sea Tigers come unità autonoma. RAND e Chandradasa descrivono le strutture produttive e la specializzazione della componente. La cronologia degli attacchi ai convogli si appoggia soprattutto a fonti della marina governativa. Il World Food Programme documenta la continuità di alcuni trasporti via mare. Richards e Smith ricostruiscono la perdita delle basi costiere e la pressione sulle reti di rifornimento. Il peso relativo di questi fattori nel declino resta indeterminato.",
+        "fonti": [
+          {
+            "nome": "Joanne Richards — An Institutional History of the Liberation Tigers of Tamil Eelam (LTTE), § 5.2 e offensive finali",
+            "url": "https://www.sem.admin.ch/dam/fr/sd-web/1BZufyPA4WLi/lka-geschichte-ltte-e.pdf"
+          },
+          {
+            "nome": "RAND — Characterizing and Exploring the Implications of Maritime Irregular Warfare, cap. 5",
+            "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/76/08/76/2021760876/2021760876.pdf"
+          },
+          {
+            "nome": "Malaka Chandradasa — Learning from Our Enemies, Combating Terrorism Exchange, vol. 2, n. 2, pp. 4 ss.",
+            "url": "https://nps.edu/documents/110773463/120130624/CTX%2BVol%2B2%2BNo%2B2.pdf/7e23b091-6c64-0081-b3b9-45e1a0f25072?t=1589935699254"
+          },
+          {
+            "nome": "Rathnayake, Sri Lanka Navy Journal — Cronologia degli attacchi ai convogli",
+            "url": "https://www.navy.lk/assets/files/Navy_Journal/PDF/RESEARCH_WING_NAVY_JOURNAL_28_02_2023.pdf"
+          },
+          {
+            "nome": "World Food Programme — Budget Revision 902, Justification for the Revision",
+            "url": "https://one.wfp.org/operations/current_operations/BR/105390_0706.pdf"
+          },
+          {
+            "nome": "Justin O. Smith, Naval Postgraduate School — Maritime Interdiction in Counterinsurgency, pp. 48–57",
+            "url": "https://calhoun.nps.edu/bitstream/handle/10945/5346/10Jun_Smith_Justin.pdf?sequence=1"
+          }
+        ]
+      }
+    ]
+  }
+}
