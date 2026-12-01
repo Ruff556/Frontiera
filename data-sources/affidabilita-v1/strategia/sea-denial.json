@@ -327,9 +327,27 @@
       },
       {
         "id": "SD-E015",
+        "livello": "plausibile",
+        "titolo": "Espansione geografica della contestazione marittima",
+        "motivazione": "Il rapporto statunitense documenta lo spostamento di unità russe dalla Crimea verso porti più a est nel Mar Nero. Reuters riporta, sulla base di una fonte del servizio di sicurezza ucraino, un attacco ucraino contro una petroliera nel Mediterraneo nel dicembre 2025. Questo episodio indica una possibile estensione geografica delle azioni. Gli effetti persistenti sulle attività marittime fuori dal Mar Nero restano da accertare.",
+        "fonti": [
+          {
+            "nome": "Lead Inspector General — Operation Atlantic Resolve, rapporto trimestrale al Congresso, luglio–settembre 2024",
+            "url": "https://media.defense.gov/2024/Nov/13/2003583230/-1/-1/1/OAR_Q4_SEP2024_FINAL_508.PDF",
+            "data": "2024-11-13"
+          },
+          {
+            "nome": "Reuters — Ukraine strikes Russian ‘shadow fleet’ tanker in Mediterranean",
+            "url": "https://www.reuters.com/business/aerospace-defense/ukraine-hits-russian-shadow-fleet-tanker-mediterranean-first-time-sbu-source-2025-12-19/",
+            "data": "2025-12-19"
+          }
+        ]
+      },
+      {
+        "id": "SD-E016",
         "livello": "confermato",
-        "titolo": "Capacità produttiva ucraina e sostegno internazionale",
-        "motivazione": "Il ministero della Difesa ucraino documenta la crescita del numero di produttori nazionali di droni navali. Il governo norvegese ha annunciato nel giugno 2026 finanziamenti per sviluppo e acquisizione, incluse forniture delle industrie norvegese e ucraina. Sutton documenta l’impiego di mezzi privi di equipaggio a bordo. Le fonti attestano la capacità industriale e il sostegno all’acquisizione. I tassi di rimpiazzo e il costo complessivo della campagna restano indeterminati.",
+        "titolo": "Riproducibilità della componente navale senza equipaggio",
+        "motivazione": "Il ministero della Difesa ucraino documenta la crescita del numero di produttori nazionali di droni navali. Sutton ricostruisce la continuità del loro impiego e la successione delle piattaforme. Nel giugno 2026 la Norvegia ha annunciato fondi per sviluppo e acquisizione, incluse forniture delle industrie norvegese e ucraina. Mancano dati pubblici sufficienti per misurare il rapporto tra consumo e reintegro dei mezzi.",
         "fonti": [
           {
             "nome": "Ministero della Difesa ucraino — Brave1: Ukraine’s defence tech cluster",
@@ -344,6 +362,29 @@
             "nome": "H. I. Sutton, RUSI — Uncrewed Platforms Have Been Critical to Ukraine’s Success in the Black Sea",
             "url": "https://www.rusi.org/explore-our-research/publications/commentary/uncrewed-platforms-have-been-critical-ukraines-success-black-sea",
             "data": "2024-08-20"
+          }
+        ]
+      },
+      {
+        "id": "SD-E017",
+        "livello": "confermato",
+        "titolo": "Oneri militari e commerciali imposti alla Russia",
+        "motivazione": "Il rapporto statunitense documenta danni e ridispiegamento. Delanoë ricostruisce l’aumento delle missioni di protezione e rilevamento svolte dalla flotta russa. OSW registra contrazioni nei flussi di esportazione e rincari dei noli e delle assicurazioni. Le fonti documentano singole voci di onere. Manca una stima complessiva.",
+        "fonti": [
+          {
+            "nome": "Lead Inspector General — Operation Atlantic Resolve, rapporto trimestrale al Congresso, luglio–settembre 2024",
+            "url": "https://media.defense.gov/2024/Nov/13/2003583230/-1/-1/1/OAR_Q4_SEP2024_FINAL_508.PDF",
+            "data": "2024-11-13"
+          },
+          {
+            "nome": "Igor Delanoë, FPRI — Russia’s Black Sea Fleet in the “Special Military Operation” in Ukraine",
+            "url": "https://www.fpri.org/article/2024/02/russias-black-sea-fleet-in-the-special-military-operation-in-ukraine/",
+            "data": "2024-02-07"
+          },
+          {
+            "nome": "Iwona Wiśniewska e Filip Rudnik, OSW — Ukraine’s Black Sea attacks take a toll on Russia’s economy",
+            "url": "https://www.osw.waw.pl/en/publikacje/analizy/2026-09-14/ataki-ukrainskie-na-morzu-czarnym-uderzaja-w-rosyjska-gospodarke",
+            "data": "2026-09-14"
           }
         ]
       }
