@@ -324,6 +324,28 @@
             "data": "2026-09-14"
           }
         ]
+      },
+      {
+        "id": "SD-E015",
+        "livello": "confermato",
+        "titolo": "Capacità produttiva ucraina e sostegno internazionale",
+        "motivazione": "Il ministero della Difesa ucraino documenta la crescita del numero di produttori nazionali di droni navali. Il governo norvegese ha annunciato nel giugno 2026 finanziamenti per sviluppo e acquisizione, incluse forniture delle industrie norvegese e ucraina. Sutton documenta l’impiego di mezzi privi di equipaggio a bordo. Le fonti attestano la capacità industriale e il sostegno all’acquisizione. I tassi di rimpiazzo e il costo complessivo della campagna restano indeterminati.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino — Brave1: Ukraine’s defence tech cluster",
+            "url": "https://mod.gov.ua/en/explainers/brave1-ukraine-defense-tech-cluster"
+          },
+          {
+            "nome": "Governo norvegese — Norway to provide NOK 1.2 billion for maritime drones for Ukraine",
+            "url": "https://www.regjeringen.no/en/whats-new/norway-to-provide-nok-1.2-billion-for-maritime-drones-for-ukraine/id3164745/",
+            "data": "2026-06-09"
+          },
+          {
+            "nome": "H. I. Sutton, RUSI — Uncrewed Platforms Have Been Critical to Ukraine’s Success in the Black Sea",
+            "url": "https://www.rusi.org/explore-our-research/publications/commentary/uncrewed-platforms-have-been-critical-ukraines-success-black-sea",
+            "data": "2024-08-20"
+          }
+        ]
       }
     ]
   }
