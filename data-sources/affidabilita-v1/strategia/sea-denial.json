@@ -578,6 +578,134 @@
             "data": "2026-09-14"
           }
         ]
+      },
+      {
+        "id": "SD-E025",
+        "livello": "confermato",
+        "titolo": "Le raccolte pubbliche del 2022 e del 2024",
+        "motivazione": "UNITED24 documenta l’obiettivo di cento mezzi nel 2022. Il Kyiv Independent riporta l’obiettivo iniziale di 35 e il costo unitario dichiarato. UNITED24 riporta oltre 323 milioni di grivne raccolti in 36 ore e documenta la presentazione del primo esemplare il 6 marzo 2024. Gli importi sono dichiarazioni dei promotori. Obiettivi e raccolta non equivalgono a consegne o spesa consuntiva.",
+        "fonti": [
+          {
+            "nome": "UNITED24 — The Naval Fleet of Drones",
+            "url": "https://u24.gov.ua/navaldrones"
+          },
+          {
+            "nome": "Elsa Court, The Kyiv Independent — Obiettivo e costo dichiarato della raccolta",
+            "url": "https://kyivindependent.com/crowdfunding-campaign-raises-7-8/"
+          },
+          {
+            "nome": "UNITED24 — Introducing our newborn Sea Babies",
+            "url": "https://u24.gov.ua/news/sea_babies"
+          },
+          {
+            "nome": "UNITED24 — Take a look at the first Avdiivka naval drone",
+            "url": "https://u24.gov.ua/news/avdiivka_navaldrone"
+          }
+        ]
+      },
+      {
+        "id": "SD-E026",
+        "livello": "plausibile",
+        "titolo": "Stima dei produttori e finanziamento norvegese",
+        "motivazione": "Il numero di imprese e la concentrazione della produzione sono valutazioni attribuite a Denys Kanin, rappresentante del settore. Il governo norvegese ha annunciato 1,2 miliardi di corone norvegesi nel 2026 per sviluppo e acquisizione, con forniture previste da imprese di entrambi i paesi. L’annuncio attesta l’impegno finanziario, mentre numero di produttori e volumi effettivamente realizzati richiedono dati separati.",
+        "fonti": [
+          {
+            "nome": "Oleksii Tucha, The Defender — Intervista a Denys Kanin sul settore navale",
+            "url": "https://thedefender.media/en/2026/06/sea-drones-story/"
+          },
+          {
+            "nome": "Governo norvegese — Finanziamento per mezzi marittimi senza equipaggio",
+            "url": "https://www.regjeringen.no/en/whats-new/norway-to-provide-nok-1.2-billion-for-maritime-drones-for-ukraine/id3164745/"
+          }
+        ]
+      },
+      {
+        "id": "SD-E027",
+        "livello": "plausibile",
+        "titolo": "Rinnovo dei mezzi e continuità delle competenze",
+        "motivazione": "La letteratura documenta l’evoluzione della componente ucraina senza equipaggio. La conservazione delle competenze quando si perde un mezzo è un’inferenza coerente con la separazione fisica del personale dal mezzo. Le fonti non misurano tempi di reintegro, continuità degli organici o contributo dell’esperienza alle generazioni successive.",
+        "fonti": [
+          {
+            "nome": "H. I. Sutton, RUSI — Uncrewed Platforms Have Been Critical to Ukraine’s Success in the Black Sea",
+            "url": "https://www.rusi.org/explore-our-research/publications/commentary/uncrewed-platforms-have-been-critical-ukraines-success-black-sea"
+          }
+        ]
+      },
+      {
+        "id": "SD-E028",
+        "livello": "plausibile",
+        "titolo": "La rivendicazione ucraina sui Su-30 del maggio 2025",
+        "motivazione": "Il Kyiv Independent riferisce la rivendicazione del capo dell’intelligence militare ucraina relativa a due velivoli. Novaya Gazeta Europe riporta riscontri in fonti russe per un velivolo. Le fonti consultate non verificano in modo indipendente la seconda perdita.",
+        "fonti": [
+          {
+            "nome": "Tim Zadorozhnyy, The Kyiv Independent — La rivendicazione ucraina sui due Su-30",
+            "url": "https://kyivindependent.com/ukraine-sea-drone-downs-2-russian-su-30-jets-near-novorossiysk-budanov-says/"
+          },
+          {
+            "nome": "Novaya Gazeta Europe — Riscontri pubblici sulla perdita di almeno un velivolo",
+            "url": "https://novayagazeta.eu/en/articles/2025/05/04/ukrainian-maritime-drone-shoots-down-russian-fighter-jet-in-historic-strike-en-news"
+          }
+        ]
+      },
+      {
+        "id": "SD-E029",
+        "livello": "plausibile",
+        "titolo": "Le valutazioni del 2022 e l’allargamento geografico",
+        "motivazione": "Nel novembre 2022 l’IISS discuteva le difficoltà poste alle marine convenzionali dopo gli episodi di Sebastopoli, il cui esito era allora incerto. La cronaca successiva colloca episodi anche nel settore orientale del Mar Nero. I riscontri attestano la distribuzione geografica degli episodi e non isolano il peso causale delle caratteristiche dei mezzi.",
+        "fonti": [
+          {
+            "nome": "Nick Childs, IISS — Ukraine: unconventional impact at sea?",
+            "url": "https://www.iiss.org/online-analysis/military-balance/2022/11/ukraine-unconventional-impact-at-sea/"
+          },
+          {
+            "nome": "Novaya Gazeta Europe — Cronaca degli episodi presso Novorossijsk",
+            "url": "https://novayagazeta.eu/en/articles/2025/05/04/ukrainian-maritime-drone-shoots-down-russian-fighter-jet-in-historic-strike-en-news"
+          }
+        ]
+      },
+      {
+        "id": "SD-E030",
+        "livello": "plausibile",
+        "titolo": "Il ruolo delle comunicazioni satellitari",
+        "motivazione": "La NATO documenta il sostegno alle comunicazioni satellitari ucraine. Reuters documenta, attraverso dichiarazioni pubbliche, che la disponibilità del servizio Starlink era una questione rilevante anche nel contesto marittimo. Le fonti non quantificano la dipendenza complessiva della componente navale dal servizio né la sua continuità nel tempo.",
+        "fonti": [
+          {
+            "nome": "NATO — Comprehensive Assistance Package for Ukraine",
+            "url": "https://www.nato.int/en/what-we-do/partnerships-and-cooperation/comprehensive-assistance-package-cap-for-ukraine"
+          },
+          {
+            "nome": "Reuters, ripreso da Yahoo Finance — Dichiarazioni pubbliche sulla disponibilità di Starlink",
+            "url": "https://finance.yahoo.com/news/musk-says-refused-kyiv-request-182044136.html"
+          }
+        ]
+      },
+      {
+        "id": "SD-E031",
+        "livello": "confermato",
+        "titolo": "DELTA come strumento di integrazione delle informazioni",
+        "motivazione": "Il governo ucraino e l’agenzia NCIA della NATO documentano l’esistenza di DELTA e il suo rilievo per la condivisione delle informazioni e l’interoperabilità. Questi riscontri attestano lo sviluppo istituzionale del sistema. Il suo contributo a singole operazioni marittime resta fuori dal loro perimetro.",
+        "fonti": [
+          {
+            "nome": "Governo ucraino — Annuncio sull’accesso tedesco a DELTA",
+            "url": "https://www.kmu.gov.ua/en/news/nimechchyna-stane-pershoiu-krainoiu-iakii-ukraina-nadast-dostup-do-delta"
+          },
+          {
+            "nome": "NATO Communications and Information Agency — Ukraine at NATO Edge 2026",
+            "url": "https://www.ncia.nato.int/newsroom/news/ukraine-shares-battlefield-lessons-and-innovation-at-nato-edge-26"
+          }
+        ]
+      },
+      {
+        "id": "SD-E032",
+        "livello": "confermato",
+        "titolo": "La transizione multidominio nella lettura dell’Ifri",
+        "motivazione": "Lo studio Ifri del 12 febbraio 2026 descrive il passaggio da episodi isolati a un sistema operativo coordinato in più domini. L’indicatore attesta che lo studio propone questa interpretazione. La sintesi non dimostra da sola un nesso causale per ogni risultato marittimo.",
+        "fonti": [
+          {
+            "nome": "Ifri — Mapping the MilTech War: Eight Lessons from Ukraine’s Battlefield",
+            "url": "https://www.ifri.org/en/studies/mapping-miltech-war-eight-lessons-ukraines-battlefield"
+          }
+        ]
       }
     ]
   }
