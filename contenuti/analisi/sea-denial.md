@@ -11,8 +11,8 @@ immagine:
 immagini_inline:
   matrice_confronto_storico:
     file: /immagini/strategia/sea-denial/matrice-confronto-storico.webp
-    alt: "Sei domande sul confronto storico. A Wonsan il divario navale, il ritardo dello sbarco e i rifornimenti aerei prolungati si accompagnarono a un impegno nordcoreano qualitativamente contenuto. Bab el-Mandeb mostra la portata di uno stretto distante dal fronte. Alle Falkland gli effetti sui trasporti perdurarono e la scorta di Exocet limitò la possibilità di reiterare gli attacchi. Nel Golfo la pressione iraniana continuò anche con le scorte statunitensi e il traffico proseguì a costi assicurativi maggiori. Nello Sri Lanka la capacità dei Sea Tigers durò grazie a produzione, personale e rifornimenti."
-    didascalia: "Le sei dimensioni del confronto storico. La selezione evidenzia i riscontri discussi nel testo. L’asimmetria va riferita alle forze e alla fase considerate."
+    alt: "Rapporto di forze in una fascia comune. Il divario è incerto a Bab el-Mandeb e nel Golfo quello con gli Stati Uniti riguarda la fase dal 1987. Nella matrice spiccano persistenza, effetti e onere a Wonsan, estensione a Bab el-Mandeb, persistenza ed effetti alle Falkland e nella guerra delle petroliere, persistenza e rinnovo nello Sri Lanka, estensione, persistenza ed effetti in Ucraina. Il simbolo ≈ indica un riscontro circoscritto sulla riproducibilità alle Falkland e sull’onere in Ucraina. Il punto interrogativo indica evidenza insufficiente sull’onere a Bab el-Mandeb, alle Falkland, nel Golfo e nello Sri Lanka."
+    didascalia: "Sei casi a confronto. La fascia superiore inquadra il rapporto di forze, che varia per direzione ed entità secondo il caso e la fase. Le tinte indicano il rilievo qualitativo delle cinque dimensioni. L’onere economico riguarda chi esercita la contestazione."
     credito: "Elaborazione Frontiera"
     fit: contain
 infobox:
@@ -48,8 +48,6 @@ Le esperienze storiche considerate si prestano a essere interrogate attraverso c
 - **Guerra delle petroliere, persistenza temporale ed effetti funzionali.** L'Iran riuscì a esercitare per anni una pressione sulla navigazione commerciale, proseguendo la propria contestazione anche dopo l'intervento delle forze navali statunitensi. Gli effetti della campagna iraniana si manifestarono non tanto nell'interruzione dei traffici petroliferi del Golfo, quanto nella trasformazione delle condizioni in cui questi potevano svolgersi, inducendo il ricorso a un dispositivo internazionale di protezione della navigazione.
 - **Sri Lanka, riproducibilità e persistenza temporale.** I Sea Tigers riuscirono a sostenere per anni una componente navale organizzata, capace di esercitare ripetutamente una pressione sui collegamenti marittimi governativi. La continuità di questa capacità dipendeva dalla disponibilità di personale specializzato, strutture produttive e reti di approvvigionamento, la cui progressiva compromissione contribuì al declino della componente.
 
-{% figura immagini_inline.matrice_confronto_storico, "4/4" %}
-
 ## Il caso ucraino
 
 Nei primi mesi dell'invasione, le forze ucraine dovettero confrontarsi con una flotta capace di sostenere le operazioni terrestri russe, colpire obiettivi nell'interno del paese e minacciare il litorale di Odesa. La geografia del teatro marittimo poneva tuttavia un limite anche alle possibilità russe: già nel febbraio del 2022, l'applicazione da parte della Turchia della **Convenzione di Montreux** aveva ristretto il transito delle navi da guerra attraverso gli stretti turchi, limitando la possibilità di rinforzare la Flotta del Mar Nero con unità provenienti da altri bacini. {% affV1 "SD-E008" %}
@@ -83,5 +81,7 @@ A mutare sono anche alcune delle componenti dell'**onere economico** sostenuto p
 È soprattutto fra l'**autunno del 2023 e quello del 2024** che possiamo apprezzare la rilevanza congiunta di molte di queste proprietà. Mentre l'Ucraina sviluppava e alimentava la propria componente navale senza equipaggio, la contestazione si estendeva nel Mar Nero, condizionando l'utilizzo delle basi navali russe e le possibilità di impiego ravvicinato della flotta avversaria. Nello stesso periodo, **Kyiv riusciva a sostenere la ripresa della propria navigazione commerciale**, pur senza disporre di una flotta convenzionale paragonabile a quella russa. {% affV1 "SD-E023" %}
 
 La comparazione storica ci ha mostrato come molte delle proprietà della contestazione marittima osservate nel caso ucraino avessero già assunto particolare rilievo in precedenti esperienze. A distinguere quella ucraina è soprattutto **la scala e le modalità attraverso cui queste proprietà si esprimono congiuntamente**: pur muovendo da una condizione di marcata inferiorità navale convenzionale, l'Ucraina ha progressivamente ampliato lo spazio marittimo entro cui è riuscita a condizionare le attività della flotta avversaria, incidendo su un numero crescente delle sue funzioni e sviluppando, nel corso stesso del conflitto, le capacità necessarie a perpetuarne la contestazione.
+
+{% figura immagini_inline.matrice_confronto_storico, "4/4" %}
 
 Occorre dunque interrogarsi sulle condizioni che hanno reso possibile questa configurazione: **quali trasformazioni nelle capacità militari e nelle loro modalità di esercizio hanno consentito all'Ucraina di rinnovare, diversificare ed estendere la propria contestazione marittima?**
