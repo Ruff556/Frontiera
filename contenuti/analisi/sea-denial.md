@@ -15,6 +15,22 @@ immagini_inline:
     didascalia: "Sei casi a confronto. La fascia superiore inquadra il rapporto di forze, che varia per direzione ed entità secondo il caso e la fase. Le tinte indicano il rilievo qualitativo delle cinque dimensioni. L’onere economico riguarda chi esercita la contestazione."
     credito: "Elaborazione Frontiera"
     fit: contain
+  sea_baby_sbu:
+    file: /immagini/strategia/sea-denial/sea-baby-sbu.webp
+    alt: "Mezzi navali Sea Baby affiancati a terra, in una fotografia diffusa dalla SBU."
+    didascalia: "Mezzi della famiglia Sea Baby in una fotografia diffusa dalla SBU nell’agosto 2023, precedente alla raccolta del 2024."
+    credito: "Ufficio stampa SBU (conversione in WebP)"
+    fonte: "https://commons.wikimedia.org/wiki/File:Ukrainian_marine_drones.jpg"
+    licenza: "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/"
+    fit: contain
+  magura_armyinform:
+    file: /immagini/strategia/sea-denial/magura-armyinform.webp
+    alt: "Un mezzo navale senza equipaggio della famiglia Magura visto di profilo in mare."
+    didascalia: "Un mezzo della famiglia Magura in una foto pubblicata nel marzo 2025, precedente all’episodio citato."
+    credito: "Oleksandr Shulman / ArmyInform (conversione in WebP)"
+    fonte: "https://armyinform.com.ua/2025/03/17/magura-v5-ukrayinskyj-morskyj-dron-shho-perepysuye-istoriyu-vijny-na-mori/"
+    licenza: "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/"
+    fit: contain
 infobox:
 ---
 
@@ -98,6 +114,8 @@ La possibilità di acquisire una determinata capacità militare assume particola
 
 Nel novembre del 2022, attraverso la piattaforma UNITED24, l'Ucraina avviò una raccolta di fondi finalizzata alla costituzione di una flotta di **cento mezzi navali senza equipaggio**. L'iniziativa coinvolgeva nella costruzione della nuova capacità militare soggetti estranei ai tradizionali circuiti di approvvigionamento delle forze armate. Nel febbraio del 2024, una nuova raccolta destinata alla realizzazione di 35 mezzi *Sea Baby* per il servizio di sicurezza ucraino (SBU), il cui costo unitario dichiarato ammontava a 8,5 milioni di grivne, mobilitò, secondo i suoi promotori, oltre 323 milioni di grivne in appena 36 ore. Il primo esemplare realizzato nell'ambito dell'iniziativa venne presentato il 6 marzo successivo. {% affV1 "SD-E025" %}
 
+{% figura immagini_inline.sea_baby_sbu, "2/4", "right" %}
+
 Alla mobilitazione di risorse finanziarie si è accompagnato lo **sviluppo di un settore industriale specializzato**. Nel giugno del 2026, Denys Kanin, rappresentante dell'industria ucraina del settore, stimava fra le venti e le venticinque le imprese produttrici di mezzi navali senza equipaggio, di superficie e subacquei, pur rilevando come la produzione fosse concentrata in un numero più ristretto di aziende. La costituzione di questo apparato produttivo ha assunto anche una **dimensione internazionale**: nello stesso mese il governo norvegese ha annunciato uno stanziamento di 1,2 miliardi di corone per lo sviluppo e l'acquisizione di mezzi navali senza equipaggio, coinvolgendo produttori norvegesi e ucraini. {% affV1 "SD-E026" %}
 
 Un'ulteriore dimensione del rinnovo riguarda la formazione del personale operativo. L'esperienza maturata dagli equipaggi nel corso delle operazioni costituisce infatti una preziosa risorsa militare, la cui perdita può richiedere tempi di reintegro anche molto lunghi. Nei sistemi navali senza equipaggio, la separazione fisica fra il mezzo e i suoi operatori permette di sottrarre questo patrimonio di competenze ai rischi cui è direttamente esposto il mezzo. **Il rinnovo delle risorse materiali può così accompagnarsi alla progressiva accumulazione di esperienza operativa**, a beneficio delle successive generazioni di sistemi e del loro impiego. {% affV1 "SD-E027" %}
@@ -107,6 +125,8 @@ Un'ulteriore dimensione del rinnovo riguarda la formazione del personale operati
 L'evoluzione della componente navale senza equipaggio ucraina ha interessato anche la natura delle attività affidate a questi mezzi. Se i primi USV erano destinati prevalentemente alla conduzione di attacchi mediante cariche esplosive, nel corso del conflitto sono state sviluppate piattaforme capaci di **assolvere funzioni sempre più diversificate**. Già nel 2024 si registravano testimonianze dell'impiego di mezzi navali senza equipaggio per colpire obiettivi terrestri mediante armamenti installati a bordo.
 
 Particolarmente significativo è il caso del **contrasto dell'attività aerea avversaria**. Nel maggio del 2025, l'intelligence militare ucraina (GUR) rivendicò l'abbattimento di due velivoli da combattimento russi Su-30 mediante USV della famiglia *Magura*. La perdita di almeno uno dei velivoli trovò riscontro anche in fonti russe. Una componente militare sviluppata nel contesto della contestazione della flotta avversaria aveva acquisito la possibilità di intervenire anche nel dominio aereo. {% affV1 "SD-E028" %}
+
+{% figura immagini_inline.magura_armyinform, "2/4", "left" %}
 
 La diversificazione ha interessato anche attività di natura non offensiva, come la **ricognizione marittima**. Nel 2026, accanto alle varianti da combattimento della famiglia *Magura*, figurava la V6P, una piattaforma destinata ad attività di ricognizione, pattugliamento, trasporto e ricerca e soccorso. Lo sviluppo della componente navale senza equipaggio è venuto così a interessare una pluralità di funzioni proprie dell'esercizio del potere navale.
 
