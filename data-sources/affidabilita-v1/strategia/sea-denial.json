@@ -6,8 +6,8 @@
       {
         "id": "SD-E001",
         "livello": "confermato",
-        "titolo": "Dalla sproporzione iniziale al trasferimento di unità russe",
-        "motivazione": "Delanoë documenta la sproporzione iniziale e il mutamento della postura navale russa. Sutton ricostruisce le prime restrizioni alle operazioni russe nel 2022. Nel 2024 Reuters riporta il riconoscimento del trasferimento di navi da Sebastopoli da parte di un funzionario russo, insieme alle dichiarazioni ucraine sullo spostamento verso Novorossijsk. L’indicatore riguarda il trasferimento di una parte della flotta.",
+        "titolo": "Vantaggio navale russo nel 2022 e trasferimento di unità dalla Crimea",
+        "motivazione": "Delanoë ricostruisce il divario convenzionale all’inizio dell’invasione e le funzioni iniziali della flotta russa. Sutton descrive le restrizioni del 2022. Il rapporto al Congresso conferma che nel terzo trimestre 2024 proseguì il trasferimento di unità dalla Crimea verso porti orientali. Reuters riporta il riconoscimento del ridispiegamento da parte di un funzionario russo. L’entità del trasferimento varia con il periodo e il tipo di unità considerati.",
         "fonti": [
           {
             "nome": "Igor Delanoë, FPRI — Russia’s Black Sea Fleet in the “Special Military Operation” in Ukraine",
@@ -20,6 +20,11 @@
             "data": "2024-08-20"
           },
           {
+            "nome": "Special Inspector General — Operation Atlantic Resolve, rapporto al Congresso, luglio–settembre 2024, pp. 28–29",
+            "url": "https://www.stateoig.gov/uploads/report/report_pdf_file/special_ig_oar_q4.pdf",
+            "data": "2024-11-14"
+          },
+          {
             "nome": "Reuters — Ukraine attacks forced Black Sea Fleet to move warships from Sevastopol, Russian official says",
             "url": "https://www.reuters.com/world/europe/ukraine-attacks-forced-black-sea-fleet-move-warships-sevastopol-russian-official-2024-10-20/",
             "data": "2024-10-20"
@@ -29,8 +34,8 @@
       {
         "id": "SD-E002",
         "livello": "plausibile",
-        "titolo": "Il sea denial e le dimensioni del caso ucraino",
-        "motivazione": "La dottrina marittima britannica definisce l’interdizione in funzione della possibilità di ostacolare l’uso del mare da parte dell’avversario. Corbett discute i modi di contestare il controllo marittimo. Delanoë e Sutton documentano il mutamento della postura russa e l’evoluzione delle capacità ucraine. Durata, estensione geografica e diversificazione sono le dimensioni con cui l’articolo interpreta questa evoluzione.",
+        "titolo": "Il sea denial come chiave di lettura della contestazione ucraina",
+        "motivazione": "La dottrina britannica definisce il sea denial in termini di limitazione dell’uso del mare e ne illustra la natura cumulativa. Corbett distingue i modi di contendere il dominio marittimo. Delanoë e Sutton documentano episodi e cambiamenti nelle disponibilità ucraine e nella postura russa. Durata, estensione e diversificazione organizzano la lettura proposta dall’articolo.",
         "fonti": [
           {
             "nome": "UK Ministry of Defence — UK Maritime Power, JDP 0-10, cap. 3, §§ 3.31–3.35",
@@ -54,29 +59,25 @@
       },
       {
         "id": "SD-E003",
-        "livello": "confermato",
-        "titolo": "Wonsan, ritardo dello sbarco e rifornimento aereo",
-        "motivazione": "La storia navale britannica e il rapporto del Comando ONU documentano il ritardo rispetto al 20 ottobre 1950, con riferimenti al 25 e al 26 ottobre per l’arrivo e lo sbarco. Cagle e Manson documentano dodici giorni di rifornimento aereo per l’aviazione dei Marines a fronte dei tre previsti. Lo scarto nel calendario dello sbarco e la durata del rifornimento aereo misurano due effetti distinti.",
+        "livello": "plausibile",
+        "titolo": "Wonsan, lo sbarco rinviato e il prolungamento del rifornimento aereo",
+        "motivazione": "Field ricostruisce il rinvio di sei giorni rispetto allo sbarco previsto il 20 ottobre 1950. Montross e Canzona documentano un piano di tre giorni di rifornimento aereo e l’arrivo dei primi reparti aerei dodici giorni prima dello sbarco del 26. L’intervallo fra i due arrivi è coerente con la durata citata nel testo, ma la fonte non fornisce un conteggio separato dei giorni effettivi di aerorifornimento.",
         "fonti": [
           {
-            "nome": "Royal Navy, Naval Staff History — British Commonwealth Naval Operations, Korea 1950–53, cap. 4, pp. 82–84",
-            "url": "https://sccd.royalnavy.mod.uk/-/media/rnweb/locations-and-operations/navy-historical-branch/pdfs/naval-staff-history-british-commonwealth-naval-operations-korea/naval-staff-history---british-commonwealth-naval-operations-korea-1950-53---low-resolution.pdf?rev=bdb6ffd980b14321a24cf789a978ccff"
+            "nome": "James A. Field Jr., Naval History and Heritage Command — History of United States Naval Operations: Korea, cap. 8, parte 2, «The Opening of Wonsan and Chinnampo»",
+            "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/h/history-us-naval-operations-korea/chapter8-on-border.html"
           },
           {
-            "nome": "Malcolm W. Cagle e Frank A. Manson — The Sea War in Korea, «Marine Air Comes to Wonsan»",
-            "url": "https://www.marines.mil/Portals/1/Publications/The%20Sea%20Services%20in%20the%20Korean%20War%201950-1953%20%20PCN%2019000412100_1.pdf?ver=2012-10-11-164123-027"
-          },
-          {
-            "nome": "Comando ONU in Corea — Ottavo rapporto sulle operazioni, pp. 105–106",
-            "url": "https://digitallibrary.un.org/nanna/record/605772/files/S_SUPP_1950_3--%5EOR_SC_1950_3%5E-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0"
+            "nome": "Lynn Montross e Nicholas A. Canzona, U.S. Marine Corps — U.S. Marine Operations in Korea, vol. III, cap. II, «Marine Air First at Objective» (riproduzione)",
+            "url": "https://www.hellenicaworld.com/Military/Literature/NCanzona/en/USMarineOperationsKorea3.html"
           }
         ]
       },
       {
         "id": "SD-E004",
         "livello": "confermato",
-        "titolo": "Bab el-Mandeb e la mediazione sui transiti verso Eilat",
-        "motivazione": "Refaat ricostruisce l’azione egiziana sui collegamenti israeliani. Il memorandum dell’8 novembre 1973 include lo stretto nelle disposizioni per il cessate il fuoco. Il telegramma del 16 novembre e la nota relativa al giorno successivo documentano il seguito della mediazione statunitense sulla ripresa dei transiti verso Eilat.",
+        "titolo": "Bab el-Mandeb, dalla pressione sui transiti alla mediazione per Eilat",
+        "motivazione": "Refaat ricostruisce l’azione egiziana all’estremità meridionale del Mar Rosso. Il memorandum dell’8 novembre menziona il passaggio nello stretto. Il telegramma del 16 novembre e la nota sul giorno seguente documentano il seguito diplomatico sui transiti verso Eilat. Le fonti stabiliscono la rilevanza di questa rotta distante dal fronte principale. Il rapporto navale di partenza fra i due paesi resta fuori da questa evidenza.",
         "fonti": [
           {
             "nome": "Ashraf M. Refaat — The Egyptian Navy in the 1973 October War, Naval Forces",
@@ -97,16 +98,17 @@
       {
         "id": "SD-E005",
         "livello": "plausibile",
-        "titolo": "Falkland, scorta di Exocet e perdita di capacità di trasporto",
-        "motivazione": "Jordan riporta cinque Exocet aviolanciati all’inizio del conflitto e ricostruisce l’embargo francese. Il SIPRI Yearbook 1983 riporta invece sei missili consegnati prima della guerra. Il National Army Museum documenta la perdita dell’Atlantic Conveyor, Badsey la sopravvivenza di un solo Chinook da trasporto pesante e l’atto di resa del 14 giugno l’esito della campagna nelle isole.",
+        "titolo": "Falkland, disponibilità limitata di Exocet ed effetti logistici duraturi",
+        "motivazione": "Jordan indica cinque Exocet aviolanciati e documenta l’embargo sul lotto successivo. Scheina indica cinque missili spediti prima della guerra nella prima consegna. Le fonti sostengono una disponibilità iniziale limitata, centrale per il confronto. Il National Army Museum attesta la perdita dell’Atlantic Conveyor e Badsey descrive la disponibilità di un solo Chinook da trasporto pesante per la campagna terrestre. La resa argentina fu annunciata al Parlamento britannico il 15 giugno.",
         "fonti": [
           {
             "nome": "David Jordan, Air and Space Power Review — Corporate Lessons?, pp. 44–46",
             "url": "https://www.raf.mod.uk/what-we-do/centre-for-air-and-space-power-studies/aspr/aspr-vol24-iss1-4-pdf/"
           },
           {
-            "nome": "SIPRI Yearbook 1983 — The Falklands/Malvinas conflict",
-            "url": "https://www.sipri.org/sites/default/files/SIPRI%20Yearbook%201983.pdf"
+            "nome": "Robert L. Scheina, U.S. Naval Institute — The Malvinas Campaign, pp. 98–117",
+            "url": "https://www.usni.org/magazines/proceedings/1983/may/malvinas-campaign",
+            "data": "1983-05-01"
           },
           {
             "nome": "National Army Museum — The Atlantic Conveyor, Falklands War, 1982",
@@ -117,21 +119,21 @@
             "url": "https://www.nids.mod.go.jp/english/event/forum/pdf/2013/08.pdf"
           },
           {
-            "nome": "ONU, Consiglio di sicurezza, S/15231 — Instrument of Surrender, allegato",
-            "url": "https://digitallibrary.un.org/record/31421/files/S_15231-EN.pdf",
-            "data": "1982-06-17"
+            "nome": "UK Parliament, Hansard — Falkland Islands, dichiarazione alla Camera dei Comuni",
+            "url": "https://hansard.parliament.uk/commons/1982-06-15/debates/39c162f7-da2b-4e6e-a42d-1e90c67a1901/FalklandIslands",
+            "data": "1982-06-15"
           }
         ]
       },
       {
         "id": "SD-E006",
         "livello": "confermato",
-        "titolo": "Guerra delle petroliere, premi assicurativi e scorte",
-        "motivazione": "Lo Strauss Center documenta la variazione dei premi assicurativi per destinazione e ricostruisce la richiesta kuwaitiana di protezione esterna. Il GAO documenta l’operazione di scorta e il ricorso alla bandiera statunitense per parte delle petroliere kuwaitiane. Il traffico continuò con rischi e costi variabili per rotta e periodo.",
+        "titolo": "Guerra delle petroliere, pressione prolungata e traffico sotto protezione",
+        "motivazione": "O’Rourke distingue gli attacchi iracheni ai traffici iraniani dalla successiva risposta di Teheran e documenta la prosecuzione degli attacchi nella fase delle scorte statunitensi. Lo Strauss Center e il GAO ricostruiscono la richiesta del Kuwait e la protezione di petroliere ribandierate. I premi variavano per destinazione e periodo. Scorte e assicurazioni descrivono le condizioni di navigazione dei soggetti esposti. L’asimmetria fra Iran e Stati Uniti riguarda la fase dell’intervento americano dal 1987.",
         "fonti": [
           {
-            "nome": "Robert Strauss Center — Strait of Hormuz: Insurance Market",
-            "url": "https://www.strausscenter.org/strait-of-hormuz-insurance-market/"
+            "nome": "Ronald O’Rourke, U.S. Naval Institute — The Tanker War (maggio 1988)",
+            "url": "https://www.usni.org/magazines/proceedings/1988/may/tanker-war"
           },
           {
             "nome": "Robert Strauss Center — Strait of Hormuz: Tanker War",
@@ -141,14 +143,18 @@
             "nome": "U.S. General Accounting Office — Burden Sharing: Allied Protection of Ships in the Persian Gulf in 1987 and 1988",
             "url": "https://www.gao.gov/assets/nsiad-90-282br.pdf",
             "data": "1990-09-06"
+          },
+          {
+            "nome": "Robert Strauss Center — Strait of Hormuz: Insurance Market",
+            "url": "https://www.strausscenter.org/strait-of-hormuz-insurance-market/"
           }
         ]
       },
       {
         "id": "SD-E007",
         "livello": "plausibile",
-        "titolo": "Sea Tigers, continuità organizzativa e declino",
-        "motivazione": "Richards data al luglio 1992 la costituzione dei Sea Tigers come unità autonoma. RAND e Chandradasa descrivono le strutture produttive e la specializzazione della componente. La cronologia degli attacchi ai convogli si appoggia soprattutto a fonti della marina governativa. Il World Food Programme documenta la continuità di alcuni trasporti via mare. Richards e Smith ricostruiscono la perdita delle basi costiere e la pressione sulle reti di rifornimento. Il peso relativo di questi fattori nel declino resta indeterminato.",
+        "titolo": "Sea Tigers, continuità della componente navale e declino",
+        "motivazione": "Richards data al luglio 1992 l’autonomia organizzativa. RAND e Chandradasa descrivono produzione, formazione e approvvigionamento. Rathnayake documenta attacchi ripetuti a convogli già scortati dal punto di vista della marina governativa. Il Daily News attesta un caso di rifornimento via mare a Jaffna, distinto dai convogli militari. Richards e Smith ricostruiscono la perdita di basi e l’erosione delle reti logistiche. Il contributo relativo di ciascun fattore al declino resta indeterminato.",
         "fonti": [
           {
             "nome": "Joanne Richards — An Institutional History of the Liberation Tigers of Tamil Eelam (LTTE), § 5.2 e offensive finali",
@@ -163,24 +169,26 @@
             "url": "https://nps.edu/documents/110773463/120130624/CTX%2BVol%2B2%2BNo%2B2.pdf/7e23b091-6c64-0081-b3b9-45e1a0f25072?t=1589935699254"
           },
           {
-            "nome": "Rathnayake, Sri Lanka Navy Journal — Cronologia degli attacchi ai convogli",
-            "url": "https://www.navy.lk/assets/files/Navy_Journal/PDF/RESEARCH_WING_NAVY_JOURNAL_28_02_2023.pdf"
+            "nome": "Pradeep Rathnayake, Sri Lanka Navy Journal — Analysis of First Sea Convoy Attack in Sri Lanka Naval History, p. 1",
+            "url": "https://www.navy.lk/assets/files/Navy_Journal/zip_file/Naval_Research_Wing_2022_12/files/basic-html/page17.html"
           },
           {
-            "nome": "World Food Programme — Budget Revision 902, Justification for the Revision",
-            "url": "https://one.wfp.org/operations/current_operations/BR/105390_0706.pdf"
+            "nome": "Rasika Somarathna, Daily News — Govt. ships relief to Jaffna",
+            "url": "https://archives.dailynews.lk/2006/08/21/news01.asp",
+            "data": "2006-08-21"
           },
           {
-            "nome": "Justin O. Smith, Naval Postgraduate School — Maritime Interdiction in Counterinsurgency, pp. 48–57",
-            "url": "https://calhoun.nps.edu/bitstream/handle/10945/5346/10Jun_Smith_Justin.pdf?sequence=1"
+            "nome": "Justin O. Smith — Maritime interdiction in Sri Lanka’s counterinsurgency",
+            "url": "https://doi.org/10.1080/09592318.2011.581490",
+            "data": "2011-07-11"
           }
         ]
       },
       {
         "id": "SD-E008",
         "livello": "confermato",
-        "titolo": "Montreux e i limiti al rinforzo della flotta russa",
-        "motivazione": "Delanoë ricostruisce le funzioni della flotta russa nei primi mesi dell’invasione. Nel febbraio 2022 Ankara riconobbe lo stato di guerra e applicò l’articolo 19 della Convenzione di Montreux. Il regime limita il transito delle navi da guerra dei belligeranti e prevede un’eccezione per il rientro alla propria base.",
+        "titolo": "Montreux, limiti ai rinforzi navali attraverso gli stretti turchi",
+        "motivazione": "Delanoë documenta l’impiego iniziale della flotta russa. De Waal ricostruisce il riconoscimento turco dello stato di guerra nel febbraio 2022 e l’applicazione dell’articolo 19. La Convenzione limita il transito delle navi da guerra dei belligeranti e conserva l’eccezione del rientro alla propria base. L’effetto riguarda i rinforzi attraverso gli stretti.",
         "fonti": [
           {
             "nome": "Igor Delanoë, FPRI — Russia’s Black Sea Fleet in the “Special Military Operation” in Ukraine",
@@ -202,8 +210,8 @@
       {
         "id": "SD-E009",
         "livello": "confermato",
-        "titolo": "Moskva, arretramento della flotta e abbandono dell’Isola dei Serpenti",
-        "motivazione": "Sutton attribuisce l’affondamento del Moskva ai Neptune e ricostruisce l’arretramento delle unità russe. USNI News documenta la disponibilità in giugno degli Harpoon danesi. Il Centre for Information Resilience ricostruisce la pressione militare sull’Isola dei Serpenti e il successivo ritiro russo. Il peso relativo dei singoli fattori nella decisione di ritirarsi resta incerto.",
+        "titolo": "Moskva, arretramento russo e ritiro dall’Isola dei Serpenti",
+        "motivazione": "Sutton attribuisce l’affondamento del Moskva ai Neptune e documenta l’arretramento di unità russe e l’arrivo degli Harpoon. USNI News distingue la fornitura danese dai successivi impegni statunitensi. Il Centre for Information Resilience ricostruisce la pressione sull’Isola dei Serpenti e il ritiro russo di fine giugno. Le fonti non quantificano il peso dei singoli fattori nella decisione di ritirarsi.",
         "fonti": [
           {
             "nome": "H. I. Sutton, RUSI — Uncrewed Platforms Have Been Critical to Ukraine’s Success in the Black Sea",
@@ -224,8 +232,8 @@
       {
         "id": "SD-E010",
         "livello": "confermato",
-        "titolo": "Interdizione nel Mar Nero nord-occidentale e accordo sul grano",
-        "motivazione": "Sutton e Delanoë documentano la restrizione delle operazioni di superficie russe in parte del Mar Nero nord-occidentale e la prosecuzione dei lanci contro obiettivi terrestri. L’ONU documenta l’accordo del luglio 2022, mediato da ONU e Turchia, e il passaggio concordato per determinate merci da tre porti ucraini.",
+        "titolo": "Restrizioni nel Mar Nero nord-occidentale e accordo sul grano",
+        "motivazione": "Sutton e Delanoë documentano le restrizioni alle operazioni russe di superficie nel settore nord-occidentale e il persistere degli attacchi dal mare verso terra. L’ONU descrive il passaggio concordato nel luglio 2022, mediato con la Turchia, per determinate merci da tre porti ucraini. L’accordo è un fattore distinto dalla pressione militare nella ripresa commerciale.",
         "fonti": [
           {
             "nome": "H. I. Sutton, RUSI — Uncrewed Platforms Have Been Critical to Ukraine’s Success in the Black Sea",
@@ -241,14 +249,19 @@
             "nome": "ONU — Operational Update from the Office of the UN Coordinator for the Black Sea Grain Initiative",
             "url": "https://www.ungeneva.org/en/news-media/press-release/2023/07/operational-update-office-un-coordinator-black-sea-grain",
             "data": "2023-07-15"
+          },
+          {
+            "nome": "ONU — Dichiarazione del Segretario generale sulla fine della Black Sea Grain Initiative",
+            "url": "https://www.un.org/sg/en/content/sg/press-events/2023-07-17/secretary-generals-press-encounter-the-black-sea-initiative",
+            "data": "2023-07-17"
           }
         ]
       },
       {
         "id": "SD-E011",
         "livello": "confermato",
-        "titolo": "Estensione della pressione in Crimea e trasferimento di unità navali",
-        "motivazione": "Sutton ricostruisce l’impiego pubblico degli USV a Sebastopoli nell’ottobre 2022 e il ruolo degli attacchi missilistici nella campagna contro le forze navali russe. Il rapporto statunitense del terzo trimestre 2024 documenta il trasferimento verso Novorossijsk e altri porti orientali. Reuters riporta l’attribuzione del trasferimento agli attacchi ucraini da parte di un funzionario russo.",
+        "titolo": "Pressione sulla Crimea e ridispiegamento verso il Mar Nero orientale",
+        "motivazione": "Sutton data all’ottobre 2022 il primo impiego di USV ucraini reso pubblico a Sebastopoli e descrive la combinazione di mezzi senza equipaggio e attacchi missilistici nel 2023–2024. Il rapporto al Congresso documenta trasferimenti verso Novorossijsk e altri porti orientali. Reuters riporta il riconoscimento del trasferimento e la sua attribuzione agli attacchi ucraini da parte di un funzionario russo.",
         "fonti": [
           {
             "nome": "H. I. Sutton, RUSI — Uncrewed Platforms Have Been Critical to Ukraine’s Success in the Black Sea",
@@ -256,9 +269,9 @@
             "data": "2024-08-20"
           },
           {
-            "nome": "Lead Inspector General — Operation Atlantic Resolve, Quarterly Report to Congress, 1 luglio–30 settembre 2024, «UAF Pushes Russia’s Black Sea Fleet out of Crimea»",
-            "url": "https://media.defense.gov/2024/Nov/13/2003583230/-1/-1/1/OAR_Q4_SEP2024_FINAL_508.PDF",
-            "data": "2024-11-13"
+            "nome": "Special Inspector General — Operation Atlantic Resolve, rapporto al Congresso, luglio–settembre 2024, pp. 28–29",
+            "url": "https://www.stateoig.gov/uploads/report/report_pdf_file/special_ig_oar_q4.pdf",
+            "data": "2024-11-14"
           },
           {
             "nome": "Reuters — Ukraine attacks forced Black Sea Fleet to move warships from Sevastopol, Russian official says",
@@ -270,22 +283,27 @@
       {
         "id": "SD-E012",
         "livello": "confermato",
-        "titolo": "La valutazione DIA sulle capacità della Flotta del Mar Nero",
-        "motivazione": "Il rapporto al Congresso riporta la valutazione della Defense Intelligence Agency per luglio–settembre 2024. La flotta russa risultava incapace di condurre assalti anfibi e attacchi ravvicinati a causa della pressione ucraina. I lanci di missili da crociera contro obiettivi terrestri restavano il suo ruolo principale. La valutazione riguarda le capacità della flotta nel periodo osservato.",
+        "titolo": "Funzioni ridotte e funzioni conservate dalla Flotta del Mar Nero nel 2024",
+        "motivazione": "Per luglio–settembre 2024 la DIA valutava che la flotta non fosse in grado di condurre assalti anfibi e attacchi ravvicinati, mentre i lanci di missili da crociera restavano il suo ruolo principale. Secondo la DIA il ridispiegamento non ebbe un effetto materiale sulla capacità russa di proseguire la guerra nel suo insieme. La valutazione è circoscritta al trimestre osservato.",
         "fonti": [
           {
-            "nome": "Lead Inspector General — Operation Atlantic Resolve, Quarterly Report to Congress, 1 luglio–30 settembre 2024, «UAF Pushes Russia’s Black Sea Fleet out of Crimea»",
-            "url": "https://media.defense.gov/2024/Nov/13/2003583230/-1/-1/1/OAR_Q4_SEP2024_FINAL_508.PDF",
-            "data": "2024-11-13"
+            "nome": "Special Inspector General — Operation Atlantic Resolve, rapporto al Congresso, luglio–settembre 2024, pp. 28–29",
+            "url": "https://www.stateoig.gov/uploads/report/report_pdf_file/special_ig_oar_q4.pdf",
+            "data": "2024-11-14"
           }
         ]
       },
       {
         "id": "SD-E013",
         "livello": "confermato",
-        "titolo": "Il corridoio commerciale ucraino, i volumi e l’assicurazione",
-        "motivazione": "L’annuncio ucraino dell’agosto 2023 seguì il ritiro russo dall’accordo sul grano. Nel gennaio 2026 il ministero ucraino riportò 168,9 milioni di tonnellate di merci, di cui 100 milioni di cereali, nella propria serie cumulata da settembre 2023. Marsh documenta la copertura assicurativa Unity e la sua estensione nel 2024. I volumi sono quelli dichiarati dal ministero.",
+        "titolo": "Corridoio commerciale ucraino, volumi dichiarati e copertura Unity",
+        "motivazione": "L’ONU attesta il ritiro russo dall’accordo nel luglio 2023, seguito in agosto dall’annuncio ucraino di un corridoio temporaneo. Nel gennaio 2026 il governo ucraino comunicò 168,9 milioni di tonnellate di merci, di cui 100 milioni di cereali, nella propria serie cumulata da settembre 2023. Marsh documenta l’estensione nel marzo 2024 della copertura Unity a tutte le merci non militari ammesse. Annuncio, volumi dichiarati e disponibilità di copertura attestano aspetti distinti della riapertura.",
         "fonti": [
+          {
+            "nome": "ONU — Dichiarazione del Segretario generale sulla fine della Black Sea Grain Initiative",
+            "url": "https://www.un.org/sg/en/content/sg/press-events/2023-07-17/secretary-generals-press-encounter-the-black-sea-initiative",
+            "data": "2023-07-17"
+          },
           {
             "nome": "Amministrazione marittima ucraina — Temporary corridors for merchant ships sailing to/from Ukrainian ports have been announced",
             "url": "https://marad.gov.ua/en/news/temporary-corridors-merchant-ships-sailing-ukrainian-ports-have-been-announced",
@@ -298,15 +316,16 @@
           },
           {
             "nome": "Marsh — Unity insurance facility expanded to cover all shipping to and from Ukrainian ports",
-            "url": "https://www.marsh.com/en/corp/about/news/unity-insurance-facility-expanded-to-cover-all-shipping-to-and-from-Ukrainian-ports.html"
+            "url": "https://www.marsh.com/en/corp/about/news/unity-insurance-facility-expanded-to-cover-all-shipping-to-and-from-Ukrainian-ports.html",
+            "data": "2024-03-01"
           }
         ]
       },
       {
         "id": "SD-E014",
         "livello": "confermato",
-        "titolo": "Contrazione dei flussi commerciali ucraini e russi nel 2026",
-        "motivazione": "La Commissione europea registra circa 3,5 milioni di tonnellate nell’ottobre 2025 e 0,2 milioni nell’ottobre 2026 per cereali, semi oleosi e prodotti collegati dal corridoio marittimo ucraino. OSW stima circa 310.000 barili giornalieri di greggio russo dai porti del Mar Nero nell’agosto 2026, quasi 600.000 in meno rispetto a giugno. Le due fonti misurano merci, unità e intervalli differenti. I volumi documentano le contrazioni, mentre il peso delle singole cause resta indeterminato.",
+        "titolo": "Contrazione di specifici flussi commerciali ucraini e russi nel 2026",
+        "motivazione": "La DG MOVE registra circa 3,5 milioni di tonnellate nell’ottobre 2025 e 0,2 milioni nell’ottobre 2026 di cereali, semi oleosi e prodotti collegati attraverso il corridoio ucraino. OSW stima circa 310.000 barili al giorno di greggio russo attraverso i porti del Mar Nero nell’agosto 2026, quasi 600.000 in meno rispetto a giugno, e descrive danni portuali e sospensioni di attività da entrambe le parti. Le serie riguardano merci, unità e intervalli differenti e non isolano il peso delle singole cause.",
         "fonti": [
           {
             "nome": "Commissione europea, DG MOVE — Solidarity Lanes, ottobre 2025",
@@ -328,30 +347,164 @@
       {
         "id": "SD-E015",
         "livello": "plausibile",
-        "titolo": "Espansione geografica della contestazione marittima",
-        "motivazione": "Il rapporto statunitense documenta lo spostamento di unità russe dalla Crimea verso porti più a est nel Mar Nero. Reuters riporta, sulla base di una fonte del servizio di sicurezza ucraino, un attacco ucraino contro una petroliera nel Mediterraneo nel dicembre 2025. Questo episodio indica una possibile estensione geografica delle azioni. Gli effetti persistenti sulle attività marittime fuori dal Mar Nero restano da accertare.",
+        "titolo": "Estensione della pressione dal Mar Nero al Mediterraneo",
+        "motivazione": "Il divario navale iniziale e l’evoluzione dal settore nord-occidentale alla Crimea e ai porti orientali sono documentati da Delanoë, Sutton e dal rapporto al Congresso. Reuters riferisce un attacco a una petroliera nel Mediterraneo nel dicembre 2025 sulla base di una fonte ucraina e documenta con maggiore riscontro gli episodi presso la Libia del novembre 2026. La successione indica estensione geografica delle azioni. La continuità dei loro effetti fuori dal Mar Nero resta da accertare.",
         "fonti": [
           {
-            "nome": "Lead Inspector General — Operation Atlantic Resolve, rapporto trimestrale al Congresso, luglio–settembre 2024",
-            "url": "https://media.defense.gov/2024/Nov/13/2003583230/-1/-1/1/OAR_Q4_SEP2024_FINAL_508.PDF",
-            "data": "2024-11-13"
+            "nome": "Igor Delanoë, FPRI — Russia’s Black Sea Fleet in the “Special Military Operation” in Ukraine",
+            "url": "https://www.fpri.org/article/2024/02/russias-black-sea-fleet-in-the-special-military-operation-in-ukraine/",
+            "data": "2024-02-07"
+          },
+          {
+            "nome": "H. I. Sutton, RUSI — Uncrewed Platforms Have Been Critical to Ukraine’s Success in the Black Sea",
+            "url": "https://www.rusi.org/explore-our-research/publications/commentary/uncrewed-platforms-have-been-critical-ukraines-success-black-sea",
+            "data": "2024-08-20"
+          },
+          {
+            "nome": "Special Inspector General — Operation Atlantic Resolve, rapporto al Congresso, luglio–settembre 2024, pp. 28–29",
+            "url": "https://www.stateoig.gov/uploads/report/report_pdf_file/special_ig_oar_q4.pdf",
+            "data": "2024-11-14"
           },
           {
             "nome": "Reuters — Ukraine strikes Russian ‘shadow fleet’ tanker in Mediterranean",
             "url": "https://www.reuters.com/business/aerospace-defense/ukraine-hits-russian-shadow-fleet-tanker-mediterranean-first-time-sbu-source-2025-12-19/",
             "data": "2025-12-19"
+          },
+          {
+            "nome": "Lina Golovnya, Reuters (via Internazionale) — Ukraine sinks Russian warship in Libya as conflict spreads beyond Europe",
+            "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/23/zelenskiy-says-ukraine-sank-russian-corvette-near-libya-s-coast-hit-cargo-ship",
+            "data": "2026-11-23"
           }
         ]
       },
       {
         "id": "SD-E016",
         "livello": "confermato",
-        "titolo": "Riproducibilità della componente navale senza equipaggio",
-        "motivazione": "Il ministero della Difesa ucraino documenta la crescita del numero di produttori nazionali di droni navali. Sutton ricostruisce la continuità del loro impiego e la successione delle piattaforme. Nel giugno 2026 la Norvegia ha annunciato fondi per sviluppo e acquisizione, incluse forniture delle industrie norvegese e ucraina. Mancano dati pubblici sufficienti per misurare il rapporto tra consumo e reintegro dei mezzi.",
+        "titolo": "Programmi produttivi e acquisizione della componente navale senza equipaggio",
+        "motivazione": "Il ministero della Difesa ucraino include i sistemi marittimi senza equipaggio nelle aree finanziabili da Brave1. Sutton documenta l’evoluzione della componente nel 2022–2024. La Norvegia ha annunciato nel 2026 finanziamenti per sviluppo e acquisizione con forniture da entrambe le industrie nazionali. Queste fonti attestano programmi e sostegno industriale. Mancano serie pubbliche sufficienti per stimare il rapporto fra perdite e reintegro o la capacità di sostenerlo nel lungo periodo.",
         "fonti": [
           {
             "nome": "Ministero della Difesa ucraino — Brave1: Ukraine’s defence tech cluster",
             "url": "https://mod.gov.ua/en/explainers/brave1-ukraine-defense-tech-cluster"
+          },
+          {
+            "nome": "H. I. Sutton, RUSI — Uncrewed Platforms Have Been Critical to Ukraine’s Success in the Black Sea",
+            "url": "https://www.rusi.org/explore-our-research/publications/commentary/uncrewed-platforms-have-been-critical-ukraines-success-black-sea",
+            "data": "2024-08-20"
+          },
+          {
+            "nome": "Governo norvegese — Norway to provide NOK 1.2 billion for maritime drones for Ukraine",
+            "url": "https://www.regjeringen.no/en/whats-new/norway-to-provide-nok-1.2-billion-for-maritime-drones-for-ukraine/id3164745/",
+            "data": "2026-06-09"
+          }
+        ]
+      },
+      {
+        "id": "SD-E017",
+        "livello": "confermato",
+        "titolo": "Effetti funzionali sulla Russia: ridispiegamento, protezione e costi del traffico",
+        "motivazione": "Il Centre for Information Resilience documenta il ritiro russo dall’Isola dei Serpenti. Il rapporto al Congresso documenta ridispiegamento e danni, insieme alle funzioni militari ridotte o conservate. Delanoë descrive l’adattamento delle missioni di protezione della flotta. OSW rileva rincari di noli e assicurazioni e interruzioni di attività portuali nel 2026. Sono effetti osservati sulla postura navale russa e sui traffici esposti. Le fonti non ne quantificano il costo russo complessivo.",
+        "fonti": [
+          {
+            "nome": "Special Inspector General — Operation Atlantic Resolve, rapporto al Congresso, luglio–settembre 2024, pp. 28–29",
+            "url": "https://www.stateoig.gov/uploads/report/report_pdf_file/special_ig_oar_q4.pdf",
+            "data": "2024-11-14"
+          },
+          {
+            "nome": "Centre for Information Resilience — Indagine sull’Isola dei Serpenti",
+            "url": "https://www.info-res.org/app/uploads/2024/11/INV48-Snake-Island-.pdf"
+          },
+          {
+            "nome": "Igor Delanoë, FPRI — Russia’s Black Sea Fleet in the “Special Military Operation” in Ukraine",
+            "url": "https://www.fpri.org/article/2024/02/russias-black-sea-fleet-in-the-special-military-operation-in-ukraine/",
+            "data": "2024-02-07"
+          },
+          {
+            "nome": "Iwona Wiśniewska e Filip Rudnik, OSW — Ukraine’s Black Sea attacks take a toll on Russia’s economy",
+            "url": "https://www.osw.waw.pl/en/publikacje/analizy/2026-09-14/ataki-ukrainskie-na-morzu-czarnym-uderzaja-w-rosyjska-gospodarke",
+            "data": "2026-09-14"
+          }
+        ]
+      },
+      {
+        "id": "SD-E018",
+        "livello": "plausibile",
+        "titolo": "Wonsan, risorse impiegate dalla Corea del Nord e sostegno sovietico",
+        "motivazione": "La storia della US Navy descrive il contributo sovietico e giudica contenuto l’impiego di equipaggiamento, personale e addestramento in relazione agli effetti ottenuti. La valutazione è qualitativa. Le fonti non offrono una contabilità delle risorse assorbite né una ripartizione fra Corea del Nord e URSS.",
+        "fonti": [
+          {
+            "nome": "James A. Field Jr., Naval History and Heritage Command — History of United States Naval Operations: Korea, cap. 8, parte 2, «The Opening of Wonsan and Chinnampo»",
+            "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/h/history-us-naval-operations-korea/chapter8-on-border.html"
+          },
+          {
+            "nome": "Lynn Montross e Nicholas A. Canzona, U.S. Marine Corps — U.S. Marine Operations in Korea, vol. III, cap. II, «Marine Air First at Objective» (riproduzione)",
+            "url": "https://www.hellenicaworld.com/Military/Literature/NCanzona/en/USMarineOperationsKorea3.html"
+          }
+        ]
+      },
+      {
+        "id": "SD-E019",
+        "livello": "plausibile",
+        "titolo": "Mar Nero nel novembre 2026, lanci navali e limitazioni alle uscite",
+        "motivazione": "Ukrinform riporta che il portavoce della marina ucraina descrisse lanci russi da sommergibili in mare e da unità di superficie in porto. ISW riferisce la sua attribuzione delle limitazioni alle uscite alla minaccia dei droni ucraini. Le due pubblicazioni riportano dichiarazioni della stessa parte in guerra. La frequenza delle uscite e il peso causale della minaccia non risultano verificati in modo indipendente da queste fonti.",
+        "fonti": [
+          {
+            "nome": "Ukrinform — Dichiarazioni del portavoce della marina ucraina Dmytro Pletenchuk sui lanci dal Mar Nero",
+            "url": "https://www.ukrinform.ua/rubric-ato/4186661-rosia-vperse-za-piv-roku-vivela-svoi-korabli-v-corne-more-bulo-ponad-20-puskiv-pletencuk.html",
+            "data": "2026-11-20"
+          },
+          {
+            "nome": "Institute for the Study of War e Critical Threats Project — Russian Offensive Campaign Assessment, 27 novembre 2026",
+            "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-27-2026",
+            "data": "2026-11-27"
+          }
+        ]
+      },
+      {
+        "id": "SD-E020",
+        "livello": "confermato",
+        "titolo": "Azioni ucraine presso la Libia nel novembre 2026",
+        "motivazione": "Reuters riferisce la rivendicazione ucraina e la conferma delle autorità della Libia orientale sulla presenza della corvetta a Bengasi. L’agenzia ha verificato i filmati dei due episodi, che mostrano navi in fiamme. Il riscontro riguarda gli episodi e l’esposizione di unità russe. La durata degli effetti sulla presenza navale russa nel Mediterraneo resta da accertare.",
+        "fonti": [
+          {
+            "nome": "Lina Golovnya, Reuters (via Internazionale) — Ukraine sinks Russian warship in Libya as conflict spreads beyond Europe",
+            "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/23/zelenskiy-says-ukraine-sank-russian-corvette-near-libya-s-coast-hit-cargo-ship",
+            "data": "2026-11-23"
+          }
+        ]
+      },
+      {
+        "id": "SD-E021",
+        "livello": "plausibile",
+        "titolo": "Persistenza e mutamento della pressione ucraina nel Mar Nero",
+        "motivazione": "Sutton ricostruisce il passaggio dalle restrizioni costiere del 2022 alla pressione più ampia del 2023–2024. Il rapporto al Congresso documenta gli effetti sulle funzioni russe nel 2024. OSW registra nuove perturbazioni marittime nel 2026. Le fonti coprono fasi differenti e permettono di seguire la persistenza su più anni, senza misurare la continuità o l’intensità della pressione per ogni intervallo.",
+        "fonti": [
+          {
+            "nome": "H. I. Sutton, RUSI — Uncrewed Platforms Have Been Critical to Ukraine’s Success in the Black Sea",
+            "url": "https://www.rusi.org/explore-our-research/publications/commentary/uncrewed-platforms-have-been-critical-ukraines-success-black-sea",
+            "data": "2024-08-20"
+          },
+          {
+            "nome": "Special Inspector General — Operation Atlantic Resolve, rapporto al Congresso, luglio–settembre 2024, pp. 28–29",
+            "url": "https://www.stateoig.gov/uploads/report/report_pdf_file/special_ig_oar_q4.pdf",
+            "data": "2024-11-14"
+          },
+          {
+            "nome": "Iwona Wiśniewska e Filip Rudnik, OSW — Ukraine’s Black Sea attacks take a toll on Russia’s economy",
+            "url": "https://www.osw.waw.pl/en/publikacje/analizy/2026-09-14/ataki-ukrainskie-na-morzu-czarnym-uderzaja-w-rosyjska-gospodarke",
+            "data": "2026-09-14"
+          }
+        ]
+      },
+      {
+        "id": "SD-E022",
+        "livello": "plausibile",
+        "titolo": "Onere economico ucraino, risorse documentate e limiti del bilancio",
+        "motivazione": "Per una dotazione con supporto, UNITED24 indica un valore di 250.000 dollari nella sua campagna di raccolta fondi. La Norvegia annuncia 1,2 miliardi di corone norvegesi per sviluppo e acquisizione nel 2026. Il primo importo è un valore dichiarato per la raccolta, il secondo uno stanziamento esterno annunciato. Nessuno dei due esprime la spesa consuntivata dall’Ucraina. L’assenza di equipaggio a bordo può preservare competenze in caso di perdita del mezzo. Restano indeterminati la sostenibilità economica, l’eventuale risparmio netto e il costo complessivo della campagna, comprese perdite, reintegro, personale e sostegno.",
+        "fonti": [
+          {
+            "nome": "UNITED24 — The Naval Fleet of Drones, domanda sul perimetro della raccolta fondi",
+            "url": "https://u24.gov.ua/navaldrones"
           },
           {
             "nome": "Governo norvegese — Norway to provide NOK 1.2 billion for maritime drones for Ukraine",
@@ -366,20 +519,58 @@
         ]
       },
       {
-        "id": "SD-E017",
-        "livello": "confermato",
-        "titolo": "Oneri militari e commerciali imposti alla Russia",
-        "motivazione": "Il rapporto statunitense documenta danni e ridispiegamento. Delanoë ricostruisce l’aumento delle missioni di protezione e rilevamento svolte dalla flotta russa. OSW registra contrazioni nei flussi di esportazione e rincari dei noli e delle assicurazioni. Le fonti documentano singole voci di onere. Manca una stima complessiva.",
+        "id": "SD-E023",
+        "livello": "plausibile",
+        "titolo": "Autunno 2023–autunno 2024, pressione navale e ripresa commerciale in parallelo",
+        "motivazione": "Sutton ricostruisce l’evoluzione della componente senza equipaggio nel periodo. Il rapporto al Congresso collega l’arretramento russo a una maggiore libertà di movimento per gli scambi ucraini. La Commissione documenta i flussi per il corridoio nell’ottobre 2024 e Marsh l’estensione della copertura nello stesso anno. Le fonti documentano la concomitanza dei fenomeni. Il peso di ciascun fattore nella ripresa commerciale non è isolabile.",
         "fonti": [
           {
-            "nome": "Lead Inspector General — Operation Atlantic Resolve, rapporto trimestrale al Congresso, luglio–settembre 2024",
-            "url": "https://media.defense.gov/2024/Nov/13/2003583230/-1/-1/1/OAR_Q4_SEP2024_FINAL_508.PDF",
-            "data": "2024-11-13"
+            "nome": "H. I. Sutton, RUSI — Uncrewed Platforms Have Been Critical to Ukraine’s Success in the Black Sea",
+            "url": "https://www.rusi.org/explore-our-research/publications/commentary/uncrewed-platforms-have-been-critical-ukraines-success-black-sea",
+            "data": "2024-08-20"
           },
+          {
+            "nome": "Special Inspector General — Operation Atlantic Resolve, rapporto al Congresso, luglio–settembre 2024, pp. 28–29",
+            "url": "https://www.stateoig.gov/uploads/report/report_pdf_file/special_ig_oar_q4.pdf",
+            "data": "2024-11-14"
+          },
+          {
+            "nome": "Commissione europea, DG MOVE — Solidarity Lanes, ottobre 2024",
+            "url": "https://transport.ec.europa.eu/news-events/news/solidarity-lanes-latest-figures-october-2024-2024-11-20_en",
+            "data": "2024-11-20"
+          },
+          {
+            "nome": "Marsh — Unity insurance facility expanded to cover all shipping to and from Ukrainian ports",
+            "url": "https://www.marsh.com/en/corp/about/news/unity-insurance-facility-expanded-to-cover-all-shipping-to-and-from-Ukrainian-ports.html",
+            "data": "2024-03-01"
+          }
+        ]
+      },
+      {
+        "id": "SD-E024",
+        "livello": "plausibile",
+        "titolo": "Equilibrio conteso nel Mar Nero dopo il vantaggio navale russo iniziale",
+        "motivazione": "Le fonti documentano il vantaggio convenzionale iniziale della Russia, il suo ridispiegamento, le funzioni navali conservate, la riapertura di traffici ucraini e la loro successiva contrazione. Valutarli come segno di un controllo marittimo russo incompleto è una sintesi dell’articolo. I flussi commerciali misurati sono parziali e non costituiscono da soli una misura del controllo del mare.",
+        "fonti": [
           {
             "nome": "Igor Delanoë, FPRI — Russia’s Black Sea Fleet in the “Special Military Operation” in Ukraine",
             "url": "https://www.fpri.org/article/2024/02/russias-black-sea-fleet-in-the-special-military-operation-in-ukraine/",
             "data": "2024-02-07"
+          },
+          {
+            "nome": "Special Inspector General — Operation Atlantic Resolve, rapporto al Congresso, luglio–settembre 2024, pp. 28–29",
+            "url": "https://www.stateoig.gov/uploads/report/report_pdf_file/special_ig_oar_q4.pdf",
+            "data": "2024-11-14"
+          },
+          {
+            "nome": "Commissione europea, DG MOVE — Solidarity Lanes, ottobre 2024",
+            "url": "https://transport.ec.europa.eu/news-events/news/solidarity-lanes-latest-figures-october-2024-2024-11-20_en",
+            "data": "2024-11-20"
+          },
+          {
+            "nome": "Commissione europea, DG MOVE — Solidarity Lanes, ottobre 2026",
+            "url": "https://transport.ec.europa.eu/news-events/news/solidarity-lanes-latest-figures-october-2026-2026-11-19_en",
+            "data": "2026-11-19"
           },
           {
             "nome": "Iwona Wiśniewska e Filip Rudnik, OSW — Ukraine’s Black Sea attacks take a toll on Russia’s economy",
