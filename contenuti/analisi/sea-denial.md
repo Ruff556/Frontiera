@@ -8,6 +8,14 @@ teatro: ""
 domini: []
 sistemi_citati: []
 immagine:
+  file: /immagini/strategia/sea-denial/copertina.webp
+  alt: "Due droni navali Sea Baby attraversano il mare mosso; sul secondo sventola la bandiera ucraina."
+  didascalia: "Due Sea Baby di nuova generazione in una fotografia diffusa dalla SBU il 22 ottobre 2025."
+  credito: "Servizio di sicurezza dell’Ucraina (SBU; conversione in WebP)"
+  fonte: "https://ssu.gov.ua/novyny/sbu-prodemonstruvala-nove-pokolinnia-lehendarnykh-morskykh-droniv-sea-baby-video"
+  licenza: "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/"
+  fit: cover
+  posizione: center bottom
 immagini_inline:
   matrice_confronto_storico:
     file: /immagini/strategia/sea-denial/matrice-confronto-storico.webp
