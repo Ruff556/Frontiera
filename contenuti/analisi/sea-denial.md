@@ -1,8 +1,8 @@
 ---
 titolo: "Sea denial, la contestazione del potere navale"
-slug: ""
+slug: sea-denial
 data: ""
-sezione: ""
+sezione: Strategia
 sommario: ""
 teatro: ""
 domini: []
