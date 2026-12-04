@@ -7,7 +7,13 @@
   var scrim = document.getElementById("scrim");
   if (!burger || !menu || !scrim) return;
 
+  var root = document.documentElement;
+  var readingPosition = null;
+
   function open() {
+    readingPosition = { x: window.scrollX, y: window.scrollY };
+    root.style.setProperty("--mobile-menu-top", -readingPosition.y + "px");
+    root.classList.add("mobile-menu-open");
     menu.classList.add("open");
     scrim.classList.add("open");
     burger.classList.add("open");
@@ -25,7 +31,13 @@
     burger.setAttribute("aria-label", "Apri menù");
     menu.setAttribute("aria-hidden", "true");
     menu.setAttribute("inert", "");
-    if (returnFocus && focusInside) burger.focus();
+    if (readingPosition) {
+      root.classList.remove("mobile-menu-open");
+      root.style.removeProperty("--mobile-menu-top");
+      window.scrollTo({ left: readingPosition.x, top: readingPosition.y, behavior: "instant" });
+      readingPosition = null;
+    }
+    if (returnFocus && focusInside) burger.focus({ preventScroll: true });
   }
   burger.addEventListener("click", function () {
     menu.classList.contains("open") ? close() : open();
