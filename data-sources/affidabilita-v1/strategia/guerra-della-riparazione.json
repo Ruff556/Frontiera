@@ -1,0 +1,113 @@
+{
+  "versione": 1,
+  "dataset": "guerra-della-riparazione",
+  "ambiti": {
+    "contenuti/analisi/guerra-della-riparazione.md": [
+      {
+        "id": "GR-E001",
+        "livello": "confermato",
+        "titolo": "Due gruppi nel consuntivo americano del 15 agosto 2023",
+        "motivazione": "L’audit, sezione Findings, pp. 5–7 e tabella 2, distingue 609 articoli PDA arrivati non idonei a un centro statunitense prima del trasferimento e 40 restituiti dagli ucraini per lavori complessi o danni di guerra. Il totale 649 riguarda il centro, non il totale delle riparazioni ucraine.",
+        "fonti": [
+          {
+            "nome": "DoD OIG, DODIG-2025-002, pp. 5–7 e tabella 2",
+            "url": "https://media.defense.gov/2024/Oct/10/2003562701/-1/-1/1/DODIG-2025-002_REDACTED%20SECURE.PDF#page=13",
+            "data": "2024-10-08"
+          }
+        ]
+      },
+      {
+        "id": "GR-E002",
+        "livello": "confermato",
+        "titolo": "La Yorktown tornò in servizio mentre i lavori continuavano",
+        "motivazione": "Il GAO registra il rientro della portaerei alla flotta dopo tre giorni di lavori. Il Naval Sea Systems Command attesta che operai del cantiere e personale di supporto proseguirono il lavoro dopo la partenza. Il caso non misura la durata tipica di un ripristino.",
+        "fonti": [
+          {
+            "nome": "GAO, Navy Ships: Timely Actions Needed to Improve Planning and Develop Capabilities for Battle Damage Repair, p. 3",
+            "url": "https://www.gao.gov/assets/gao-21-246.pdf#page=8"
+          },
+          {
+            "nome": "Naval Sea Systems Command, Battle of Midway, nota sulla Yorktown",
+            "url": "https://www.navsea.navy.mil/Resources/Battle-of-Midway/"
+          }
+        ]
+      },
+      {
+        "id": "GR-E003",
+        "livello": "plausibile",
+        "titolo": "Il rendiconto delle Forze logistiche ucraine nel primo semestre 2024",
+        "motivazione": "Il Ministero della Difesa ucraino attribuisce alle proprie basi oltre 2.500 unità di equipaggiamento ripristinate, di cui oltre 1.500 dalle squadre mobili. È un dato ufficiale aggregato senza serie indipendente, tempi di indisponibilità o definizioni sufficienti a raccordarlo all’audit statunitense.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino, Logistics Forces of the Armed Forces of Ukraine",
+            "url": "https://mod.gov.ua/en/about-us/logistics-forces-of-the-armed-forces-of-ukraine"
+          }
+        ]
+      },
+      {
+        "id": "GR-E004",
+        "livello": "confermato",
+        "titolo": "I lavori in corso nell’istantanea dell’ispettorato americano",
+        "motivazione": "L’ispettorato indica 56 articoli ancora in lavorazione alla stessa data in cui ne attribuisce 649 al lavoro completato. I due numeri non misurano il tempo di attesa né l’arretrato dell’intera forza ucraina.",
+        "fonti": [
+          {
+            "nome": "DoD OIG, DODIG-2025-002, Findings, pp. 5–6",
+            "url": "https://media.defense.gov/2024/Oct/10/2003562701/-1/-1/1/DODIG-2025-002_REDACTED%20SECURE.PDF#page=13",
+            "data": "2024-10-08"
+          }
+        ]
+      },
+      {
+        "id": "GR-E005",
+        "livello": "confermato",
+        "titolo": "Consegna registrata e ricezione fisica nei dati statunitensi",
+        "motivazione": "Il GAO ha rilevato casi di materiale registrato come consegnato mentre era ancora in transito. La raccomandazione 2 è chiusa: nel giugno 2024 il manuale statunitense ha chiarito la definizione. L’audit non misura la disponibilità delle unità ucraine.",
+        "fonti": [
+          {
+            "nome": "GAO, GAO-24-106289, What GAO Found e raccomandazione 2",
+            "url": "https://www.gao.gov/products/gao-24-106289",
+            "data": "2024-03-13"
+          }
+        ]
+      },
+      {
+        "id": "GR-E006",
+        "livello": "confermato",
+        "titolo": "L’ammissibilità delle spese di manutenzione e riparazione nell’assistenza UE",
+        "motivazione": "La decisione 2023/810 inserisce manutenzione e riparazione nel perimetro dell’assistenza e stabilisce l’ammissibilità delle relative spese dal 17 ottobre 2022. L’atto non certifica esborsi effettivi o mezzi rientrati.",
+        "fonti": [
+          {
+            "nome": "Consiglio dell’Unione europea, decisione (PESC) 2023/810, art. 1",
+            "url": "https://eur-lex.europa.eu/eli/dec/2023/810/oj",
+            "data": "2023-04-13"
+          }
+        ]
+      },
+      {
+        "id": "GR-E007",
+        "livello": "confermato",
+        "titolo": "Assistenza contabilizzata e restituzione fisica sono atti diversi",
+        "motivazione": "Nel quadro bilateralmente definito, il punto 4 della figura USAI.F1 ammette fra l’assistenza USAI anche i fondi spesi per tentare i lavori; il § USAI.6.4.1.2 disciplina separatamente la prova della restituzione fisica dei beni ucraini riparati. È una norma di rendicontazione, non una serie di risultati.",
+        "fonti": [
+          {
+            "nome": "Defense Security Cooperation Agency, memorandum 26-40, figura USAI.F1 e § USAI.6.4.1.2",
+            "url": "https://samm.dsca.mil/policy-memoranda/dsca-26-40",
+            "data": "2026-10-22"
+          }
+        ]
+      },
+      {
+        "id": "GR-E008",
+        "livello": "plausibile",
+        "titolo": "Ripristino delle attività industriali danneggiate in Ucraina",
+        "motivazione": "Il Ministero della Difesa ucraino dichiara che le imprese sostenute hanno ricevuto oltre 1,5 miliardi di grivne per riprendere le attività. La comunicazione non disaggrega la quota per il settore della riparazione né collega somme e tempi di rientro dei mezzi.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino, MoD allocates over UAH 1.5 billion to restore the operations of defense industry enterprises",
+            "url": "https://mod.gov.ua/en/news/mo-d-allocates-over-uah-1-5-billion-to-restore-the-operations-of-defense-industry-enterprises"
+          }
+        ]
+      }
+    ]
+  }
+}
