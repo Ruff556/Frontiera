@@ -118,7 +118,7 @@ A mutare sono anche alcune delle componenti dell'**onere economico** sostenuto p
 
 La comparazione storica ci ha mostrato come molte delle proprietà della contestazione marittima osservate nel caso ucraino avessero già assunto particolare rilievo in precedenti esperienze. A distinguere quella ucraina è soprattutto **la scala e le modalità attraverso cui queste proprietà si esprimono congiuntamente**: pur muovendo da una condizione di marcata inferiorità navale convenzionale, l'Ucraina ha progressivamente ampliato lo spazio marittimo entro cui è riuscita a condizionare le attività della flotta avversaria, incidendo su un numero crescente delle sue funzioni e sviluppando, nel corso stesso del conflitto, le capacità necessarie a perpetuarne la contestazione.
 
-{% figura immagini_inline.matrice_confronto_storico, "3/4" %}
+{% figura immagini_inline.matrice_confronto_storico, "4/4" %}
 
 Occorre dunque interrogarsi sulle condizioni che hanno reso possibile questa configurazione: **quali trasformazioni nelle capacità militari e nelle loro modalità di esercizio hanno consentito all'Ucraina di conferire alla propria contestazione marittima una simile portata?**
 
