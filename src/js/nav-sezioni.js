@@ -513,16 +513,26 @@
   var STEP = 22; // px per sezione nel rullino
   var position = 0;
   var selected = 0;
+  var tickBlockedByActivation = false;
+  var tickAccepted = false;
 
   function hapticPulse(duration) {
-    if (typeof navigator === "undefined" || typeof navigator.vibrate !== "function") return;
+    if (typeof navigator === "undefined" || typeof navigator.vibrate !== "function") return false;
     try {
-      navigator.vibrate(duration);
-    } catch (e) {}
+      return navigator.vibrate(duration);
+    } catch (e) {
+      return false;
+    }
   }
 
-  function hapticTick() {
-    hapticPulse(28);
+  function hapticTick(ev) {
+    if (typeof navigator.vibrate !== "function") return;
+    // Il primo contatto touch attiva la pagina solo al rilascio.
+    if (ev.isTrusted && ev.pointerType === "touch" && navigator.userActivation?.hasBeenActive === false) {
+      tickBlockedByActivation = true;
+    } else if (hapticPulse(28)) {
+      tickAccepted = true;
+    }
   }
 
   function hapticMenu() {
@@ -556,11 +566,11 @@
     }
   }
 
-  function setSelected(idx, showPop) {
+  function setSelected(idx, showPop, ev) {
     idx = Math.max(0, Math.min(sections.length - 1, idx));
     if (idx !== selected) {
       selected = idx;
-      hapticTick();
+      hapticTick(ev);
     }
     if (showPop) {
       popupText.textContent = sections[selected].title;
@@ -568,7 +578,7 @@
     }
   }
 
-  var dragging = false;
+  var dragPointerId = null;
   var startY = 0;
   var startPos = 0;
   var moved = false;
@@ -577,8 +587,11 @@
   capsule.addEventListener(
     "pointerdown",
     function (ev) {
-      dragging = true;
+      if (dragPointerId !== null) return;
+      dragPointerId = ev.pointerId;
       moved = false;
+      tickBlockedByActivation = false;
+      tickAccepted = false;
       startY = ev.clientY;
       startPos = activeIndex >= 0 ? activeIndex : 0;
       position = startPos;
@@ -587,7 +600,7 @@
         clearTimeout(popupHideT);
         popupHideT = null;
       }
-      setSelected(startPos, true);
+      setSelected(startPos, true, ev);
       renderRoll(startPos);
       try {
         capsule.setPointerCapture(ev.pointerId);
@@ -598,7 +611,7 @@
   );
 
   capsule.addEventListener("pointermove", function (ev) {
-    if (!dragging) return;
+    if (ev.pointerId !== dragPointerId) return;
     var dy = ev.clientY - startY;
     if (Math.abs(dy) > 3) {
       // Vero trascinamento: se il menu era aperto va chiuso, poi il rullino
@@ -609,24 +622,31 @@
     var pos = startPos - dy / STEP;
     pos = Math.max(0, Math.min(sections.length - 1, pos));
     renderRoll(pos);
-    setSelected(Math.round(pos), true);
+    setSelected(Math.round(pos), true, ev);
   });
 
   function endDrag(ev) {
-    if (!dragging) return;
-    dragging = false;
+    if (ev.pointerId !== dragPointerId) return;
+    dragPointerId = null;
     capsule.classList.remove("is-dragging");
     try {
       capsule.releasePointerCapture(ev.pointerId);
     } catch (e) {}
-    if (moved) {
+    var released = ev.type === "pointerup";
+    if (released && moved) {
+      if (
+        ev.isTrusted && selected !== startPos && tickBlockedByActivation &&
+        !tickAccepted && navigator.userActivation?.hasBeenActive
+      ) {
+        hapticPulse(16);
+      }
       renderRoll(selected);
       goTo(selected, true, false);
       popupHideT = setTimeout(function () {
         popup.classList.remove("is-open");
       }, 520);
     } else {
-      // Tap breve, senza movimento significativo → menu-indice (toggle).
+      // Ripristina la tacca attiva quando il gesto non conferma una selezione.
       if (popupHideT) {
         clearTimeout(popupHideT);
         popupHideT = null;
@@ -634,7 +654,7 @@
       popup.classList.remove("is-open");
       selected = activeIndex >= 0 ? activeIndex : 0;
       renderRoll(selected);
-      toggleMenu(false);
+      if (released) toggleMenu(false); // Tap breve → menu-indice.
     }
   }
   capsule.addEventListener("pointerup", endDrag);
@@ -642,7 +662,7 @@
 
   // Rest position del rullino segue la sezione attiva (quando non si trascina).
   listeners.push(function (idx) {
-    if (dragging) return;
+    if (dragPointerId !== null) return;
     selected = idx;
     renderRoll(idx);
   });
@@ -915,7 +935,7 @@
         setupObserver();
         setupStartObserver();
         computeActive();
-        if (!dragging) renderRoll(activeIndex >= 0 ? activeIndex : 0);
+        if (dragPointerId === null) renderRoll(activeIndex >= 0 ? activeIndex : 0);
       }, 150);
     },
     { passive: true }
