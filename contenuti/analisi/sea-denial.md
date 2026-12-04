@@ -1,12 +1,12 @@
 ---
 titolo: "Sea denial, la contestazione del potere navale"
 slug: sea-denial
-data: ""
+data: "2026-12-04"
 sezione: Strategia
-sommario: ""
-teatro: ""
-domini: []
-sistemi_citati: []
+sommario: "Dalle mine di Wonsan ai mezzi navali senza equipaggio ucraini: un'indagine storico-comparativa sulle trasformazioni delle capacità necessarie a sostenere il sea denial e sulle nuove possibilità di esercizio del potere navale."
+teatro: "Ucraina · Mar Nero"
+domini: [mare, aria, droni, industria]
+sistemi_citati: [Exocet, Neptune, Harpoon, Sea Baby, Magura, Magura V6P, Su-30, Starlink, DELTA]
 immagine:
   file: /immagini/strategia/sea-denial/copertina.webp
   alt: "Due droni navali Sea Baby attraversano il mare mosso; sul secondo sventola la bandiera ucraina."
@@ -40,6 +40,18 @@ immagini_inline:
     licenza: "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/"
     fit: contain
 infobox:
+  tipo: 2
+  titolo: "Le nuove forme del potere navale"
+  voci:
+    - occhiello: "Rinnovare"
+      titolo: "La capacità oltre il mezzo"
+      testo: "La produzione di nuovi mezzi navali senza equipaggio può accompagnarsi alla conservazione delle competenze operative. La separazione fra mezzo e personale modifica la composizione delle risorse da reintegrare."
+    - occhiello: "Diversificare"
+      titolo: "Disaggregare le funzioni"
+      testo: "Dall'offensiva antinave alla ricognizione e al contrasto dell'attività aerea, piattaforme di diversa specializzazione permettono di accedere ad alcune delle funzioni tradizionalmente concentrate nelle grandi unità navali."
+    - occhiello: "Estendere"
+      titolo: "La presenza oltre la costa"
+      testo: "I mezzi navali senza equipaggio e le infrastrutture di comunicazione e informazione concorrono ad ampliare le possibilità di azione in mare, senza richiedere una corrispondente presenza di unità con equipaggio."
 ---
 
 All'inizio dell'invasione su vasta scala dell'Ucraina, la sproporzione fra le forze navali dei due paesi sembrava assicurare alla Russia un'ampia libertà d'azione nel Mar Nero. Eppure, già nel corso del 2022, le capacità antinave ucraine cominciarono a limitare le possibilità d'impiego della flotta russa. Negli anni successivi, la contestazione ucraina si estese ben oltre le acque prossime alle proprie coste, inducendo la Russia a trasferire parte delle sue unità navali dalla Crimea verso le basi orientali del Mar Nero. {% affV1 "SD-E001" %}
@@ -149,3 +161,13 @@ Le dimensioni contenute degli USV e la loro **ridotta osservabilità** hanno con
 Alla base di questa evoluzione vi è anche lo sviluppo delle **infrastrutture di comunicazione e informazione**. La separazione fisica fra il mezzo navale e il personale che ne conduce l'attività attribuisce particolare importanza alla disponibilità di collegamenti a distanza, per i quali le moderne reti satellitari, come [Starlink](/schede/starlink/), hanno assunto un ruolo significativo. {% affV1 "SD-E030" %} Parallelamente, le forze ucraine hanno sviluppato strumenti per l'integrazione delle informazioni e il coordinamento di piattaforme operanti in domini differenti, come [DELTA](/schede/delta/). {% affV1 "SD-E031" %}
 
 L'estensione delle possibilità di azione ucraine è dunque espressione di una trasformazione che interessa tanto i mezzi navali quanto l'apparato attraverso cui vengono impiegati. Nel febbraio del 2026, uno studio dell'Institut français des relations internationales (Ifri) riconduceva l'evoluzione della campagna ucraina al passaggio **da impieghi episodici di mezzi navali senza equipaggio a un sistema operativo multidominio**. {% affV1 "SD-E032" %} Alla crescente varietà delle funzioni esercitabili attraverso queste piattaforme si è così accompagnata una **trasformazione delle condizioni attraverso cui l'Ucraina può esprimere la propria presenza militare in mare**.
+
+## Una nuova dimensione del sea denial
+
+Le esperienze storiche attraverso cui abbiamo introdotto la nostra analisi testimoniano la varietà delle risorse mediante cui è possibile contendere a una potenza navale superiore l'utilizzo del mare. Dalle mine impiegate a Wonsan alle capacità aeronavali argentine nelle Falkland, fino alla costruzione di una propria componente marittima da parte dei Sea Tigers, abbiamo osservato come attori caratterizzati da differenti disponibilità di risorse militari siano riusciti a esercitare forme di contestazione di notevole efficacia. L'esperienza ucraina si inserisce in questa tradizione, offrendo al contempo una testimonianza di come stiano cambiando le condizioni attraverso cui una simile contestazione può essere esercitata.
+
+Nel corso del conflitto, l'Ucraina ha sviluppato una componente navale che, dalle prime attività offensive contro le unità della flotta russa, è venuta progressivamente ad assolvere una più ampia varietà di funzioni militari. Particolare significato assume, in questa evoluzione, il processo di **disaggregazione funzionale** che abbiamo delineato: alla relativa semplicità delle singole piattaforme si accompagna la crescente complessità dell'apparato attraverso cui queste vengono impiegate. **La complessità della capacità militare viene così distribuita fra i mezzi, le infrastrutture tecnologiche e le risorse umane che concorrono al suo esercizio.** È nell'ambito di questa diversa organizzazione delle risorse che acquistano significato le possibilità di rinnovo, diversificazione ed estensione della contestazione ucraina.
+
+La possibilità di esercitare singole funzioni del potere navale attraverso risorse diverse da quelle di una flotta convenzionale ha numerosi precedenti. A Wonsan, il ricorso alle mine aveva permesso alla Corea del Nord di interdire gli accessi marittimi alla città, senza per questo conferirle le ulteriori possibilità di azione proprie di una forza navale operante nelle medesime acque. Alle Falkland, l'impiego di capacità aeree aveva consentito all'Argentina di esercitare una forma di contestazione più mobile, la cui riproducibilità dipendeva tuttavia dalla disponibilità di risorse materiali e umane altamente specializzate. Nell'esperienza dei Sea Tigers abbiamo invece osservato la costruzione di un apparato marittimo capace di sostenere nel tempo una pluralità di attività. Ciascuna di queste esperienze testimonia come la natura delle risorse impiegate concorra a determinare l'ampiezza delle possibilità militari accessibili a chi esercita il sea denial.
+
+La novità che emerge dall'esperienza ucraina risiede nel **progressivo ampliamento del repertorio di funzioni navali esercitabili attraverso un apparato di diversa composizione rispetto a una flotta convenzionale**. Lo sviluppo tecnologico permette oggi di distribuire fra piattaforme relativamente semplici funzioni tradizionalmente concentrate a bordo di unità complesse, mentre le moderne infrastrutture informative e di comunicazione ne consentono l'integrazione entro un più ampio sistema militare. La questione che si pone, dunque, interessa ormai lo stesso esercizio del potere navale: quali e quante delle capacità tradizionalmente espresse da una flotta possono trovare una differente espressione materiale e organizzativa? Accanto alla consistenza delle flotte convenzionali, assume così crescente rilievo **la consistenza funzionale dell'intero apparato militare attraverso cui un attore opera nel dominio marittimo**.
