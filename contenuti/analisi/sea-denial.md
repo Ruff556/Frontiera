@@ -1,7 +1,7 @@
 ---
 titolo: "Sea denial, la trasformazione della contestazione marittima in Ucraina"
 slug: sea-denial
-data: "2026-12-04"
+data: "2026-12-05"
 sezione: Strategia
 sommario: "Dalle mine di Wonsan ai mezzi navali senza equipaggio ucraini: un'indagine storico-comparativa sulle trasformazioni delle capacità necessarie a sostenere il sea denial e sulle nuove possibilità di esercizio del potere navale."
 teatro: "Ucraina · Mar Nero"
