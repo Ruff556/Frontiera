@@ -20,7 +20,7 @@ immagini_inline:
   matrice_confronto_storico:
     file: /immagini/strategia/sea-denial/matrice-confronto-storico.webp
     alt: "Matrice di sei casi con una colonna descrittiva del rapporto di forze. Rilevanza alta: persistenza, effetti e onere circoscritto a Wonsan; estensione a Bab el-Mandeb; persistenza ed effetti alle Falkland; estensione, persistenza ed effetti nel Golfo; persistenza e riproducibilità in Sri Lanka; estensione, persistenza, effetti e riproducibilità in Ucraina. Per l’Ucraina i riscontri su estensione, riproducibilità e onere sono circoscritti."
-    didascalia: "Sei casi a confronto. Il rapporto di forze è descritto a parte. Le tre tinte indicano rilevanza bassa, media e alta nel singolo caso. ≈ segnala un riscontro limitato a una fase o a un aspetto; ? indica che le evidenze non consentono di assegnare un livello. L’onere economico riguarda chi esercita la contestazione: alta rilevanza non significa alto costo."
+    didascalia: "Il sea denial in sei casi storici."
     credito: "Elaborazione Frontiera"
     fit: contain
   sea_baby_sbu:
