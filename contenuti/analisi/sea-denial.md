@@ -19,8 +19,8 @@ immagine:
 immagini_inline:
   matrice_confronto_storico:
     file: /immagini/strategia/sea-denial/matrice-confronto-storico.webp
-    alt: "Rapporto di forze in una fascia comune. Il divario è incerto a Bab el-Mandeb e nel Golfo quello con gli Stati Uniti riguarda la fase dal 1987. Nella matrice spiccano persistenza, effetti e onere a Wonsan, estensione a Bab el-Mandeb, persistenza ed effetti alle Falkland e nella guerra delle petroliere, persistenza e rinnovo nello Sri Lanka, estensione, persistenza ed effetti in Ucraina. Il simbolo ≈ indica un riscontro circoscritto sulla riproducibilità alle Falkland e sull’onere in Ucraina. Il punto interrogativo indica evidenza insufficiente sull’onere a Bab el-Mandeb, alle Falkland, nel Golfo e nello Sri Lanka."
-    didascalia: "Sei casi a confronto. La fascia superiore inquadra il rapporto di forze, che varia per direzione ed entità secondo il caso e la fase. Le tinte indicano il rilievo qualitativo delle cinque dimensioni. L’onere economico riguarda chi esercita la contestazione; i riscontri disponibili non consentono una graduatoria dei costi delle campagne."
+    alt: "Matrice di sei casi con una colonna descrittiva del rapporto di forze. Rilevanza alta: persistenza, effetti e onere circoscritto a Wonsan; estensione a Bab el-Mandeb; persistenza ed effetti alle Falkland; estensione, persistenza ed effetti nel Golfo; persistenza e riproducibilità in Sri Lanka; estensione, persistenza, effetti e riproducibilità in Ucraina. Per l’Ucraina i riscontri su estensione, riproducibilità e onere sono circoscritti."
+    didascalia: "Sei casi a confronto. Il rapporto di forze è descritto a parte. Le tre tinte indicano rilevanza bassa, media e alta nel singolo caso. ≈ segnala un riscontro limitato a una fase o a un aspetto; ? indica che le evidenze non consentono di assegnare un livello. L’onere economico riguarda chi esercita la contestazione: alta rilevanza non significa alto costo."
     credito: "Elaborazione Frontiera"
     fit: contain
   sea_baby_sbu:

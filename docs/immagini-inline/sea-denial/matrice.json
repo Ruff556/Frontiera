@@ -1,0 +1,467 @@
+{
+  "schema": 1,
+  "titolo": "Sea denial",
+  "sottotitolo": "Sei casi a confronto",
+  "riferimenti": {
+    "articolo": "https://github.com/Ruff556/Frontiera/blob/6137ca0000e94975816d91293762f5ed6268eecb/contenuti/analisi/sea-denial.md",
+    "dossierI": "Frontiera-Sea-Denial-Dossier-I-Storia-Comparata.md",
+    "dossierII": "Frontiera-Sea-Denial-Dossier-II-Trasformazione-Ucraina.md",
+    "audit": "Frontiera-Sea-Denial-Verifica-Architettura-Storico-Comparativa.md"
+  },
+  "criteri": {
+    "scala": "Grado di manifestazione e rilievo della singola dimensione nella configurazione storica esaminata. Le intensità non sono misurazioni quantitative, giudizi sulla qualità delle fonti o graduatorie di efficacia militare complessiva.",
+    "bassa": "Dimensione presente o circoscritta e secondaria rispetto alle altre nell’episodio; non equivale a zero.",
+    "media": "Dimensione pertinente ma non distintiva allo stesso grado delle categorie principali.",
+    "alta": "Dimensione caratterizzante per la funzione contestata o le sue condizioni d’esercizio.",
+    "circoscritto": "La valutazione vale solo per una fase, una componente o un aspetto documentato; non rappresenta una quarta intensità.",
+    "ignoto": "Fonti insufficienti per assegnare una rilevanza, non per affermare che il fenomeno è assente.",
+    "onere": "Risorse sostenute da chi esercita la contestazione; non onere imposto all’avversario né vantaggio comparativo dimostrato."
+  },
+  "dimensioni": [
+    {
+      "id": "estensione",
+      "intestazione": [
+        "Estensione",
+        "geografica"
+      ]
+    },
+    {
+      "id": "persistenza",
+      "intestazione": [
+        "Persistenza",
+        "temporale"
+      ]
+    },
+    {
+      "id": "effetti",
+      "intestazione": [
+        "Effetti",
+        "funzionali"
+      ]
+    },
+    {
+      "id": "riproducibilita",
+      "intestazione": [
+        "Riproduci-",
+        "bilità"
+      ]
+    },
+    {
+      "id": "onere",
+      "intestazione": [
+        "Onere",
+        "economico"
+      ]
+    }
+  ],
+  "casi": [
+    {
+      "id": "wonsan",
+      "nome": [
+        "Wonsan"
+      ],
+      "attore": "Corea del Nord",
+      "periodo": "ottobre 1950",
+      "rapporto": {
+        "dicitura": [
+          "Corea del Nord",
+          "nettamente inferiore"
+        ],
+        "motivazione": "Superiorità navale ONU netta nel complesso; disponibilità locale iniziale di mezzi specialistici limitata.",
+        "fonti": [
+          "SD-E003",
+          "Dossier I §4.1"
+        ]
+      },
+      "dimensioni": {
+        "estensione": {
+          "rilevanza": "bassa",
+          "circoscritto": false,
+          "motivazione": "Vincolo limitato agli accessi di un porto; le altre attività alleate sulla costa restarono possibili.",
+          "fonti": [
+            "SD-E003",
+            "Dossier I §§4.1, 7: K1–K3"
+          ]
+        },
+        "persistenza": {
+          "rilevanza": "alta",
+          "circoscritto": false,
+          "motivazione": "Il vincolo sopravvisse alla conquista terrestre e ritardò lo sbarco previsto. Conta la durata rispetto alla funzione, non il confronto in giorni con guerre pluriennali.",
+          "fonti": [
+            "SD-E003",
+            "Dossier I §§4.1, 7: K1–K4"
+          ]
+        },
+        "effetti": {
+          "rilevanza": "alta",
+          "circoscritto": false,
+          "motivazione": "Accesso portuale rinviato e sostegno aereo sostitutivo prolungato: cambio osservabile del servizio.",
+          "fonti": [
+            "SD-E003",
+            "Dossier I §§4.1, 7: K1–K4"
+          ]
+        },
+        "riproducibilita": {
+          "rilevanza": null,
+          "circoscritto": false,
+          "motivazione": "La dotazione impiegata è documentata; non lo è la possibilità di costituire nuovamente una restrizione comparabile durante l’episodio.",
+          "fonti": [
+            "Dossier I §§4.1, 7",
+            "Verifica comparativa §B: Wonsan"
+          ]
+        },
+        "onere": {
+          "rilevanza": "alta",
+          "circoscritto": true,
+          "motivazione": "L’economia di mezzi è caratterizzante nel rapporto qualitativo fra risorse mobilitate ed effetti; perimetro ristretto alla posa osservata, senza contabilità nordcoreana o ripartizione del contributo sovietico.",
+          "fonti": [
+            "SD-E018",
+            "Dossier I §§4.1, 7"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bab",
+      "nome": [
+        "Bab el-",
+        "Mandeb"
+      ],
+      "attore": "Egitto",
+      "periodo": "guerra del 1973 e allentamento successivo",
+      "rapporto": {
+        "dicitura": [
+          "Varia secondo",
+          "il teatro"
+        ],
+        "motivazione": "La valutazione cambia dal Mediterraneo al Mar Rosso meridionale; gli appoggi regionali ampliano la proiezione egiziana.",
+        "fonti": [
+          "SD-E004",
+          "Dossier I §4.2: B1–B4"
+        ]
+      },
+      "dimensioni": {
+        "estensione": {
+          "rilevanza": "alta",
+          "circoscritto": false,
+          "motivazione": "Uno stretto distante dal fronte principale condiziona un collegamento selettivo con Eilat.",
+          "fonti": [
+            "SD-E004",
+            "Dossier I §§4.2, 7: B1–B4"
+          ]
+        },
+        "persistenza": {
+          "rilevanza": "media",
+          "circoscritto": false,
+          "motivazione": "La pressione prosegue oltre i combattimenti principali e l’allentamento è documentato. La rilevanza media non richiede una data unica di completa normalizzazione.",
+          "fonti": [
+            "Dossier I §§4.2, 7: B1–B4",
+            "Verifica comparativa §B: Bab el-Mandeb"
+          ]
+        },
+        "effetti": {
+          "rilevanza": "media",
+          "circoscritto": false,
+          "motivazione": "Transiti selettivamente condizionati e riapertura portata in negoziato; il giudizio riguarda la funzione di collegamento, non la perdita aggregata delle importazioni.",
+          "fonti": [
+            "SD-E004",
+            "Dossier I §4.2: B1–B4"
+          ]
+        },
+        "riproducibilita": {
+          "rilevanza": null,
+          "circoscritto": false,
+          "motivazione": "Navi, permanenza e appoggi esteri sono identificati; non è accertato il peso del rinnovo di una capacità equivalente.",
+          "fonti": [
+            "Dossier I §§4.2, 7: B1–B4"
+          ]
+        },
+        "onere": {
+          "rilevanza": null,
+          "circoscritto": false,
+          "motivazione": "Non è ricostruibile l’onere della contestazione per l’Egitto; distinguere stazionamento, perdite commerciali e sostegno estero.",
+          "fonti": [
+            "Dossier I §§4.2, 7: B1–B4",
+            "Verifica comparativa §B"
+          ]
+        }
+      }
+    },
+    {
+      "id": "falkland",
+      "nome": [
+        "Falkland"
+      ],
+      "attore": "Argentina",
+      "periodo": "campagna del 1982",
+      "rapporto": {
+        "dicitura": [
+          "Inferiorità navale",
+          "argentina; vantaggi",
+          "aerei locali"
+        ],
+        "motivazione": "Superiorità britannica nella proiezione oceanica e vantaggio argentino di prossimità aerea; il rapporto varia per funzione.",
+        "fonti": [
+          "SD-E005",
+          "Dossier I §4.3: F1–F3"
+        ]
+      },
+      "dimensioni": {
+        "estensione": {
+          "rilevanza": "bassa",
+          "circoscritto": false,
+          "motivazione": "Contestazione concentrata nelle acque delle isole. La distanza dalla madrepatria britannica non misura l’estensione della contestazione argentina.",
+          "fonti": [
+            "SD-E005",
+            "Dossier I §§4.3, 7: F1–F5"
+          ]
+        },
+        "persistenza": {
+          "rilevanza": "alta",
+          "circoscritto": false,
+          "motivazione": "La pressione e la perdita di una funzione logistica pesano fino alla fine della campagna; non implica interdizione ininterrotta.",
+          "fonti": [
+            "SD-E005",
+            "Dossier I §§4.3, 7: F1–F5"
+          ]
+        },
+        "effetti": {
+          "rilevanza": "alta",
+          "circoscritto": false,
+          "motivazione": "Riorganizzazione dello scarico e perdita di trasporto pesante; sbarco e riconquista restano possibili.",
+          "fonti": [
+            "SD-E005",
+            "Dossier I §4.3: F1, F2, F3, F5",
+            "Verifica comparativa §C"
+          ]
+        },
+        "riproducibilita": {
+          "rilevanza": "bassa",
+          "circoscritto": true,
+          "motivazione": "Il rinnovo non spiega la persistenza degli effetti osservati. Lo specifico limite alla reintegrazione della dotazione aviolanciata non si estende a tutta la capacità aerea argentina.",
+          "fonti": [
+            "SD §confronto storico, Falkland",
+            "Dossier I §§4.3, 7: F1, F3"
+          ]
+        },
+        "onere": {
+          "rilevanza": null,
+          "circoscritto": false,
+          "motivazione": "I costi britannici di trasporto e riconquista non sono quelli sostenuti dall’Argentina per la contestazione; manca un conto incrementale separabile.",
+          "fonti": [
+            "Dossier I §§4.3, 7",
+            "Verifica comparativa §B"
+          ]
+        }
+      }
+    },
+    {
+      "id": "petroliere",
+      "nome": [
+        "Guerra delle",
+        "petroliere"
+      ],
+      "attore": "Iran; Iraq come termine di contesto",
+      "periodo": "1981–1988; fase internazionalizzata dal 1987",
+      "rapporto": {
+        "dicitura": [
+          "Iran inferiore agli",
+          "USA dal 1987"
+        ],
+        "motivazione": "Alla dinamica Iran–Iraq segue la superiorità navale delle scorte statunitensi rispetto all’Iran; non retrodatata.",
+        "fonti": [
+          "SD-E006",
+          "Dossier I §4.4: T1–T6"
+        ]
+      },
+      "dimensioni": {
+        "estensione": {
+          "rilevanza": "alta",
+          "circoscritto": false,
+          "motivazione": "La pressione iraniana oltrepassa il confronto bilaterale e interessa rotte mercantili e traffici di Stati terzi nel Golfo. Il livello non implica chiusura generalizzata dello stretto.",
+          "fonti": [
+            "SD-E006",
+            "Dossier I §§4.4, 7: T1–T3"
+          ]
+        },
+        "persistenza": {
+          "rilevanza": "alta",
+          "circoscritto": false,
+          "motivazione": "Pressione reiterata per anni, osservabile anche dopo l’ingresso delle scorte statunitensi.",
+          "fonti": [
+            "SD-E006",
+            "Dossier I §§4.4, 7: T1–T3"
+          ]
+        },
+        "effetti": {
+          "rilevanza": "alta",
+          "circoscritto": false,
+          "motivazione": "La protezione internazionale e le condizioni assicurative cambiarono; la navigazione petrolifera continuò.",
+          "fonti": [
+            "SD-E006",
+            "Dossier I §4.4: T1–T3, T6"
+          ]
+        },
+        "riproducibilita": {
+          "rilevanza": null,
+          "circoscritto": false,
+          "motivazione": "Reiterazione e adattamento iraniani sono visibili, ma le fonti non permettono di assegnare un grado al rinnovo delle capacità; le forniture irachene non dimostrano il rinnovo iraniano.",
+          "fonti": [
+            "Dossier I §§4.4, 7: T1, T2, D3",
+            "Verifica comparativa §§B–C"
+          ]
+        },
+        "onere": {
+          "rilevanza": null,
+          "circoscritto": false,
+          "motivazione": "L’audit disponibile misura oneri di protezione statunitensi, non costi iraniani di esercizio, ripristino o adattamento.",
+          "fonti": [
+            "Dossier I §§4.4, 7: T6",
+            "Verifica comparativa §§C, E"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sri-lanka",
+      "nome": [
+        "Sri Lanka"
+      ],
+      "attore": "LTTE / Sea Tigers",
+      "periodo": "guerra civile, con autonomia organizzativa dal 1992",
+      "rapporto": {
+        "dicitura": [
+          "Asimmetria strutturale",
+          "e mutevole"
+        ],
+        "motivazione": "Disparità strutturale fra insurrezione e marina statale, con capacità governative cresciute nel tempo.",
+        "fonti": [
+          "SD-E007",
+          "Dossier I §§5.1–5.6"
+        ]
+      },
+      "dimensioni": {
+        "estensione": {
+          "rilevanza": "media",
+          "circoscritto": false,
+          "motivazione": "Contesa di più collegamenti costieri governativi e dei relativi accessi, ma senza proiezione della contestazione commisurata all’ampiezza della rete logistica insorta.",
+          "fonti": [
+            "SD-E007",
+            "Dossier I §§5.2, 5.6: S1–S4, S6–S7"
+          ]
+        },
+        "persistenza": {
+          "rilevanza": "alta",
+          "circoscritto": false,
+          "motivazione": "Persistenza organizzativa e ricorrenza documentata su più anni, con intensità diseguale.",
+          "fonti": [
+            "SD-E007",
+            "Dossier I §§5.4, 5.6",
+            "Verifica comparativa §C"
+          ]
+        },
+        "effetti": {
+          "rilevanza": "media",
+          "circoscritto": false,
+          "motivazione": "Scorte e cambi di condizioni per i convogli governativi; il collegamento restò operativo.",
+          "fonti": [
+            "SD-E007",
+            "Dossier I §§5.2, 5.4",
+            "Verifica comparativa §B"
+          ]
+        },
+        "riproducibilita": {
+          "rilevanza": "alta",
+          "circoscritto": false,
+          "motivazione": "Cantieri, formazione e approvvigionamento spiegano la continuità; la loro erosione aiuta a spiegare il declino.",
+          "fonti": [
+            "SD-E007",
+            "Dossier I §§5.3, 5.5–5.6",
+            "Verifica comparativa §C"
+          ]
+        },
+        "onere": {
+          "rilevanza": null,
+          "circoscritto": false,
+          "motivazione": "Risorse e reti sono note; bilancio navale autonomo e confronto costi–risultati non sono ricostruibili.",
+          "fonti": [
+            "Dossier I §§5.3, 7",
+            "Verifica comparativa §§B–C"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ucraina",
+      "nome": [
+        "Ucraina"
+      ],
+      "attore": "Ucraina",
+      "periodo": "dal 2022 al perimetro documentario dei dossier",
+      "rapporto": {
+        "dicitura": [
+          "Netta inferiorità",
+          "navale convenzionale",
+          "iniziale"
+        ],
+        "motivazione": "Inferiorità convenzionale navale, non assenza di capacità costiere; sostegno esterno distinto dal rapporto fra flotte.",
+        "fonti": [
+          "SD-E015",
+          "Dossier II §§3, 9"
+        ]
+      },
+      "dimensioni": {
+        "estensione": {
+          "rilevanza": "alta",
+          "circoscritto": true,
+          "motivazione": "L’allargamento dal settore costiero a basi più distanti è documentato nel Mar Nero e sostiene il livello alto. Gli episodi oltre il bacino non dimostrano la stessa estensione di una restrizione persistente: da qui la qualificazione.",
+          "fonti": [
+            "SD-E011",
+            "SD-E015",
+            "Dossier II §§6.1, 6.3, 9"
+          ]
+        },
+        "persistenza": {
+          "rilevanza": "alta",
+          "circoscritto": false,
+          "motivazione": "Vincoli e ridispiegamenti osservabili su più fasi; la disponibilità commerciale non si muove in modo lineare e non misura da sola la stessa restrizione.",
+          "fonti": [
+            "SD-E009",
+            "SD-E011",
+            "SD-E014",
+            "Dossier II §§6.1–6.2, 9"
+          ]
+        },
+        "effetti": {
+          "rilevanza": "alta",
+          "circoscritto": false,
+          "motivazione": "Limitazione documentata di funzioni ravvicinate e di alcuni usi delle basi; sopravvivono funzioni a distanza.",
+          "fonti": [
+            "SD-E012",
+            "SD-E017",
+            "Dossier II §§6.1, 9"
+          ]
+        },
+        "riproducibilita": {
+          "rilevanza": "alta",
+          "circoscritto": true,
+          "motivazione": "Produzione successiva e acquisizioni istituzionalizzate sono centrali, nel perimetro della componente documentata; non provano il tasso netto di sostituzione o il ripristino di tutte le funzioni.",
+          "fonti": [
+            "SD-E016",
+            "Dossier II §§4, 9",
+            "Verifica comparativa §D"
+          ]
+        },
+        "onere": {
+          "rilevanza": "media",
+          "circoscritto": true,
+          "motivazione": "Alcuni finanziamenti e costi di programma attestano la rilevanza della dimensione nel perimetro osservato, non l’onere netto né un vantaggio economico della campagna.",
+          "fonti": [
+            "Dossier II §§7, 9",
+            "Verifica comparativa §D"
+          ]
+        }
+      }
+    }
+  ]
+}
