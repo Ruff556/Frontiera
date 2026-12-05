@@ -59,13 +59,21 @@
       },
       {
         "id": "SD-E003",
-        "livello": "plausibile",
+        "livello": "confermato",
         "titolo": "Wonsan, divario navale, rinvio dello sbarco e rifornimento aereo",
-        "motivazione": "La storia del Naval History and Heritage Command descrive la marina nordcoreana come composta prevalentemente da unità minori in confronto alle forze navali dell’ONU. Field documenta il rinvio di sei giorni dello sbarco. Montross e Canzona attestano l’avvio del rifornimento aereo e i tre giorni previsti dal piano del 15 ottobre. I dodici giorni nel testo corrispondono all’intervallo fra l’arrivo dei primi reparti aerei e lo sbarco, non a una durata del rifornimento aereo attestata separatamente.",
+        "motivazione": "Il Naval History and Heritage Command descrive la marina nordcoreana come composta prevalentemente da unità minori rispetto al dispositivo multinazionale dell’ONU; Field documenta il rinvio di sei giorni dello sbarco. Condit e Giusti (1952, p. 20) e Cagle e Manson (1957, cap. IV) attestano esplicitamente dodici giorni di dipendenza dal rifornimento aereo a Wonsan, a fronte dei tre inizialmente previsti per il primo squadrone. Il secondo squadrone si aggiunse durante quel periodo: il dato si riferisce al sostegno delle operazioni aeree nel suo complesso, non a dodici giorni per ciascun reparto. Montross e Canzona citano direttamente Condit e Giusti (note 86 e 88). La stretta somiglianza del racconto di Cagle e Manson con quello del 1952 rende probabile una ripresa o una base documentaria comune; le attestazioni non sono quindi conteggiate come indipendenti. I due resoconti collocano il termine dello sminamento al 25 e al 26 ottobre rispettivamente per Cagle e Manson e per Condit e Giusti, ma concordano sulla durata del sostegno aereo.",
         "fonti": [
           {
             "nome": "James A. Field Jr., Naval History and Heritage Command — History of United States Naval Operations: Korea, cap. 8, parte 2, «The Opening of Wonsan and Chinnampo»",
             "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/h/history-us-naval-operations-korea/chapter8-on-border.html"
+          },
+          {
+            "nome": "Kenneth W. Condit ed Ernest H. Giusti — «Marine Air at the Chosin Reservoir», Marine Corps Gazette, luglio 1952, p. 20",
+            "url": "https://www.usmcu.edu/Portals/218/Historical%20Branch_Our%20First%20Year%20in%20Korea.pdf#page=149"
+          },
+          {
+            "nome": "Malcolm W. Cagle e Frank A. Manson — The Sea War in Korea (1957), cap. IV, «Marine Air Comes to Wonsan»",
+            "url": "https://www.marines.mil/Portals/1/Publications/The%20Sea%20Services%20in%20the%20Korean%20War%201950-1953%20%20PCN%2019000412100_1.pdf#page=422"
           },
           {
             "nome": "Lynn Montross e Nicholas A. Canzona, U.S. Marine Corps — U.S. Marine Operations in Korea, vol. III, cap. II, «Marine Air First at Objective» (riproduzione)",
