@@ -60,8 +60,8 @@
       {
         "id": "SD-E003",
         "livello": "plausibile",
-        "titolo": "Wonsan, lo sbarco rinviato e il prolungamento del rifornimento aereo",
-        "motivazione": "Field ricostruisce il rinvio di sei giorni rispetto allo sbarco previsto il 20 ottobre 1950. Montross e Canzona documentano un piano di tre giorni di rifornimento aereo e l’arrivo dei primi reparti aerei dodici giorni prima dello sbarco del 26. L’intervallo fra i due arrivi è coerente con la durata citata nel testo, ma la fonte non fornisce un conteggio separato dei giorni effettivi di aerorifornimento.",
+        "titolo": "Wonsan, divario navale, rinvio dello sbarco e rifornimento aereo",
+        "motivazione": "La storia del Naval History and Heritage Command descrive la marina nordcoreana come composta prevalentemente da unità minori in confronto alle forze navali dell’ONU. Field documenta il rinvio di sei giorni dello sbarco. Montross e Canzona attestano l’avvio del rifornimento aereo e i tre giorni previsti dal piano del 15 ottobre. I dodici giorni nel testo corrispondono all’intervallo fra l’arrivo dei primi reparti aerei e lo sbarco, non a una durata del rifornimento aereo attestata separatamente.",
         "fonti": [
           {
             "nome": "James A. Field Jr., Naval History and Heritage Command — History of United States Naval Operations: Korea, cap. 8, parte 2, «The Opening of Wonsan and Chinnampo»",
@@ -69,15 +69,19 @@
           },
           {
             "nome": "Lynn Montross e Nicholas A. Canzona, U.S. Marine Corps — U.S. Marine Operations in Korea, vol. III, cap. II, «Marine Air First at Objective» (riproduzione)",
-            "url": "https://www.hellenicaworld.com/Military/Literature/NCanzona/en/USMarineOperationsKorea3.html"
+            "url": "https://www.gutenberg.org/files/65009/65009-h/65009-h.htm"
+          },
+          {
+            "nome": "Naval History and Heritage Command — H-050-1: Naval Action in the Korean War, quadro delle forze",
+            "url": "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-050/h-050-1.html"
           }
         ]
       },
       {
         "id": "SD-E004",
         "livello": "confermato",
-        "titolo": "Bab el-Mandeb, dalla pressione sui transiti alla mediazione per Eilat",
-        "motivazione": "Refaat ricostruisce l’azione egiziana all’estremità meridionale del Mar Rosso. Il memorandum dell’8 novembre menziona il passaggio nello stretto. Il telegramma del 16 novembre e la nota sul giorno seguente documentano il seguito diplomatico sui transiti verso Eilat. Le fonti stabiliscono la rilevanza di questa rotta distante dal fronte principale. Il rapporto navale di partenza fra i due paesi resta fuori da questa evidenza.",
+        "titolo": "Bab el-Mandeb, rapporto di forze per teatro e mediazione sui transiti",
+        "motivazione": "Herzog ricostruisce i risultati israeliani nel Mediterraneo; la lettura di un vantaggio qualitativo è circoscritta a quel teatro e non implica superiorità numerica o operativa anche nel Mar Rosso. Refaat, già comandante della marina egiziana, riferisce della ricerca di appoggi in altri paesi arabi per operare lontano dalle basi e descrive la pressione all’estremità meridionale del Mar Rosso. I documenti diplomatici statunitensi attestano la mediazione sul passaggio nello stretto e sui transiti verso Eilat.",
         "fonti": [
           {
             "nome": "Ashraf M. Refaat — The Egyptian Navy in the 1973 October War, Naval Forces",
@@ -92,6 +96,14 @@
             "nome": "U.S. Department of State, FRUS, vol. XXV, doc. 344 — Messaggio sul passaggio nello stretto",
             "url": "https://history.state.gov/historicaldocuments/frus1969-76v25/d344",
             "data": "1973-11-16"
+          },
+          {
+            "nome": "Chaim Herzog — The Yom Kippur War, sezione sulla campagna navale, p. 314",
+            "url": "https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1046-2004-Herzog-a-AJG.pdf#page=6"
+          },
+          {
+            "nome": "Ashraf M. Refaat, U.S. Naval Institute — How the Egyptian Navy Fought the October War",
+            "url": "https://www.usni.org/magazines/proceedings/1995/march/how-egyptian-navy-fought-october-war"
           }
         ]
       },
@@ -99,7 +111,7 @@
         "id": "SD-E005",
         "livello": "plausibile",
         "titolo": "Falkland, disponibilità limitata di Exocet ed effetti logistici duraturi",
-        "motivazione": "Jordan indica cinque Exocet aviolanciati e documenta l’embargo sul lotto successivo. Scheina indica cinque missili spediti prima della guerra nella prima consegna. Le fonti sostengono una disponibilità iniziale limitata, centrale per il confronto. Il National Army Museum attesta la perdita dell’Atlantic Conveyor e Badsey descrive la disponibilità di un solo Chinook da trasporto pesante per la campagna terrestre. La resa argentina fu annunciata al Parlamento britannico il 15 giugno.",
+        "motivazione": "Jordan indica cinque Exocet aviolanciati e documenta l’embargo sul lotto successivo. Scheina indica cinque missili spediti prima della guerra nella prima consegna. Le fonti sostengono una disponibilità iniziale limitata, centrale per il confronto. Il National Army Museum attesta la perdita dell’Atlantic Conveyor e Badsey descrive la disponibilità di un solo Chinook da trasporto pesante per la campagna terrestre. La resa argentina fu annunciata al Parlamento britannico il 15 giugno. Il bilancio navale favorevole alla forza di spedizione britannica si distingue dalla capacità argentina di esercitare pressione aerea locale. Scheina e la storia della RAF documentano il ruolo delle basi continentali; la relativa prossimità non equivale a supremazia aerea.",
         "fonti": [
           {
             "nome": "David Jordan, Air and Space Power Review — Corporate Lessons?, pp. 44–46",
@@ -122,6 +134,10 @@
             "nome": "UK Parliament, Hansard — Falkland Islands, dichiarazione alla Camera dei Comuni",
             "url": "https://hansard.parliament.uk/commons/1982-06-15/debates/39c162f7-da2b-4e6e-a42d-1e90c67a1901/FalklandIslands",
             "data": "1982-06-15"
+          },
+          {
+            "nome": "RAF Air Historical Branch — RAF Command and Control, 1982–2014, sezione Operation Corporate",
+            "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/post-coldwar-studies/raf-command-and-control-1982-2014/#page=19"
           }
         ]
       },
@@ -129,7 +145,7 @@
         "id": "SD-E006",
         "livello": "confermato",
         "titolo": "Guerra delle petroliere, pressione prolungata e traffico sotto protezione",
-        "motivazione": "O’Rourke distingue gli attacchi iracheni ai traffici iraniani dalla successiva risposta di Teheran e documenta la prosecuzione degli attacchi nella fase delle scorte statunitensi. Lo Strauss Center e il GAO ricostruiscono la richiesta del Kuwait e la protezione di petroliere ribandierate. I premi variavano per destinazione e periodo. Scorte e assicurazioni descrivono le condizioni di navigazione dei soggetti esposti. L’asimmetria fra Iran e Stati Uniti riguarda la fase dell’intervento americano dal 1987.",
+        "motivazione": "O’Rourke distingue gli attacchi iracheni ai traffici iraniani dalla successiva risposta di Teheran e documenta la prosecuzione degli attacchi nella fase delle scorte statunitensi. Lo Strauss Center e il GAO ricostruiscono la richiesta del Kuwait e la protezione di petroliere ribandierate. I premi variavano per destinazione e periodo. Scorte e assicurazioni descrivono le condizioni di navigazione dei soggetti esposti. L’asimmetria fra Iran e Stati Uniti riguarda la fase dell’intervento americano dal 1987. La ricostruzione del NHHC distingue due confronti: il vantaggio navale iraniano rispetto all’Iraq all’inizio della guerra e il successivo confronto con un dispositivo statunitense nettamente superiore. Il ricorso iracheno all’aviazione non implica parità fra le marine.",
         "fonti": [
           {
             "nome": "Ronald O’Rourke, U.S. Naval Institute — The Tanker War (maggio 1988)",
@@ -147,6 +163,10 @@
           {
             "nome": "Robert Strauss Center — Strait of Hormuz: Insurance Market",
             "url": "https://www.strausscenter.org/strait-of-hormuz-insurance-market/"
+          },
+          {
+            "nome": "Naval History and Heritage Command — H-018-1: Tanker War",
+            "url": "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-018/h-018-1.html"
           }
         ]
       },
@@ -154,7 +174,7 @@
         "id": "SD-E007",
         "livello": "plausibile",
         "titolo": "Sea Tigers, continuità della componente navale e declino",
-        "motivazione": "Richards data al luglio 1992 l’autonomia organizzativa. RAND e Chandradasa descrivono produzione, formazione e approvvigionamento. Rathnayake documenta attacchi ripetuti a convogli già scortati dal punto di vista della marina governativa. Il Daily News attesta un caso di rifornimento via mare a Jaffna, distinto dai convogli militari. Richards e Smith ricostruiscono la perdita di basi e l’erosione delle reti logistiche. Il contributo relativo di ciascun fattore al declino resta indeterminato.",
+        "motivazione": "Richards data al luglio 1992 l’autonomia organizzativa. RAND e Chandradasa descrivono produzione, formazione e approvvigionamento. Rathnayake documenta attacchi ripetuti a convogli già scortati dal punto di vista della marina governativa. Il Daily News attesta un caso di rifornimento via mare a Jaffna, distinto dai convogli militari. Richards e Smith ricostruiscono la perdita di basi e l’erosione delle reti logistiche. Il contributo relativo di ciascun fattore al declino resta indeterminato. La storia istituzionale della marina dello Sri Lanka documenta l’espansione della flotta durante il conflitto, a partire da una componente prevalentemente di pattugliamento. Letta insieme a Richards e RAND, sostiene l’asimmetria strutturale e mutevole fra marina statale e organizzazione insurrezionale, non una graduatoria costante delle capacità in ogni fase.",
         "fonti": [
           {
             "nome": "Joanne Richards — An Institutional History of the Liberation Tigers of Tamil Eelam (LTTE), § 5.2 e offensive finali",
@@ -181,14 +201,18 @@
             "nome": "Justin O. Smith — Maritime interdiction in Sri Lanka’s counterinsurgency",
             "url": "https://doi.org/10.1080/09592318.2011.581490",
             "data": "2011-07-11"
+          },
+          {
+            "nome": "Sri Lanka Navy — History, sezione The Naval Expansion",
+            "url": "https://navy.lk/about-us/history.html"
           }
         ]
       },
       {
         "id": "SD-E008",
         "livello": "confermato",
-        "titolo": "Montreux, limiti ai rinforzi navali attraverso gli stretti turchi",
-        "motivazione": "Delanoë documenta l’impiego iniziale della flotta russa. De Waal ricostruisce il riconoscimento turco dello stato di guerra nel febbraio 2022 e l’applicazione dell’articolo 19. La Convenzione limita il transito delle navi da guerra dei belligeranti e conserva l’eccezione del rientro alla propria base. L’effetto riguarda i rinforzi attraverso gli stretti.",
+        "titolo": "Divario di superficie iniziale e limiti ai rinforzi attraverso gli stretti",
+        "motivazione": "Delanoë ricostruisce il vantaggio convenzionale russo, il ridimensionamento delle capacità ucraine all’avvio della guerra e le funzioni esercitate inizialmente dalla flotta russa. De Waal ricostruisce il riconoscimento turco dello stato di guerra nel febbraio 2022 e l’applicazione dell’articolo 19. La Convenzione limita il transito delle navi da guerra dei belligeranti e conserva l’eccezione del rientro alla propria base. L’effetto riguarda i rinforzi attraverso gli stretti.",
         "fonti": [
           {
             "nome": "Igor Delanoë, FPRI — Russia’s Black Sea Fleet in the “Special Military Operation” in Ukraine",
@@ -429,8 +453,8 @@
       {
         "id": "SD-E018",
         "livello": "plausibile",
-        "titolo": "Wonsan, risorse impiegate dalla Corea del Nord e sostegno sovietico",
-        "motivazione": "La storia della US Navy descrive il contributo sovietico e giudica contenuto l’impiego di equipaggiamento, personale e addestramento in relazione agli effetti ottenuti. Il giudizio retrospettivo riguarda le risorse mobilitate per il dispositivo descritto, non una quantificazione della spesa nordcoreana. Le fonti non consentono di ricostruire il costo complessivo, le condizioni economiche delle forniture sovietiche o l’onere effettivamente sostenuto da ciascuno dei due paesi.",
+        "titolo": "Wonsan, superiorità navale, scarsità locale di dragamine e risorse nordcoreane",
+        "motivazione": "La storia della US Navy descrive il contributo sovietico e giudica contenuto l’impiego di equipaggiamento, personale e addestramento in relazione agli effetti ottenuti. Il giudizio retrospettivo riguarda le risorse mobilitate per il dispositivo descritto, non una quantificazione della spesa nordcoreana. Le fonti non consentono di ricostruire il costo complessivo, le condizioni economiche delle forniture sovietiche o l’onere effettivamente sostenuto da ciascuno dei due paesi. Il rapporto postoperazione dell’ammiraglio Smith, ripreso dal NHHC, distingue la superiorità navale generale delle forze ONU dalla relativa scarsità di unità di sminamento disponibili sul posto; le due valutazioni non sono in contraddizione.",
         "fonti": [
           {
             "nome": "James A. Field Jr., Naval History and Heritage Command — History of United States Naval Operations: Korea, cap. 8, parte 2, «The Opening of Wonsan and Chinnampo»",
@@ -438,7 +462,11 @@
           },
           {
             "nome": "Lynn Montross e Nicholas A. Canzona, U.S. Marine Corps — U.S. Marine Operations in Korea, vol. III, cap. II, «Marine Air First at Objective» (riproduzione)",
-            "url": "https://www.hellenicaworld.com/Military/Literature/NCanzona/en/USMarineOperationsKorea3.html"
+            "url": "https://www.gutenberg.org/files/65009/65009-h/65009-h.htm"
+          },
+          {
+            "nome": "Naval History and Heritage Command — H-055-1: Wonsan, rapporto postoperazione del contrammiraglio Allen Smith",
+            "url": "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-055/h-055-1.html"
           }
         ]
       },
@@ -463,9 +491,19 @@
       {
         "id": "SD-E020",
         "livello": "confermato",
-        "titolo": "Azioni ucraine presso la Libia nel novembre 2026",
-        "motivazione": "Reuters riferisce la rivendicazione ucraina e la conferma delle autorità della Libia orientale sulla presenza della corvetta a Bengasi. L’agenzia ha verificato i filmati dei due episodi, che mostrano navi in fiamme. Il riscontro riguarda gli episodi e l’esposizione di unità russe. La durata degli effetti sulla presenza navale russa nel Mediterraneo resta da accertare.",
+        "titolo": "Impiego di mezzi navali senza equipaggio nelle azioni presso la Libia",
+        "motivazione": "Il comunicato della SBU attribuisce espressamente entrambe le azioni a mezzi navali di superficie senza equipaggio. L’Associated Press riporta attribuzioni convergenti per la corvetta da funzionari libici e per l’episodio mercantile dalla guardia costiera libica. Reuters ha verificato i filmati degli episodi; la verifica delle immagini corrobora gli eventi, ma non basta da sola a stabilire la piattaforma impiegata. Il livello riguarda l’impiego di USV, non gli esiti definitivi sulle singole unità né la persistenza della pressione nel Mediterraneo.",
         "fonti": [
+          {
+            "nome": "Servizio di sicurezza dell’Ucraina — Comunicato sulle azioni presso Bengasi",
+            "url": "https://ssu.gov.ua/novyny/syly-oborony-ukrainy-spilno-z-sbu-znyshchyly-rosiiskyi-viiskovyi-korvet-merkurii-ta-urazyly-pidsanktsiine-sudno-rf-bilia-portu-benhazi-liviia",
+            "data": "2026-11-23"
+          },
+          {
+            "nome": "Associated Press — Dichiarazioni delle autorità libiche sugli episodi presso Bengasi",
+            "url": "https://apnews.com/article/ukraine-russia-zelenskyy-warship-attack-libya-c382f8eb06dca7d87e89bc6c18ba7d61",
+            "data": "2026-11-23"
+          },
           {
             "nome": "Lina Golovnya, Reuters (via Internazionale) — Ukraine sinks Russian warship in Libya as conflict spreads beyond Europe",
             "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/23/zelenskiy-says-ukraine-sank-russian-corvette-near-libya-s-coast-hit-cargo-ship",
@@ -704,6 +742,47 @@
           {
             "nome": "Ifri — Mapping the MilTech War: Eight Lessons from Ukraine’s Battlefield",
             "url": "https://www.ifri.org/en/studies/mapping-miltech-war-eight-lessons-ukraines-battlefield"
+          }
+        ]
+      },
+      {
+        "id": "SD-E033",
+        "livello": "plausibile",
+        "titolo": "Testimonianze pubbliche del 2024 sull’impiego di USV contro obiettivi terrestri",
+        "motivazione": "Nel maggio 2024 Reuters raccolse una testimonianza ucraina che riferiva un impiego contro posizioni terrestri. Il capo della SBU confermò pubblicamente l’uso di mezzi con armamento a bordo e riferì alla stampa il loro impiego contro obiettivi costieri. I resoconti attestano che l’impiego era riferito nel 2024; non equivalgono a una verifica indipendente del singolo episodio, dei danni o della data del primo impiego contro terra.",
+        "fonti": [
+          {
+            "nome": "Reuters — Testimonianza ucraina sull’impiego contro posizioni costiere",
+            "url": "https://www.reuters.com/world/europe/ukraine-equips-naval-drones-with-rocket-launchers-kyiv-source-says-2024-05-22/",
+            "data": "2024-05-22"
+          },
+          {
+            "nome": "Servizio di sicurezza dell’Ucraina — Intervento di Vasyl Maliuk al vertice UNITED24",
+            "url": "https://ssu.gov.ua/novyny/sbu-vprovadzhuie-krashchi-viiskovotekhnolohichni-rishennia-shchob-efektyvno-znyshchuvaty-voroha-vasyl-maliuk",
+            "data": "2024-05-23"
+          },
+          {
+            "nome": "Ukrainian National News — Dichiarazioni di Vasyl Maliuk sugli impieghi costieri",
+            "url": "https://unn.ua/en/news/sbu-head-sea-baby-drone-equipped-with-mlrs-can-operate-against-both-sea-and-land-targets",
+            "data": "2024-05-25"
+          }
+        ]
+      },
+      {
+        "id": "SD-E034",
+        "livello": "confermato",
+        "titolo": "Magura V6P: presentazione e destinazioni funzionali dichiarate",
+        "motivazione": "Il GUR documenta la presentazione pubblica della V6P nel maggio 2025 come piattaforma multifunzione distinta dalle varianti da combattimento. Nel 2026 Ukrainska Pravda, riportando le informazioni del GUR, indica ricognizione, pattugliamento, trasporto e ricerca e soccorso come destinazioni della V6P. Il livello riguarda la presentazione e il profilo dichiarato, non l’esecuzione di missioni reali per ciascuna funzione. Gli impieghi offensivi riferiti per altre piattaforme della famiglia non sono evidenza di impiego della V6P.",
+        "fonti": [
+          {
+            "nome": "Difesa Intelligence ucraina (GUR) — Presentazione pubblica della famiglia Magura",
+            "url": "https://gur.gov.ua/en/content/era-maury-komanda-hur-vpershe-prezentuvala-novitni-morski-drony-zdatni-nyshchyty-vorozhi-korabli-ta-litaky",
+            "data": "2025-05-15"
+          },
+          {
+            "nome": "Ukrainska Pravda — Ruoli dichiarati della V6P nella famiglia Magura",
+            "url": "https://www.pravda.com.ua/eng/news/2026/08/03/8046988/",
+            "data": "2026-08-03"
           }
         ]
       }
