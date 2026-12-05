@@ -1,5 +1,5 @@
 ---
-titolo: "Sea denial, la contestazione del potere navale"
+titolo: "Sea denial, la trasformazione della contestazione marittima in Ucraina"
 slug: sea-denial
 data: "2026-12-04"
 sezione: Strategia
