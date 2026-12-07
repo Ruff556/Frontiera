@@ -9,10 +9,59 @@ domini: [spazio, industria, comunicazioni]
 sistemi_citati: [Sputnik, Explorer 1, CORONA, INTELSAT, Falcon 9, Starlink, Starshield, ICEYE, GEGD, GOVSATCOM, IRIS²]
 immagine:
 ---
+__________________________
+## MAPPA CONCETTUALE PROVVISORIA
+## Sommario di lavoro
 
-Nel marzo 2026 l’Agenzia dell’Unione europea per il programma spaziale annunciò il primo uso operativo del nuovo centro europeo per le comunicazioni satellitari governative. A servirsene era stato Cipro. La capacità utilizzata era greca, l’operatore era Hellas Sat e l’assegnazione era passata attraverso l’infrastruttura comune dell’Unione. Dal punto di vista cipriota, il risultato era semplice: disporre di un collegamento che **non era stato necessario mettere in orbita in proprio**. Nessun satellite aveva cambiato proprietario. Era cambiato chi poteva utilizzarlo. {% affV1 "PS-E036" %}
+### Introduzione — Il potere spaziale contemporaneo
 
-La differenza sembra naturale finché ci si accontenta di descrivere un servizio. Diventa meno ovvia quando quel servizio concorre a ciò che un paese riesce a fare: tenere in funzione le comunicazioni di un’amministrazione, ottenere nuove immagini del proprio territorio, conservare contatti quando le reti terrestri vengono meno. In ciascuno di questi casi, parte delle possibilità di un attore si forma fuori dalle risorse che controlla direttamente. Per capire quanto lontano possa spingersi questa separazione, conviene partire da un’epoca in cui raggiungere l’orbita comportava un lavoro di tutt’altra natura.
+- La crescente rilevanza delle comunicazioni satellitari nell'organizzazione militare ucraina.
+- Le conseguenze delle restrizioni al servizio e il problema della disponibilità di capacità alternative.
+- La sproporzione fra le capacità esercitate dall'Ucraina e quelle che il paese è in grado di produrre autonomamente.
+- La condizione europea e l'eccezionalità della capacità industriale organizzata da SpaceX, della quale si avvalgono anche gli Stati Uniti.
+
+### I. L'esercizio del potere spaziale
+
+**1. La diffusione dell'esercizio**
+
+La possibilità di esercitare capacità militari generate da apparati produttivi esterni. Continuità storica del fenomeno e specificità dell'accesso contemporaneo alle prestazioni spaziali.
+
+**2. Il potere attraverso il servizio**
+
+La relazione fra l'apparato che produce la capacità e il soggetto che la esercita. L'integrazione delle prestazioni spaziali nel funzionamento degli apparati militari contemporanei.
+
+**3. Conservare la possibilità**
+
+La dimensione politica e strategica dell'accesso. Le condizioni attraverso cui un soggetto può conservare, rinnovare o sostituire le capacità che esercita.
+
+### II. La produzione del potere spaziale
+
+**1. Le origini della diffusione produttiva**
+
+La dispersione del patrimonio tecnologico tedesco nel secondo dopoguerra e la formazione degli apparati spaziali delle grandi potenze.
+
+**2. La concentrazione sotto la direzione statale**
+
+Le condizioni scientifiche, economiche e industriali della prima espansione del potere spaziale. Il ruolo dello Stato nell'organizzazione delle risorse e la partecipazione dell'industria privata.
+
+**3. La nuova concentrazione industriale**
+
+La maturazione delle attività spaziali commerciali. SpaceX quale caso di organizzazione privata di capacità produttive di eccezionale estensione. I meccanismi industriali che ne sostengono la scala.
+
+### Conclusione — Il potere senza il possesso
+
+La trasformazione storica della relazione fra produzione ed esercizio del potere spaziale. L'ampliamento delle possibilità di esercizio sostenuto da capacità industriali concentrate. La conseguente trasformazione delle condizioni dell'autonomia strategica.
+___________________________________________________
+
+Tra gli elementi che maggiormente caratterizzano il conflitto russo-ucraino figurano le capacità di comunicazione satellitare offerte da Starlink. I terminali, giunti in Ucraina sin dalle prime settimane dell'invasione russa del 2022, contribuirono a mantenere in funzione le comunicazioni del paese e trovarono ben presto impiego sul campo di battaglia. Da allora, il sistema è entrato sempre più profondamente nell'organizzazione delle attività militari, accompagnando lo sviluppo di un apparato nel quale il collegamento fra le unità, la circolazione delle informazioni e il coordinamento di sistemi eterogenei hanno assunto un'importanza crescente. {% affV1 "PS-E001" %}
+
+Le controversie sorte intorno alle condizioni di accesso alla rete e le ripercussioni delle restrizioni al suo funzionamento hanno portato alla luce una condizione peculiare: le forze armate ucraine hanno potuto sviluppare parte delle proprie capacità intorno a un'infrastruttura spaziale della quale non detengono il possesso. {% affV1 "PS-E002" %} **Alla possibilità di avvalersi di risorse di straordinario valore militare si accompagna così il problema politico di assicurarne la disponibilità nel tempo.**
+
+La questione trascende il caso ucraino. Le forme assunte dal combattimento contemporaneo hanno conferito alla connettività satellitare un **rilievo strategico crescente**, rispetto al quale **anche le capacità spaziali europee si sono rivelate insufficienti**. Ne sono testimonianza gli sforzi condotti in Europa per offrire a Kyiv prestazioni alternative a quelle di Starlink e per dotarsi, attraverso nuovi programmi industriali, di più estese capacità di comunicazione satellitare. {% affV1 "PS-E003" %}
+
+Negli stessi Stati Uniti si è delineata una configurazione industriale che segna una discontinuità rispetto alla stagione dei grandi programmi spaziali a direzione statale. Una parte considerevole delle nuove capacità di comunicazione orbitale, delle quali si avvalgono anche le forze armate americane, si è sviluppata e concentrata nell'apparato industriale di una singola impresa privata: SpaceX. La portata strategica di questa trasformazione è divenuta oggetto di attenzione congressuale: nell'ottobre 2026 è stata avviata un'inchiesta che investe, fra le altre questioni, la dipendenza del Pentagono dall'impresa per le comunicazioni satellitari critiche. {% affV1 "PS-E004" %}
+
+Agli esordi della corsa allo spazio, la diffusione del potere spaziale passava anzitutto attraverso la formazione degli apparati in grado di produrlo. Oggi, l'espansione delle capacità produttive concentrate presso pochi attori permette di estenderne l'esercizio ben oltre questi ultimi. Quali sono le implicazioni strategiche di questa trasformazione? E attraverso quale percorso storico si sono formate le condizioni industriali che l'hanno resa possibile?
 
 ## Imparare a mettere qualcosa in orbita
 
