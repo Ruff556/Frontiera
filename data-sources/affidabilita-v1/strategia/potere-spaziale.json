@@ -1,0 +1,357 @@
+{
+  "versione": 1,
+  "dataset": "potere-spaziale",
+  "ambiti": {
+    "contenuti/analisi/potere-spaziale.md": [
+      {
+        "id": "PS-E036",
+        "livello": "confermato",
+        "titolo": "Il primo uso cipriota del centro GOVSATCOM",
+        "motivazione": "EUSPA identifica Cipro come primo Stato membro a usare operativamente il centro e descrive la prestazione come capacità governativa greca fornita da Hellas Sat tramite il bacino comune. L’erogazione attestata non richiese il trasferimento di proprietà di un satellite a Cipro. Il comunicato non misura la continuità del collegamento.",
+        "fonti": [
+          {
+            "nome": "EUSPA — Cyprus first operational use of GOVSATCOM Hub",
+            "url": "https://www.euspa.europa.eu/newsroom-events/news/cyprus-first-operational-use-govsatcom-hub",
+            "data": "2026-03-10"
+          }
+        ]
+      },
+      {
+        "id": "PS-E055",
+        "livello": "confermato",
+        "titolo": "Dalla ricognizione in Germania al programma spaziale sovietico",
+        "motivazione": "Siddiqi ricostruisce l’acquisizione di documenti, materiali e personale, il lavoro a NII-88, la formazione sovietica prebellica di Korolëv e la partenza degli ultimi specialisti tedeschi dell’isola nel 1953. La decisione del 20 maggio 1954 e il lancio del 4 ottobre 1957 appartengono alla cronologia del programma sovietico; non consentono di quantificare il peso causale dell’eredità tedesca.",
+        "fonti": [
+          {
+            "nome": "Asif A. Siddiqi, NASA — Challenge to Apollo, Presage e First Steps, pp. 5, 39–46, 82 (PDF pp. 23, 57–64, 100)",
+            "url": "https://www.govinfo.gov/content/pkg/GOVPUB-NAS-PURL-gpo156748/pdf/GOVPUB-NAS-PURL-gpo156748.pdf#page=60"
+          },
+          {
+            "nome": "Asif A. Siddiqi, NASA — Korolev, Sputnik, and the International Geophysical Year",
+            "url": "https://www.nasa.gov/wp-content/uploads/static/history/sputnik/siddiqi.html"
+          }
+        ]
+      },
+      {
+        "id": "PS-E056",
+        "livello": "confermato",
+        "titolo": "Paperclip e le istituzioni che portarono in orbita Explorer 1",
+        "motivazione": "La storia dell’U.S. Army documenta il trasferimento di apparati, componenti e documenti; la NASA ricostruisce la continuità del gruppo di von Braun nell’apparato americano e il lavoro con JPL e Università dell’Iowa. La genealogia del lanciatore e quella del satellite sono diverse. La collaborazione fu determinante per la missione, non una spiegazione sufficiente del programma spaziale statunitense.",
+        "fonti": [
+          {
+            "nome": "U.S. Army — John B. Medaris, biografia istituzionale e materiali trasferiti",
+            "url": "https://history.redstone.army.mil/bio-medaris.html"
+          },
+          {
+            "nome": "NASA — Wernher von Braun, biografia istituzionale",
+            "url": "https://www.nasa.gov/people/wernher-von-braun/"
+          },
+          {
+            "nome": "NASA — 60 Years Ago: Explorer 1 Becomes America’s First Satellite",
+            "url": "https://www.nasa.gov/history/60-years-ago-explorer-1-becomes-americas-first-satellite/"
+          }
+        ]
+      },
+      {
+        "id": "PS-E002",
+        "livello": "confermato",
+        "titolo": "Discrezionalità industriale e direzione governativa in CORONA",
+        "motivazione": "La storia declassificata del programma, §§ 3–4, distingue la delega di decisioni tecniche ordinarie dalla facoltà governativa di ridirigere il lavoro. Si tratta di direzione del programma, non di un inventario dei titoli sui singoli beni.",
+        "fonti": [
+          {
+            "nome": "NRO — History of the CORONA Program, §§ 3–4, pp. 3–7",
+            "url": "https://www.nro.gov/Portals/135/documents/foia/CAL-Records/Cabinet2/DrawerA/2%20A%200061.pdf#page=4"
+          }
+        ]
+      },
+      {
+        "id": "PS-E003",
+        "livello": "confermato",
+        "titolo": "L’assetto commerciale e pubblico previsto per COMSAT",
+        "motivazione": "La legge del 1962 istituisce la cornice per una società commerciale a scopo di lucro e ne regola la partecipazione al sistema mondiale, con possibilità di sistemi separati per specifici interessi governativi. È evidenza del disegno normativo.",
+        "fonti": [
+          {
+            "nome": "Congresso USA — Communications Satellite Act, §§ 102(d), 201(a)(6), 301 e 305",
+            "url": "https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg419.pdf",
+            "data": "1962-08-31"
+          }
+        ]
+      },
+      {
+        "id": "PS-E005",
+        "livello": "plausibile",
+        "titolo": "Comunicazioni commerciali durante la guerra del Golfo",
+        "motivazione": "Il GAO riporta in nota la stima DoD del 45% delle comunicazioni tra gli Stati Uniti e la regione del Golfo Persico, durante Desert Shield e Desert Storm. La percentuale non è quella del traffico intra-teatro, né un dato osservato indipendentemente dal GAO.",
+        "fonti": [
+          {
+            "nome": "GAO-02-781 — Defense Acquisitions: Space-Based Telecommunications, Letter, n. 1",
+            "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-02-781/pdf/GAOREPORTS-GAO-02-781.pdf#page=5"
+          }
+        ]
+      },
+      {
+        "id": "PS-E042",
+        "livello": "confermato",
+        "titolo": "Il saldo dei voli Falcon per categoria di carico primario",
+        "motivazione": "Il prospetto societario indica 96 lanci (63 interni, 33 esterni) nel 2023 e 165 (122 interni, 43 esterni) nel 2025: 59 dei 69 voli in più nel saldo si spiegano aritmeticamente con la categoria interna. È una classificazione per primario, che ammette secondari di altri clienti, e non misura ricavi, prezzi o concentrazione di tutti i lanci mondiali.",
+        "fonti": [
+          {
+            "nome": "SpaceX — S-1/A depositato alla SEC, pp. 87–88, tabella e nota 1",
+            "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+          }
+        ]
+      },
+      {
+        "id": "PS-E057",
+        "livello": "confermato",
+        "titolo": "Riuso dei primi stadi e integrazione industriale SpaceX",
+        "motivazione": "Il deposito SpaceX riporta che il 95% delle 165 missioni Falcon del 2025 utilizzò un primo stadio già volato e descrive il rapporto industriale fra lanci e costellazione. Si conferma il dato dichiarato nel deposito; il prospetto non separa il contributo causale di riuso, investimenti e domanda ai costi unitari.",
+        "fonti": [
+          {
+            "nome": "SpaceX — S-1/A depositato alla SEC, pp. 87–88, prospetto lanci Falcon",
+            "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+          }
+        ]
+      },
+      {
+        "id": "PS-E052",
+        "livello": "confermato",
+        "titolo": "Finanziamento pubblico e industriale del lavoro COTS",
+        "motivazione": "Il rendiconto storico della NASA distingue 396 milioni di dollari erogati a SpaceX sotto COTS e circa 454 milioni finanziati dall’impresa per quel perimetro di lavoro. Sono importi nominali per sviluppo e dimostrazione, distinti dagli ordini CRS e dal costo integrale di un singolo vettore.",
+        "fonti": [
+          {
+            "nome": "NASA — Commercial Orbital Transportation Services: A New Era in Spaceflight, cap. 5, p. 58",
+            "url": "https://www.nasa.gov/wp-content/uploads/2023/09/sp-2014-617-1.pdf"
+          }
+        ]
+      },
+      {
+        "id": "PS-E043",
+        "livello": "plausibile",
+        "titolo": "Il peso istituzionale nel valore upstream stimato per il 2025",
+        "motivazione": "ESA ed Eurospace stimano l’80% del valore della filiera mondiale a monte nel 2025 associato alla domanda istituzionale. La stima attribuisce valore all’anno del lancio, non agli incassi dell’anno; non è una quota del numero di missioni o delle unità messe in orbita.",
+        "fonti": [
+          {
+            "nome": "ESA — Report on the Space Economy 2026, § 3.5.1, fig. 19",
+            "url": "https://space-economy.esa.int/documents/ESA%20Report%20on%20the%20Space%20Economy%202026%20-%20public_6a54dcb2dc6f2.pdf#page=27"
+          }
+        ]
+      },
+      {
+        "id": "PS-E021",
+        "livello": "confermato",
+        "titolo": "Accesso ucraino allo spazio e ai dati prima del febbraio 2022",
+        "motivazione": "La registrazione ONU identifica Sich-2-1 e il lancio del 13 gennaio 2022. L’ESA documenta l’intesa tecnica per l’accesso e lo scambio dei dati. Il rapporto ucraino all’ONU descrive competenze industriali e scambio di dati, senza certificare una produzione nazionale di immagini continuativa.",
+        "fonti": [
+          {
+            "nome": "ONU — ST/SG/SER.E/1065/Add.1, allegato",
+            "url": "https://documents.un.org/doc/undoc/gen/v25/072/95/pdf/v2507295.pdf#page=2"
+          },
+          {
+            "nome": "ESA — Sentinel International Cooperation, Ukraine",
+            "url": "https://sentinels.copernicus.eu/missions/international-cooperation/partners"
+          },
+          {
+            "nome": "ONU — A/AC.105/1308/Add.2, rapporto ucraino, pp. 14–15",
+            "url": "https://documents.un.org/doc/undoc/gen/v23/085/37/pdf/v2308537.pdf#page=14"
+          }
+        ]
+      },
+      {
+        "id": "PS-E022",
+        "livello": "confermato",
+        "titolo": "I terminali trasferiti dal programma USAID",
+        "motivazione": "Il totale dell’audit è 5.175: 175 più 1.333 acquistati e 3.667 donati. Il valore 3.677 in un capoverso è incongruente con il totale, il riepilogo e il Background. Il conteggio è circoscritto ai trasferimenti del programma, non misura terminali attivi o utilizzatori.",
+        "fonti": [
+          {
+            "nome": "USAID OIG — E-121-25-003-M, Report in Brief e Background",
+            "url": "https://oig.usaid.gov/node/7845",
+            "data": "2025-08-11"
+          }
+        ]
+      },
+      {
+        "id": "PS-E023",
+        "livello": "confermato",
+        "titolo": "Il contributo polacco a terminali e abbonamenti",
+        "motivazione": "Il governo ucraino dichiarò oltre 50.000 terminali ricevuti con i partner e 29.500 dalla Polonia. Il Ministero polacco descrive separatamente il finanziamento degli abbonamenti relativi alle consegne 2022–24. I conteggi cumulativi non misurano connessioni attive o fornitori distinti.",
+        "fonti": [
+          {
+            "nome": "Governo ucraino — Ukraine has received 5,000 advanced Starlink terminals from Poland",
+            "url": "https://www.kmu.gov.ua/en/news/ukraina-otrymala-5-000-udoskonalenykh-terminaliv-starlink-vid-polshchi",
+            "data": "2025-04-03"
+          },
+          {
+            "nome": "Ministero polacco della Digitalizzazione — Polska i Ukraina wzmacniają współpracę cyfrową",
+            "url": "https://www.gov.pl/web/cyfryzacja/polska-i-ukraina-wzmacniaja-wspolprace-cyfrowa"
+          }
+        ]
+      },
+      {
+        "id": "PS-E026",
+        "livello": "confermato",
+        "titolo": "Capacità dedicata e accesso alla costellazione ICEYE",
+        "motivazione": "La fondazione presenta l’operazione come acquisto di un satellite. ICEYE distingue la capacità regionale di un satellite in orbita, mantenuto sotto propria gestione, dall’accesso aggiuntivo alla costellazione. Il contratto non è pubblico: queste dichiarazioni non esauriscono titolo, priorità o durata.",
+        "fonti": [
+          {
+            "nome": "ICEYE — Contratto per accesso ucraino alla costellazione SAR",
+            "url": "https://www.iceye.com/newsroom/press-releases/iceye-signs-contract-to-provide-government-of-ukraine-with-access-to-its-sar-satellite-constellation",
+            "data": "2022-08-18"
+          },
+          {
+            "nome": "Fondazione Prytula — People’s Satellite",
+            "url": "https://prytulafoundation.org/en/about/projects/archive/peoples-satellite"
+          }
+        ]
+      },
+      {
+        "id": "PS-E027",
+        "livello": "confermato",
+        "titolo": "Un canale ICEYE finanziato dalla Germania",
+        "motivazione": "Rheinmetall dichiara che il contratto finanziato dalla Germania dà luogo a erogazione dal principio di ottobre 2024. È il rendiconto di una parte: attesta la modalità di acquisizione dichiarata, non la quantità consegnata o i suoi effetti.",
+        "fonti": [
+          {
+            "nome": "Rheinmetall — Rheinmetall and ICEYE are supplying Ukraine with satellite imagery, Key Facts",
+            "url": "https://www.rheinmetall.com/en/media/news-watch/news/2024/11/2024-11-11-rheinmetall-and-iceye-are-supplying-ukraine-with-satellite-imagery",
+            "data": "2024-11-11"
+          }
+        ]
+      },
+      {
+        "id": "PS-E028",
+        "livello": "confermato",
+        "titolo": "Sospensione pubblica di un canale per immagini commerciali",
+        "motivazione": "La dichiarazione NGA trasmessa da Reuters e quella societaria circoscrivono l’interruzione agli account ucraini GEGD per direttiva pubblica statunitense. Gedda documenta la revoca della più ampia pausa di condivisione; il ripristino degli account GEGD è riportato separatamente. La sospensione non riguarda tutti i canali accessibili o tutti i prodotti Maxar.",
+        "fonti": [
+          {
+            "nome": "Reuters — dichiarazione NGA sulla sospensione GEGD",
+            "url": "https://www.reuters.com/world/us-aerospace-firm-maxar-disables-satellite-photos-ukraine-2025-03-07/",
+            "data": "2025-03-07"
+          },
+          {
+            "nome": "Presidenza ucraina — Comunicato congiunto di Gedda",
+            "url": "https://www.president.gov.ua/en/news/spilna-zayava-za-pidsumkami-zustrichi-delegacij-ukrayini-ta-96553",
+            "data": "2025-03-11"
+          },
+          {
+            "nome": "Centro spaziale ucraino — ripristino degli account GEGD, ripresa di Militarnyi",
+            "url": "https://spacecenter.gov.ua/novyny/maxar-vidnovlyuye-dostup-ukra%D1%97nskix-koristuvachiv-do-suputnikovix-zobrazhen-gegd.html"
+          }
+        ]
+      },
+      {
+        "id": "PS-E025",
+        "livello": "confermato",
+        "titolo": "Restrizione circoscritta e ripristino riferiti da Kyiv",
+        "motivazione": "Il ministero descrive una restrizione in determinate condizioni di funzionamento e il ripristino. La Presidenza riferisce lo stesso sviluppo, non una misurazione indipendente. L’indicatore riguarda la prestazione riportata dall’utilizzatore, non il volume nazionale del traffico o la titolarità di un veto contrattuale.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino — Starlink and Starshield speed restored in Ukraine",
+            "url": "https://mod.gov.ua/en/news/starlink-and-starshield-speed-restored-in-ukraine",
+            "data": "2026-10-24"
+          },
+          {
+            "nome": "Presidenza ucraina — discorso del 24 ottobre",
+            "url": "https://www.president.gov.ua/en/news/vidnovili-robotu-starlinku-starshildu-na-shvidkosti-yaka-bul-107025",
+            "data": "2026-10-24"
+          }
+        ]
+      },
+      {
+        "id": "PS-E014",
+        "livello": "confermato",
+        "titolo": "Il subentro PlanetiQ nella fornitura NOAA",
+        "motivazione": "La comunicazione EUMETSAT OPS ripresa da ROM SAF data a luglio 2023 il cambio da Spire a PlanetiQ e riferisce l’adattamento dell’elaborazione. La data di distribuzione annunciata non misura la durata esatta dell’adattamento, né indica un blackout.",
+        "fonti": [
+          {
+            "nome": "EUMETSAT ROM SAF — notifica e comunicazione EUMETSAT OPS",
+            "url": "https://rom-saf.eumetsat.int/view_notification.php?id=1905",
+            "data": "2023-09-01"
+          }
+        ]
+      },
+      {
+        "id": "PS-E015",
+        "livello": "confermato",
+        "titolo": "Distribuzione illimitata nel quarto ordine NOAA",
+        "motivazione": "La nota dell’acquirente identifica PlanetiQ e Spire come aggiudicatari e specifica diritti illimitati di distribuzione per i dati acquistati. I diritti si riferiscono a quell’ordine, non ai futuri contratti o alla proprietà della costellazione.",
+        "fonti": [
+          {
+            "nome": "NOAA/NESDIS — 4th delivery order under Radio Occultation Data Buy II",
+            "url": "https://www.nesdis.noaa.gov/news/noaa-awards-4th-delivery-order-under-radio-occultation-data-buy-ii",
+            "data": "2024-09-04"
+          }
+        ]
+      },
+      {
+        "id": "PS-E031",
+        "livello": "confermato",
+        "titolo": "Acquisti del JCO nel marketplace statunitense",
+        "motivazione": "Il GAO ha esaminato le transazioni dal 27 gennaio 2023 al 30 settembre 2025 e attribuisce 76,8 milioni di dollari al JCO. Sono acquisti sul canale statunitense, non ordini NATO, spesa SATCOM o ricavi complessivi degli operatori.",
+        "fonti": [
+          {
+            "nome": "GAO-26-107959 — fig. 2 e app. I",
+            "url": "https://files.gao.gov/reports/GAO-26-107959/index.html",
+            "data": "2026-08-27"
+          }
+        ]
+      },
+      {
+        "id": "PS-E032",
+        "livello": "confermato",
+        "titolo": "Acquisto federale con riuso esteso ad altri enti",
+        "motivazione": "Il GAO osserva nel giugno 2025 il coordinamento tra JCO, NRO e Department of Commerce di un acquisto con diritti d’uso governativi estesi anche a enti governativi non contributori. La possibilità osservata in quella transazione non equivale a licenza al pubblico.",
+        "fonti": [
+          {
+            "nome": "GAO-26-107959 — Working Group Has Not Been Leveraged…, app. II",
+            "url": "https://files.gao.gov/reports/GAO-26-107959/index.html",
+            "data": "2026-08-27"
+          }
+        ]
+      },
+      {
+        "id": "PS-E035",
+        "livello": "confermato",
+        "titolo": "Avvio del nuovo canale NATO per dati spaziali",
+        "motivazione": "NCIA e NATO annunciano l’avvio su una soluzione derivata dall’esperienza USA e indicano la platea di 222 imprese da 17 paesi. I primi ordini erano attesi; il dato di adesione non è un censimento di fornitori equivalenti né un volume di acquisti.",
+        "fonti": [
+          {
+            "nome": "NCIA — NATO launches Global Data Marketplace for space",
+            "url": "https://www.ncia.nato.int/newsroom/news/nato-launches-global-data-marketplace-for-space",
+            "data": "2026-11-17"
+          }
+        ]
+      },
+      {
+        "id": "PS-E038",
+        "livello": "confermato",
+        "titolo": "Titolarità e continuità nel disegno di IRIS²",
+        "motivazione": "Il regolamento distingue proprietà dell’Unione sull’infrastruttura governativa e componente commerciale, disciplina i servizi e prevede un regime di continuità. La concessione 2024 documenta il passaggio contrattuale, non la disponibilità della nuova costellazione.",
+        "fonti": [
+          {
+            "nome": "Regolamento (UE) 2023/588 — artt. 5–6, 9–12, 19–21",
+            "url": "https://eur-lex.europa.eu/eli/reg/2023/588/oj/eng"
+          },
+          {
+            "nome": "Commissione europea — firma della concessione IRIS²",
+            "url": "https://defence-industry-space.ec.europa.eu/commission-takes-next-step-deploy-iris2-secure-satellite-system-2024-12-16_en",
+            "data": "2024-12-16"
+          }
+        ]
+      },
+      {
+        "id": "PS-E040",
+        "livello": "confermato",
+        "titolo": "Pianificazione della flotta IRIS²",
+        "motivazione": "EUSPA indica l’estensione della pianificazione a 348 satelliti, inclusi i 66 aggiunti dall’accordo di attuazione. Il passaggio è industriale e contrattuale; questa cifra non è il numero di satelliti in servizio.",
+        "fonti": [
+          {
+            "nome": "EUSPA — IRIS² puts secure connectivity at the heart of Europe’s resilience",
+            "url": "https://www.euspa.europa.eu/newsroom-events/news/iris2-puts-secure-connectivity-heart-europes-resilience",
+            "data": "2026-12-01"
+          }
+        ]
+      }
+    ]
+  }
+}
