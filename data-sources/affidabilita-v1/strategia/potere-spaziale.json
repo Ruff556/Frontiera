@@ -4,88 +4,116 @@
   "ambiti": {
     "contenuti/analisi/potere-spaziale.md": [
       {
-        "id": "PS-E036",
+        "id": "PS-E001",
         "livello": "confermato",
-        "titolo": "Il primo uso cipriota del centro GOVSATCOM",
-        "motivazione": "EUSPA identifica Cipro come primo Stato membro a usare operativamente il centro e descrive la prestazione come capacità governativa greca fornita da Hellas Sat tramite il bacino comune. L’erogazione attestata non richiese il trasferimento di proprietà di un satellite a Cipro. Il comunicato non misura la continuità del collegamento.",
+        "titolo": "Primi terminali Starlink e impiego civile e militare in Ucraina",
+        "motivazione": "Il 28 febbraio 2022 il ministro Mychajlo Fedorov annunciò l’arrivo dei primi terminali. L’ispettorato USAID documenta il contributo al ripristino della connettività civile, alle comunicazioni pubbliche e agli impieghi militari; la Difesa ucraina ne conferma la rilevanza anche nel 2026. Le fonti documentano funzioni ed episodi in anni diversi, senza fornire una serie omogenea con cui misurare la profondità dell’integrazione nelle forze armate.",
         "fonti": [
           {
-            "nome": "EUSPA — Cyprus first operational use of GOVSATCOM Hub",
-            "url": "https://www.euspa.europa.eu/newsroom-events/news/cyprus-first-operational-use-govsatcom-hub",
-            "data": "2026-03-10"
-          }
-        ]
-      },
-      {
-        "id": "PS-E055",
-        "livello": "confermato",
-        "titolo": "Dalla ricognizione in Germania al programma spaziale sovietico",
-        "motivazione": "Siddiqi ricostruisce l’acquisizione di documenti, materiali e personale, il lavoro a NII-88, la formazione sovietica prebellica di Korolëv e la partenza degli ultimi specialisti tedeschi dell’isola nel 1953. La decisione del 20 maggio 1954 e il lancio del 4 ottobre 1957 appartengono alla cronologia del programma sovietico; non consentono di quantificare il peso causale dell’eredità tedesca.",
-        "fonti": [
-          {
-            "nome": "Asif A. Siddiqi, NASA — Challenge to Apollo, Presage e First Steps, pp. 5, 39–46, 82 (PDF pp. 23, 57–64, 100)",
-            "url": "https://www.govinfo.gov/content/pkg/GOVPUB-NAS-PURL-gpo156748/pdf/GOVPUB-NAS-PURL-gpo156748.pdf#page=60"
+            "nome": "Ukrainska Pravda — dichiarazione di Fedorov sulla prima consegna",
+            "url": "https://www.pravda.com.ua/eng/news/2022/02/28/7326956/",
+            "data": "2022-02-28"
           },
           {
-            "nome": "Asif A. Siddiqi, NASA — Korolev, Sputnik, and the International Geophysical Year",
-            "url": "https://www.nasa.gov/wp-content/uploads/static/history/sputnik/siddiqi.html"
-          }
-        ]
-      },
-      {
-        "id": "PS-E056",
-        "livello": "confermato",
-        "titolo": "Paperclip e le istituzioni che portarono in orbita Explorer 1",
-        "motivazione": "La storia dell’U.S. Army documenta il trasferimento di apparati, componenti e documenti; la NASA ricostruisce la continuità del gruppo di von Braun nell’apparato americano e il lavoro con JPL e Università dell’Iowa. La genealogia del lanciatore e quella del satellite sono diverse. La collaborazione fu determinante per la missione, non una spiegazione sufficiente del programma spaziale statunitense.",
-        "fonti": [
-          {
-            "nome": "U.S. Army — John B. Medaris, biografia istituzionale e materiali trasferiti",
-            "url": "https://history.redstone.army.mil/bio-medaris.html"
+            "nome": "USAID OIG — Inspection of USAID’s Oversight of Starlink Terminals Delivered to Ukraine, Report in Brief e Background",
+            "url": "https://oig.usaid.gov/sites/default/files/2025-08/%5BREDACTED%5D%20Final%20Report%20-%20Inspection%20of%20USAID%27s%20Oversight%20of%20Starlink%20Terminals%20Delivered%20to%20Ukraine.pdf#page=4",
+            "data": "2025-08-11"
           },
           {
-            "nome": "NASA — Wernher von Braun, biografia istituzionale",
-            "url": "https://www.nasa.gov/people/wernher-von-braun/"
-          },
-          {
-            "nome": "NASA — 60 Years Ago: Explorer 1 Becomes America’s First Satellite",
-            "url": "https://www.nasa.gov/history/60-years-ago-explorer-1-becomes-americas-first-satellite/"
+            "nome": "Ministero della Difesa ucraino — Starlink and Starshield speed restored in Ukraine",
+            "url": "https://mod.gov.ua/en/news/starlink-and-starshield-speed-restored-in-ukraine",
+            "data": "2026-10-24"
           }
         ]
       },
       {
         "id": "PS-E002",
         "livello": "confermato",
-        "titolo": "Discrezionalità industriale e direzione governativa in CORONA",
-        "motivazione": "La storia declassificata del programma, §§ 3–4, distingue la delega di decisioni tecniche ordinarie dalla facoltà governativa di ridirigere il lavoro. Si tratta di direzione del programma, non di un inventario dei titoli sui singoli beni.",
+        "titolo": "La disponibilità di Starlink nell’organizzazione militare ucraina",
+        "motivazione": "SpaceX opera la rete utilizzata dall’Ucraina. La Difesa ucraina ha riferito restrizioni della prestazione in determinate condizioni e un successivo ripristino; il caso documenta la rilevanza della continuità del servizio per funzioni militari già in uso. Non permette di attribuire ogni restrizione allo stesso decisore, stabilire i poteri contrattuali delle parti o inferire un blackout generale.",
         "fonti": [
           {
-            "nome": "NRO — History of the CORONA Program, §§ 3–4, pp. 3–7",
-            "url": "https://www.nro.gov/Portals/135/documents/foia/CAL-Records/Cabinet2/DrawerA/2%20A%200061.pdf#page=4"
+            "nome": "Ministero della Difesa ucraino — Starlink and Starshield speed restored in Ukraine",
+            "url": "https://mod.gov.ua/en/news/starlink-and-starshield-speed-restored-in-ukraine",
+            "data": "2026-10-24"
+          },
+          {
+            "nome": "CSIS — Who Controls Ukraine’s Starlink Access?, Q1–Q2",
+            "url": "https://www.csis.org/analysis/who-controls-ukraines-starlink-access"
           }
         ]
       },
       {
         "id": "PS-E003",
-        "livello": "confermato",
-        "titolo": "L’assetto commerciale e pubblico previsto per COMSAT",
-        "motivazione": "La legge del 1962 istituisce la cornice per una società commerciale a scopo di lucro e ne regola la partecipazione al sistema mondiale, con possibilità di sistemi separati per specifici interessi governativi. È evidenza del disegno normativo.",
+        "livello": "plausibile",
+        "titolo": "Capacità europee di connettività sicura e prospettiva di accesso per Kyiv",
+        "motivazione": "La concessione IRIS² documenta l’espansione programmata della capacità europea. La decisione (UE) 2026/587 autorizza negoziati per la partecipazione e l’accesso dell’Ucraina ai servizi governativi di GOVSATCOM e del programma di connettività sicura. I due atti documentano una risposta industriale e una prospettiva di accesso; l’insufficienza delle capacità europee esistenti rispetto alle esigenze ucraine rimane un giudizio comparativo. Gli atti non misurano il divario con Starlink e non attestano un sostituto equivalente già disponibile a Kyiv.",
         "fonti": [
           {
-            "nome": "Congresso USA — Communications Satellite Act, §§ 102(d), 201(a)(6), 301 e 305",
-            "url": "https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg419.pdf",
-            "data": "1962-08-31"
+            "nome": "Commissione europea — firma della concessione IRIS²",
+            "url": "https://defence-industry-space.ec.europa.eu/commission-takes-next-step-deploy-iris2-secure-satellite-system-2024-12-16_en",
+            "data": "2024-12-16"
+          },
+          {
+            "nome": "Consiglio UE — decisione (UE) 2026/587, mandato negoziale per GOVSATCOM e connettività sicura",
+            "url": "https://eur-lex.europa.eu/eli/dec/2026/587/oj/eng",
+            "data": "2026-03-09"
+          }
+        ]
+      },
+      {
+        "id": "PS-E004",
+        "livello": "confermato",
+        "titolo": "L’inchiesta di Blumenthal su Starlink, Starshield e il rapporto con il DoD",
+        "motivazione": "Il 22 ottobre 2026 Richard Blumenthal, allora principale esponente della minoranza nel Permanent Subcommittee on Investigations del Senato USA, annunciò l’inchiesta e rese pubbliche richieste al DoD e a SpaceX. Il seguito del 27 novembre documenta altre richieste, non esiti. Il GAO colloca l’acquisto di servizi commerciali in un portafoglio DoD più ampio. L’inchiesta concerne dipendenze in specifiche comunicazioni critiche; non misura la quota di SpaceX sull’insieme delle capacità statunitensi. La discontinuità industriale è una lettura degli autori.",
+        "fonti": [
+          {
+            "nome": "Senatore Richard Blumenthal (PSI) — annuncio e lettere al DoD e a SpaceX",
+            "url": "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-announces-congressional-inquiry-into-starlink-and-starshield",
+            "data": "2026-10-22"
+          },
+          {
+            "nome": "Senatore Richard Blumenthal (PSI) — seguito dell’inchiesta",
+            "url": "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-presses-for-answers-about-ongoing-starlink-and-starshield-restrictions",
+            "data": "2026-11-27"
+          },
+          {
+            "nome": "GAO-25-107034 — DOD Satellite Communications, Results in Brief e figura 3",
+            "url": "https://files.gao.gov/reports/GAO-25-107034/index.html"
           }
         ]
       },
       {
         "id": "PS-E005",
-        "livello": "plausibile",
-        "titolo": "Comunicazioni commerciali durante la guerra del Golfo",
-        "motivazione": "Il GAO riporta in nota la stima DoD del 45% delle comunicazioni tra gli Stati Uniti e la regione del Golfo Persico, durante Desert Shield e Desert Storm. La percentuale non è quella del traffico intra-teatro, né un dato osservato indipendentemente dal GAO.",
+        "livello": "confermato",
+        "titolo": "Primi jet nordvietnamiti e formazione all’estero",
+        "motivazione": "Correll data al febbraio 1964 la donazione sovietica dei primi jet all’aeronautica nordvietnamita, registra la formazione in URSS e Cina e colloca l’arrivo dei MiG-21 nel 1965. La documentazione dell’USAF riscontra la costituzione dell’unità MiG-17 nel febbraio 1964 dopo la formazione in Cina; la biografia militare vietnamita di Phạm Thanh Ngân dà un riscontro diretto alla formazione in URSS. Il febbraio 1964 si riferisce all’acquisizione e alla formazione dell’unità, distinta dall’arrivo dei primi jet sulle basi in Vietnam nell’agosto successivo.",
         "fonti": [
           {
-            "nome": "GAO-02-781 — Defense Acquisitions: Space-Based Telecommunications, Letter, n. 1",
-            "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-02-781/pdf/GAOREPORTS-GAO-02-781.pdf#page=5"
+            "nome": "John T. Correll — Against the MiGs in Vietnam, Air Force Magazine, ottobre 2019, p. 47 (PDF p. 49)",
+            "url": "https://www.airandspaceforces.com/app/uploads/2019/11/AF_October2019_FullIssue_REV4.pdf#page=49"
+          },
+          {
+            "nome": "U.S. Air Force, The Warrior — Mikoyan Gurevich MiG-17F, p. 13",
+            "url": "https://www.whiteman.af.mil/Portals/53/documents/AFD-150612-050.pdf#page=13",
+            "data": "2015-06-12"
+          },
+          {
+            "nome": "Quân đội nhân dân — biografia militare di Phạm Thanh Ngân, formazione e 921º reggimento",
+            "url": "https://media.qdnd.vn/long-form/chu-nhiem-tong-cuc-chinh-tri-quan-doi-nhan-dan-viet-nam-qua-cac-thoi-ky-thuong-tuong-pham-thanh-ngan-60838"
+          }
+        ]
+      },
+      {
+        "id": "PS-E006",
+        "livello": "plausibile",
+        "titolo": "Il ruolo delle comunicazioni commerciali durante Desert Shield e Desert Storm",
+        "motivazione": "Il GAO riferisce uno studio DoD che attribuisce ai satelliti commerciali il 45% delle comunicazioni fra gli Stati Uniti e la regione del Golfo Persico durante le due operazioni. Il perimetro è la direttrice USA–Golfo, non il traffico interno al teatro. L’impiego commerciale è attestato; il dato puntuale resta una stima del DoD ripresa dal GAO, non una seconda misurazione.",
+        "fonti": [
+          {
+            "nome": "GAO-02-781 — Critical Infrastructure Protection: Commercial Satellite Security Should Be More Fully Addressed, Lettera introduttiva, nota 1",
+            "url": "https://www.gao.gov/assets/a235486.html",
+            "data": "2002-08-30"
           }
         ]
       },
