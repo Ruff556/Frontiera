@@ -84,6 +84,155 @@
         ]
       },
       {
+        "id": "PS-E058",
+        "livello": "confermato",
+        "titolo": "Il pilota Starlink dell’U.S. Army in Europa",
+        "motivazione": "Il resoconto dell’Army del 28 febbraio 2022 attesta il pilota in Europa e richiama la prova svolta durante Bold Quest nell’estate precedente. Documenta una sperimentazione di integrazione ancora in corso, non l’adozione del sistema su scala generale.",
+        "fonti": [
+          {
+            "nome": "Maxine Baen / U.S. Army — Army tests commercial satellite internet in pilot program",
+            "url": "https://www.army.mil/article/254316/army_tests_commercial_satellite_internet_in_pilot_program",
+            "data": "2022-02-28"
+          }
+        ]
+      },
+      {
+        "id": "PS-E059",
+        "livello": "confermato",
+        "titolo": "Tempi di approntamento e uso logistico in un’esercitazione statunitense",
+        "motivazione": "Ritchie e Ortiz, ufficiali della brigata, riportano 30–45 minuti per allestire il terminale VSAT con personale specializzato e fino a dieci minuti per il montaggio e smontaggio del terminale Starlink da parte di personale non addestrato allo specifico apparato. Descrivono l’utilità per l’accesso ai sistemi logistici nel corso di un’esercitazione al National Training Center, non una media di impiego dell’intero esercito.",
+        "fonti": [
+          {
+            "nome": "George R. Ritchie e Jose Ortiz / Army Sustainment — Leveraging Emerging Technologies in a Brigade Support Battalion During LSCO, Expeditionary Capabilities e Army Logistic Systems",
+            "url": "https://www.army.mil/article/282462/leveraging_emerging_technologies_in_a_brigade_support_battalion_during_lsco",
+            "data": "2025-01-22"
+          }
+        ]
+      },
+      {
+        "id": "PS-E007",
+        "livello": "confermato",
+        "titolo": "Velocità e latenza riportate nel pilota Starlink dell’Army",
+        "motivazione": "Il tecnico della rete del battaglione riferisce, nel resoconto dell’Army del febbraio 2022, velocità fino a 70 Mbps e una latenza intorno a un terzo del SATCOM militare usato come confronto. Il valore di velocità è un massimo riportato per il pilota; il rapporto di latenza dipende dal termine di confronto e non costituisce una specifica generale del servizio.",
+        "fonti": [
+          {
+            "nome": "Maxine Baen / U.S. Army — Army tests commercial satellite internet in pilot program",
+            "url": "https://www.army.mil/article/254316/army_tests_commercial_satellite_internet_in_pilot_program",
+            "data": "2022-02-28"
+          }
+        ]
+      },
+      {
+        "id": "PS-E060",
+        "livello": "confermato",
+        "titolo": "Dimensione della costellazione commerciale SpaceX al 31 marzo 2026",
+        "motivazione": "SpaceX riporta oltre 9.600 satelliti Starlink a banda larga e mobili in orbita bassa al 31 marzo 2026 nella sezione Business, dove altre sintesi del prospetto arrotondano a circa 9.600. La documentazione dell’operatore descrive l’architettura della rete; consistenza in orbita e continuità tecnica della copertura non implicano accesso commerciale o autorizzato ovunque.",
+        "fonti": [
+          {
+            "nome": "SpaceX — prospetto depositato alla SEC, Business, Connectivity",
+            "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+          },
+          {
+            "nome": "SpaceX — Starlink Network Update",
+            "url": "https://starlink.com/networkupdate"
+          }
+        ]
+      },
+      {
+        "id": "PS-E009",
+        "livello": "confermato",
+        "titolo": "Terminali Starlink ricevuti dall’Ucraina entro il 3 aprile 2025",
+        "motivazione": "Il Ministero della trasformazione digitale ucraino dichiara oltre 50.000 terminali ricevuti con il contributo di partner e donatori, di cui 29.500 dalla Polonia. Il dato è cumulativo, comprende utilizzatori civili e militari e non misura i terminali attivi o assegnati ai soli reparti.",
+        "fonti": [
+          {
+            "nome": "Governo ucraino / Ministero della trasformazione digitale — Ukraine receives 5,000 upgraded Starlink terminals from Poland",
+            "url": "https://www.kmu.gov.ua/en/news/ukraina-otrymala-5-000-udoskonalenykh-terminaliv-starlink-vid-polshchi",
+            "data": "2025-04-03"
+          }
+        ]
+      },
+      {
+        "id": "PS-E061",
+        "livello": "plausibile",
+        "titolo": "Il contributo della connettività alla diffusione di strumenti digitali ucraini",
+        "motivazione": "La ricostruzione ETH Zürich lega la disponibilità di Starlink all’adozione più ampia di DELTA e alla possibilità di condividere dati in aree in cui la connettività era degradata. La descrizione NATO conferma l’ampliamento delle funzioni di DELTA dopo l’invasione. La tesi sul mutamento organizzativo è una sintesi: questi riscontri non isolano il contributo di banda, latenza e facilità di accesso né misurano effetti sull’intero apparato.",
+        "fonti": [
+          {
+            "nome": "Stefan Soesanto / ETH Zürich CSS — The Ukrainian Way of Digital Warfighting, cap. 3",
+            "url": "https://css.ethz.ch/content/dam/ethz/special-interest/gess/cis/center-for-securities-studies/pdfs/CSS_Cyberdefense_Report_Ukrainian_Way_of_Digital_Warfighting.pdf"
+          },
+          {
+            "nome": "NATO ACT — Battlefield Innovation: Ukraine’s DELTA System Paves the Way for Allied Interoperability at CWIX24",
+            "url": "https://www.act.nato.int/article/delta-system-cwix/",
+            "data": "2024-07-12"
+          }
+        ]
+      },
+      {
+        "id": "PS-E011",
+        "livello": "confermato",
+        "titolo": "DELTA: mappa iniziale, infrastruttura cloud e contributo di Starlink",
+        "motivazione": "La ricerca di Kateryna Bondar ricostruisce l’origine di DELTA come mappa digitale e indica Starlink come un fattore che ne ha agevolato l’accesso. NATO ACT e il Ministero ucraino riscontrano l’infrastruttura cloud e la pluralità di fonti informative integrate. La convergenza riguarda l’architettura e le funzioni; non stabilisce un legame esclusivo con Starlink.",
+        "fonti": [
+          {
+            "nome": "Kateryna Bondar / CSIS — Does Ukraine Already Have Functional CJADC2 Technology?, origine e architettura di DELTA",
+            "url": "https://www.csis.org/analysis/does-ukraine-already-have-functional-cjadc2-technology",
+            "data": "2024-12-11"
+          },
+          {
+            "nome": "NATO ACT — DELTA al CWIX24",
+            "url": "https://www.act.nato.int/article/delta-system-cwix/",
+            "data": "2024-07-12"
+          },
+          {
+            "nome": "Ministero della Difesa ucraino — stato della trasformazione digitale della difesa",
+            "url": "https://mod.gov.ua/en/news/ukraine-s-mo-d-presents-comprehensive-update-on-defense-digital-transformation-efforts",
+            "data": "2025-12-09"
+          }
+        ]
+      },
+      {
+        "id": "PS-E012",
+        "livello": "confermato",
+        "titolo": "Utenti registrati e flussi video giornalieri riferiti per DELTA",
+        "motivazione": "Il 9 dicembre 2025 il viceministro Yuriy Myronenko riferì oltre 200.000 utenti e fino a 10.000 flussi video giornalieri da droni. La comunicazione ministeriale del 28 novembre definisce il primo dato come utenti registrati. Il secondo è un massimo giornaliero dichiarato; non è una media, un conteggio di utenti attivi o una misura del traffico Starlink.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino — stato della trasformazione digitale della difesa",
+            "url": "https://mod.gov.ua/en/news/ukraine-s-mo-d-presents-comprehensive-update-on-defense-digital-transformation-efforts",
+            "data": "2025-12-09"
+          },
+          {
+            "nome": "Ministero della Difesa ucraino — DELTA reaches over 200,000 registered users",
+            "url": "https://mod.gov.ua/en/news/delta-reaches-over-200-000-registered-users-minister-shmyhal-reports",
+            "data": "2025-11-28"
+          }
+        ]
+      },
+      {
+        "id": "PS-E013",
+        "livello": "plausibile",
+        "titolo": "Impieghi riportati di Starlink e conseguenze delle restrizioni a Starshield",
+        "motivazione": "Nel febbraio 2023 il CSIS riportò alcuni impieghi aerei offensivi; il riferimento è un resoconto di casi, non un dato di diffusione. Nell’ottobre 2026 Reuters riportò, sulla base di fonti ucraine, conseguenze su alcune missioni offensive e di intercettazione. Il Ministero conferma il ripristino delle prestazioni il 24 ottobre, senza disaggregare le missioni interessate. I due episodi riguardano servizi e periodi distinti.",
+        "fonti": [
+          {
+            "nome": "Seth G. Jones, Riley McCabe e Alexander Palmer / CSIS — Ukrainian Innovation in a War of Attrition, sezione sull’innovazione ucraina",
+            "url": "https://www.csis.org/analysis/ukrainian-innovation-war-attrition",
+            "data": "2023-02-27"
+          },
+          {
+            "nome": "Reuters — What is going on with SpaceX’s Starlink and Starshield in Ukraine?, ripubblicato da Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/explainerwhat-is-going-on-with-spacexs-starlink-and-starshield-in-ukraine-4970042",
+            "data": "2026-10-23"
+          },
+          {
+            "nome": "Ministero della Difesa ucraino — conferma del ripristino del servizio",
+            "url": "https://mod.gov.ua/en/news/starlink-and-starshield-speed-restored-in-ukraine",
+            "data": "2026-10-24"
+          }
+        ]
+      },
+      {
         "id": "PS-E005",
         "livello": "confermato",
         "titolo": "Primi jet nordvietnamiti e formazione all’estero",
