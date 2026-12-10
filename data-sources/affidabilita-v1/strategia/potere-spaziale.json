@@ -233,23 +233,47 @@
         ]
       },
       {
-        "id": "PS-E005",
+        "id": "PS-E062",
         "livello": "confermato",
-        "titolo": "Primi jet nordvietnamiti e formazione all’estero",
-        "motivazione": "Correll data al febbraio 1964 la donazione sovietica dei primi jet all’aeronautica nordvietnamita, registra la formazione in URSS e Cina e colloca l’arrivo dei MiG-21 nel 1965. La documentazione dell’USAF riscontra la costituzione dell’unità MiG-17 nel febbraio 1964 dopo la formazione in Cina; la biografia militare vietnamita di Phạm Thanh Ngân dà un riscontro diretto alla formazione in URSS. Il febbraio 1964 si riferisce all’acquisizione e alla formazione dell’unità, distinta dall’arrivo dei primi jet sulle basi in Vietnam nell’agosto successivo.",
+        "titolo": "Distribuzione dei fucili M16 e addestramento statunitense in Vietnam del Sud",
+        "motivazione": "La storia ufficiale dell’U.S. Army fa iniziare in aprile 1967 le consegne del programma di distribuzione e indica che entro metà 1968 erano stati equipaggiati tutti i battaglioni di manovra della fanteria regolare sudvietnamita. Un resoconto coevo documenta l’istruzione all’uso e alla manutenzione ordinaria presso un battaglione sudvietnamita da parte di un team americano. La sua esperienza attesta l’accompagnamento formativo della fornitura, senza misurare la copertura o l’autonomia formativa dell’intero esercito.",
         "fonti": [
+          {
+            "nome": "Joseph M. Heiser Jr. / U.S. Army — Logistic Support, p. 236 (PDF p. 252)",
+            "url": "https://history.army.mil/portals/143/Images/Publications/catalog/90-15-1.pdf#page=252"
+          },
+          {
+            "nome": "R. A. Patterson / Tropic Lightning News — Division Mobile Training Team Aids ARVNs, p. 7",
+            "url": "https://www.25thida.org/TLN/tln3-40.htm",
+            "data": "1968-09-30"
+          }
+        ]
+      },
+      {
+        "id": "PS-E005",
+        "livello": "plausibile",
+        "titolo": "Costruzione delle capacità aeronautiche nordvietnamite, 1956–1964",
+        "motivazione": "Le ricostruzioni vietnamite attestano l’invio di allievi in URSS e Cina dal 1956; Schuster documenta anche la formazione di tecnici e gli investimenti in basi, logistica e manutenzione. Schuster colloca la prima scuola di volo nel dicembre 1959; secondo il direttore dell’odierna scuola ufficiali, il decreto istitutivo della sua antesignana risale al 20 agosto 1959. Le fonti consultate non stabiliscono che dicembre indichi l’avvio delle attività della stessa scuola. Per il 1964 vanno distinte l’acquisizione dei primi caccia sovietici in febbraio e l’arrivo del 921º reggimento dalla Cina in Vietnam in agosto.",
+        "fonti": [
+          {
+            "nome": "Quân đội nhân dân — storia del 919º reggimento, primi invii in URSS e Cina nel 1956",
+            "url": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/tu-phi-cong-quan-doi-nhan-dan-viet-nam-den-doan-bay-919-anh-hung-572726"
+          },
+          {
+            "nome": "Carl O. Schuster — The Rise of North Vietnam’s Air Defense, formazione e infrastrutture",
+            "url": "https://historynet.com/rise-north-vietnams-air-defense/"
+          },
+          {
+            "nome": "Quân đội nhân dân — intervista al direttore della scuola ufficiali, decreto istitutivo del 20 agosto 1959",
+            "url": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/dong-bo-giai-phap-nang-cao-chat-luong-dao-tao-phi-cong-quan-su-790105"
+          },
           {
             "nome": "John T. Correll — Against the MiGs in Vietnam, Air Force Magazine, ottobre 2019, p. 47 (PDF p. 49)",
             "url": "https://www.airandspaceforces.com/app/uploads/2019/11/AF_October2019_FullIssue_REV4.pdf#page=49"
           },
           {
-            "nome": "U.S. Air Force, The Warrior — Mikoyan Gurevich MiG-17F, p. 13",
-            "url": "https://www.whiteman.af.mil/Portals/53/documents/AFD-150612-050.pdf#page=13",
-            "data": "2015-06-12"
-          },
-          {
-            "nome": "Quân đội nhân dân — biografia militare di Phạm Thanh Ngân, formazione e 921º reggimento",
-            "url": "https://media.qdnd.vn/long-form/chu-nhiem-tong-cuc-chinh-tri-quan-doi-nhan-dan-viet-nam-qua-cac-thoi-ky-thuong-tuong-pham-thanh-ngan-60838"
+            "nome": "Quân đội nhân dân — testimonianza di Phạm Ngọc Lan sul rientro del 921º reggimento",
+            "url": "https://www.qdnd.vn/xa-hoi/chinh-sach/loi-bac-day-truyen-niem-tin-chien-thang-662139"
           }
         ]
       },
