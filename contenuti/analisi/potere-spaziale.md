@@ -11,46 +11,35 @@ immagine:
 ---
 __________________________
 ## MAPPA CONCETTUALE PROVVISORIA
-## Sommario di lavoro
+FRONTIERA · POTERE SPAZIALEI · IL FENOMENO CONTEMPORANEO
+01 · OSSERVAZIONE
+Il primato di Starlink
+La rilevanza militare acquisita in Ucraina, l'insufficienza delle alternative europee e la posizione industriale di SpaceX.
+Che cosa osserviamo?
 
-### Introduzione — Il potere spaziale contemporaneo
+02 · SPIEGAZIONE
+Le ragioni del primato
+Facilità d'impiego, qualità delle prestazioni, estensione e continuità del servizio.
+Che cosa ha consentito una simile diffusione?
 
-- La crescente rilevanza delle comunicazioni satellitari nell'organizzazione militare ucraina.
-- Le conseguenze delle restrizioni al servizio e il problema della disponibilità di capacità alternative.
-- La sproporzione fra le capacità esercitate dall'Ucraina e quelle che il paese è in grado di produrre autonomamente.
-- La condizione europea e l'eccezionalità della capacità industriale organizzata da SpaceX, della quale si avvalgono anche gli Stati Uniti.
+CAMBIO DI REGISTRO ANALITICO
 
-### I. L'esercizio del potere spaziale
 
-**1. La diffusione dell'esercizio**
+II · L'INTERPRETAZIONE STORICA
+03 · COMPARAZIONE
+Le forme storiche dell'acquisizione
+Il trasferimento dei mezzi, delle conoscenze e dei servizi necessari all'esercizio delle capacità militari.
+Come si sono storicamente diffuse queste capacità?
 
-La possibilità di esercitare capacità militari generate da apparati produttivi esterni. Continuità storica del fenomeno e specificità dell'accesso contemporaneo alle prestazioni spaziali.
+04 · SNODO TEORICO
+La centralità della prestazione
+La particolare distribuzione delle attività e delle risorse che caratterizza l'acquisizione delle capacità satellitari contemporanee.
+In che cosa differisce la configurazione contemporanea?
 
-**2. Il potere attraverso il servizio**
-
-La relazione fra l'apparato che produce la capacità e il soggetto che la esercita. L'integrazione delle prestazioni spaziali nel funzionamento degli apparati militari contemporanei.
-
-**3. Conservare la possibilità**
-
-La dimensione politica e strategica dell'accesso. Le condizioni attraverso cui un soggetto può conservare, rinnovare o sostituire le capacità che esercita.
-
-### II. La produzione del potere spaziale
-
-**1. Le origini della diffusione produttiva**
-
-La dispersione del patrimonio tecnologico tedesco nel secondo dopoguerra e la formazione degli apparati spaziali delle grandi potenze.
-
-**2. La concentrazione sotto la direzione statale**
-
-Le condizioni scientifiche, economiche e industriali della prima espansione del potere spaziale. Il ruolo dello Stato nell'organizzazione delle risorse e la partecipazione dell'industria privata.
-
-**3. La nuova concentrazione industriale**
-
-La maturazione delle attività spaziali commerciali. SpaceX quale caso di organizzazione privata di capacità produttive di eccezionale estensione. I meccanismi industriali che ne sostengono la scala.
-
-### Conclusione — Il potere senza il possesso
-
-La trasformazione storica della relazione fra produzione ed esercizio del potere spaziale. L'ampliamento delle possibilità di esercizio sostenuto da capacità industriali concentrate. La conseguente trasformazione delle condizioni dell'autonomia strategica.
+05 · SVILUPPO INDUSTRIALE
+La sfida del mezzo
+Le condizioni industriali, tecnologiche ed economiche necessarie alla generazione di prestazioni equivalenti.
+Perché è tanto difficile riprodurre ciò di cui è tanto facile avvalersi?
 ___________________________________________________
 
 Tra gli elementi che maggiormente caratterizzano il conflitto russo-ucraino figurano le capacità di comunicazione satellitare offerte da Starlink. I terminali, giunti in Ucraina sin dalle prime settimane dell'invasione russa del 2022, contribuirono a mantenere in funzione le comunicazioni del paese e trovarono ben presto impiego sul campo di battaglia. Da allora, il sistema è entrato sempre più profondamente nell'organizzazione delle attività militari, accompagnando lo sviluppo di un apparato nel quale il collegamento fra le unità, la circolazione delle informazioni e il coordinamento di sistemi eterogenei hanno assunto un'importanza crescente. {% affV1 "PS-E001" %}
@@ -63,17 +52,29 @@ Negli stessi Stati Uniti si è delineata una configurazione industriale che segn
 
 Agli esordi della corsa allo spazio, la diffusione del potere spaziale passava anzitutto attraverso la formazione degli apparati in grado di produrlo. Oggi, pur permanendo una forte concentrazione delle capacità produttive, il loro esercizio può estendersi a una pluralità di attori. A questa trasformazione delle condizioni di esercizio se ne accompagna un'altra, altrettanto significativa, che riguarda la natura dei soggetti presso i quali quelle capacità si concentrano. È nella relazione fra queste due trasformazioni che si iscrive il problema contemporaneo dell'autonomia spaziale.
 
-## Oltre i confini della produzione
+## Le ragioni del primato
 
-Le possibilità aperte dal progresso tecnologico si distribuiscono ben oltre i luoghi in cui questo prende forma. Un paese che dispone delle risorse scientifiche e industriali necessarie alla realizzazione di un determinato sistema militare può, attraverso la sua produzione, accrescere le proprie capacità. In virtù delle relazioni politiche e commerciali che intrattiene con altri paesi, può inoltre concorrere ad accrescere le capacità di questi ultimi, anche laddove essi non dispongano delle medesime risorse produttive. È quanto osserviamo oggi in Ucraina, dove l'accesso a Starlink ha permesso di integrare nell'apparato militare nazionale prestazioni che eccedono largamente le possibilità dell'industria spaziale del paese.
+Una parte del successo di Starlink risiede nella semplicità con cui le sue prestazioni possono essere rese disponibili. L'interesse militare per questa caratteristica era già emerso alla vigilia dell'invasione russa dell'Ucraina, quando l'esercito americano sperimentava in Europa l'integrazione dei terminali commerciali di SpaceX nelle proprie reti di comunicazione. {% affV1 "PS-E005" %}
 
-Si tratta di un fenomeno ricorrente nella storia dello sviluppo delle capacità militari. Nel corso degli anni Sessanta, ad esempio, attraverso le forniture sovietiche e cinesi, il Vietnam del Nord poté dotarsi di velivoli da combattimento come il MiG-17 e il MiG-21, avvalendosi così dei progressi compiuti altrove nel campo dell'aeronautica militare. {% affV1 "PS-E005" %} Una condizione analoga era osservabile sessant'anni prima, nel corso della guerra russo-giapponese: la Mikasa, nave ammiraglia della flotta giapponese a Tsushima nel 1905 e fra le più moderne corazzate della sua epoca, era stata costruita nei cantieri britannici della Vickers. {% affV1 "PS-E007" %}
+In un contributo pubblicato nel 2025 dall'US Army, l'esperienza maturata presso una brigata corazzata mette in luce alcuni dei vantaggi offerti dal sistema. L'approntamento dei terminali satellitari tradizionalmente in uso poteva richiedere dai trenta ai quarantacinque minuti di lavoro da parte di personale specializzato. I terminali Starlink potevano invece essere approntati e smontati nell'arco di dieci minuti anche da personale privo di specifico addestramento. Questa **rapidità**, insieme alla qualità della connessione offerta, ne aveva fatto una risorsa preziosa nelle attività logistiche della brigata. {% affV1 "PS-E006" %}
 
-La diffusione delle possibilità di esercizio può dunque precedere, anche di molto, quella delle capacità produttive. Il grado di sviluppo industriale di un paese concorre a definire le sue possibilità militari, alle quali contribuisce però anche il grado di sviluppo raggiunto dalle industrie dei paesi con cui esso intrattiene rapporti.
+La relativa semplicità d'impiego assume particolare rilievo in rapporto alle prestazioni cui permette di accedere. La ridotta distanza dalla superficie terrestre alla quale operano i satelliti della costellazione contribuisce a **contenere i tempi di propagazione del segnale**, mentre l'architettura della rete consente di offrire connessioni a **banda larga**. Già nelle sperimentazioni condotte nel 2022 l'esercito americano aveva rilevato velocità di trasmissione fino a 70 Mbps, con una **latenza pari a circa un terzo** di quella delle comunicazioni satellitari militari impiegate come termine di confronto. {% affV1 "PS-E007" %}
 
-Già da alcuni decenni questo fenomeno interessa il dominio spaziale. Nel corso della guerra del Golfo del 1991, secondo una stima del Dipartimento della Difesa americano, i satelliti commerciali sostennero il 45% delle comunicazioni fra gli Stati Uniti e la regione del Golfo Persico. {% affV1 "PS-E006" %} Allora erano gli apparati militari di una delle maggiori potenze spaziali a beneficiare delle prestazioni offerte da infrastrutture commerciali. Oggi, nel corso della guerra russo-ucraina, possiamo osservare come l'accesso a simili prestazioni concorra a definire le possibilità di combattimento di un paese che non dispone di infrastrutture spaziali paragonabili.
+A queste caratteristiche si aggiunge l'**estensione delle possibilità di accesso**. Nel marzo del 2026 la costellazione di SpaceX contava, secondo i dati diffusi dall'impresa, oltre **9.600 satelliti** destinati ai servizi a banda larga e di connettività mobile. La distribuzione dei satelliti su una pluralità di piani orbitali consente di mantenere la copertura di una regione attraverso il loro avvicendarsi sopra di essa. L'ampiezza della costellazione e lo sviluppo delle infrastrutture di rete concorrono così a **rendere disponibili le prestazioni su estese porzioni della superficie terrestre**. {% affV1 "PS-E008" %}
 
-La particolarità della condizione contemporanea risiede tanto nella natura delle capacità che vengono rese disponibili quanto nel rilievo che queste hanno assunto nell'esercizio del potere militare. La possibilità di mantenere in comunicazione una pluralità di sistemi distribuiti sul campo di battaglia, sulla quale si fondano alcune delle più significative trasformazioni del combattimento contemporaneo, può essere esercitata attraverso infrastrutture di una complessità tecnologica e industriale che pochi paesi sono in grado di riprodurre. Il dominio spaziale offre oggi una delle manifestazioni più significative di quella storica separazione fra la distribuzione delle capacità produttive e la distribuzione delle possibilità di esercizio.
+La combinazione di queste caratteristiche ha trovato nella guerra russo-ucraina un terreno di straordinaria valorizzazione. Nell'aprile del 2025 il governo di Kyiv annunciava di aver ricevuto, grazie alla cooperazione internazionale, oltre 50.000 terminali Starlink, dei quali 29.500 provenienti dalla sola Polonia. Attraverso la distribuzione di apparati relativamente semplici da trasportare e impiegare, le possibilità offerte dalle comunicazioni satellitari hanno potuto raggiungere una pluralità di utilizzatori e trovare applicazione in attività militari di diversa natura. {% affV1 "PS-E009" %}
+
+### La connettività in esercizio
+
+Nel corso della guerra, le possibilità offerte da Starlink hanno **concorso a plasmare le forme di organizzazione e di combattimento** delle forze armate ucraine. La relativa facilità con cui è possibile stabilire una connessione ha favorito la diffusione di applicazioni digitali presso le unità impegnate al fronte, mentre la banda larga e la bassa latenza hanno ampliato la varietà delle informazioni che queste possono condividere e la tempestività con cui possono avvalersene. {% affV1 "PS-E010" %}
+
+Le possibilità di cui dispongono oggi le forze armate ucraine sono ben esemplificate dallo sviluppo di DELTA, un ecosistema digitale la cui prima applicazione consisteva in una carta interattiva del campo di battaglia. Intorno a questa si è sviluppata una pluralità di strumenti attraverso cui vengono raccolte, elaborate e distribuite le informazioni provenienti da satelliti, radar, droni e unità terrestri. L'accesso a Starlink ha contribuito a rendere disponibili al fronte le applicazioni del sistema, la cui architettura si fonda sull'impiego di infrastrutture cloud. {% affV1 "PS-E011" %}
+
+Nel dicembre del 2025, secondo quanto riferito dal Ministero della Difesa ucraino, DELTA contava oltre 200.000 utilizzatori e gestiva fino a 10.000 flussi video provenienti dai droni nell'arco di una giornata. La possibilità di condividere a distanza le immagini del campo di battaglia mentre gli eventi si svolgono dà la misura dell'importanza assunta dalla qualità delle comunicazioni. Le attività di osservazione, elaborazione delle informazioni e comando possono svolgersi presso unità distanti fra loro, partecipando alla costruzione di un quadro operativo condiviso. {% affV1 "PS-E012" %}
+
+Le possibilità offerte dalle comunicazioni satellitari hanno trovato espressione anche nello sviluppo delle **capacità offensive** ucraine. Già nel 2023 era documentato l'impiego di Starlink a bordo di velivoli senza equipaggio utilizzati in operazioni d'attacco. L'importanza assunta dalle comunicazioni satellitari nell'impiego dei sistemi senza equipaggio è emersa con particolare evidenza nell'ottobre del 2026, quando le restrizioni al servizio Starshield, destinato agli impieghi militari, hanno avuto ripercussioni sulle attività di alcuni UAV offensivi e dei droni intercettori. {% affV1 "PS-E013" %}
+
+Intorno alle possibilità aperte dal progresso delle comunicazioni si sviluppano così nuovi strumenti, competenze e forme di organizzazione, dalle quali emergono a loro volta nuove esigenze. **Prestazioni un tempo adeguate possono rivelarsi insufficienti a sostenere le forme di combattimento che il successivo sviluppo tecnologico ha contribuito a delineare.**
 
 ## Il potere attraverso il servizio
 
