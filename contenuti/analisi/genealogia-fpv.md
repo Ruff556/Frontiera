@@ -8,6 +8,31 @@ teatro: "Globale · Ucraina"
 domini: [aria, droni, industria]
 sistemi_citati: []
 immagine:
+immagini_inline:
+  tdr_1:
+    file: /immagini/strategia/fpv/tdr-1.webp
+    alt: "Un Interstate TDR-1 esposto al National Naval Aviation Museum."
+    didascalia: "Il TDR-1 conservato a Pensacola."
+    credito: "Greg Goebel (conversione in WebP)"
+    fonte: "https://commons.wikimedia.org/wiki/File:Interstate_TDR-1_on_display_at_Naval_Aviation_Museum.jpg"
+    licenza: "Pubblico dominio, per dichiarazione del fotografo."
+    fit: contain
+  signal_corps_1956:
+    file: /immagini/strategia/fpv/signal-corps-1956.webp
+    alt: "Fotografia d’archivio di due militari accanto a una jeep con radiocomandi; in alto, uno schema illustra la trasmissione dal velivolo."
+    didascalia: "I radiocomandi del Signal Corps, 1956."
+    credito: "U.S. Army CECOM Historical Archive Collection (conversione in WebP)"
+    fonte: "https://www.army.mil/article/287973/signal_corps_radio_controlled_drones_origins_of_the_uas_program"
+    licenza: "Riproducibile secondo la policy di Army.mil; nessuna restrizione indicata per l’immagine."
+    fit: contain
+  hyper_iii:
+    file: /immagini/strategia/fpv/hyper-iii.webp
+    alt: "Il velivolo sperimentale Hyper III della NASA fermo al suolo, visto frontalmente."
+    didascalia: "L’Hyper III del Flight Research Center."
+    credito: "NASA, foto ECN-2301 (conversione in WebP)"
+    fonte: "https://www.nasa.gov/image-article/hyper-iii-remotely-piloted-research-vehicle-2/"
+    licenza: "Immagine NASA; riuso informativo consentito dalle linee guida NASA."
+    fit: contain
 ---
 
 Tra i grandi protagonisti della guerra russo-ucraina figurano i droni FPV (*First Person View*). L'efficacia dimostrata sul campo e la portata della loro diffusione hanno richiamato l'attenzione degli apparati militari di tutto il mondo, imprimendo ulteriore impulso allo sviluppo di queste tecnologie e alla loro assimilazione nelle forze armate.
@@ -18,11 +43,17 @@ Quella dell'FPV è tuttavia una storia le cui origini precedono di decenni il co
 
 Ripercorrere la storia del drone FPV significa risalire a sperimentazioni sorprendentemente remote, intraprese già prima della conclusione della Seconda guerra mondiale. Le radici di questa storia affondano nell'incontro fra due tecnologie che nel corso della prima metà del Novecento avevano conosciuto un notevole sviluppo: il **radiocomando** e la **televisione**. Se attraverso il primo era possibile esercitare il **controllo** di un velivolo a distanza, la seconda apriva una possibilità ulteriore, quella di **restituire al pilota la prospettiva visiva** dalla quale avrebbe altrimenti goduto a bordo dell'apparecchio.
 
+{% figura immagini_inline.tdr_1, "2/4", "right" %}
+
 Ad interessarsi a questa possibilità fu, fra le altre istituzioni, la **marina statunitense**, che già nella seconda metà degli anni Trenta aveva avviato ricerche sull'impiego di velivoli senza equipaggio come bersagli per l'addestramento della contraerea. La collaborazione con la Radio Corporation of America (RCA), impegnata nello sviluppo della tecnologia televisiva, avrebbe contribuito ad estendere le prospettive d'impiego militare di questi apparecchi. Da questo ambiente di ricerca emerse l'Interstate **TDR-1**, un velivolo senza equipaggio sviluppato nel corso del 1942 e impiegato a partire dal 1944 nel teatro del Pacifico. Attraverso uno schermo televisivo, il pilota poteva osservare lo spazio antistante il velivolo **pur trovandosi fisicamente a bordo di un altro aeroplano**. {% affV1 "FPV-E001" %}
+
+{% figura immagini_inline.signal_corps_1956, "2/4", "left" %}
 
 L'interesse degli apparati militari per le possibilità offerte dalla trasmissione di immagini aeree sopravvisse alla conclusione del conflitto. Nel corso degli anni Cinquanta, le ricerche condotte dal Signal Corps dell'esercito statunitense si orientarono verso lo sviluppo di velivoli senza equipaggio destinati alla **ricognizione**. Una fotografia conservata negli archivi dell'esercito documenta, già nel 1956, la sperimentazione di un apparecchio radiocomandato capace di trasmettere immagini televisive del territorio sorvolato. La possibilità di acquisire informazioni visive a distanza andava così maturando accanto a quella di esercitare il controllo remoto del volo, sebbene le due capacità non fossero necessariamente integrate nella medesima esperienza di pilotaggio. {% affV1 "FPV-E002" %}
 
 La separazione fisica fra il pilota e il velivolo poneva tuttavia problemi che investivano la natura stessa dell'esperienza di pilotaggio. Quanto delle **facoltà percettive** di cui dispone un pilota a bordo poteva essere restituito attraverso uno schermo? E in quale misura sarebbe stato necessario **rielaborare le competenze** maturate nell'esperienza del volo convenzionale?
+
+{% figura immagini_inline.hyper_iii, "2/4", "right" %}
 
 Interrogativi di questo genere acquisirono particolare rilevanza nell'ambito della ricerca aeronautica statunitense degli anni Sessanta. Presso il Flight Research Center della NASA, in California, l'ingegnere **Robert Dale Reed**, appassionato di aeromodellismo, aveva cominciato ad avvalersi di piccoli modelli volanti per esplorare le proprietà aerodinamiche di velivoli sperimentali. Da queste esperienze sarebbe maturato un programma di ricerca volto a consentire ai piloti collaudatori di condurre voli sperimentali da una postazione a terra, conservando quanto più possibile le facoltà di intervento delle quali avrebbero goduto a bordo. Un primo importante risultato di questo programma fu il volo sperimentale dell'Hyper III, nel dicembre del 1969. {% affV1 "FPV-E003" %}
 
@@ -43,4 +74,3 @@ Mentre il pilotaggio attraverso immagini di bordo trovava applicazione in progra
 Nell'ambiente aeromodellistico, l'**acquisizione della prospettiva visiva di bordo assumeva** un significato peculiare. Alla possibilità di governare e osservare il volo del proprio modello dall'esterno si aggiungeva quella di farne esperienza dall'interno, sperimentando una **forma di immersione** fino ad allora estranea alla pratica convenzionale dell'aeromodellismo.
 
 Attorno a questa esperienza cominciava intanto a delinearsi anche un'**offerta commerciale**. Sfogliando le pagine di *Radio Control Modeler* del luglio del 2000, un aeromodellista statunitense avrebbe potuto imbattersi in una pubblicità relativa all'**INCAB-RC Videolink**, sistema associato al lavoro di Dave Upton. {% affV1 "FPV-E009" %} Alla sperimentazione dei singoli appassionati si affiancava così la possibilità di accedere a **prodotti espressamente concepiti per questo genere di volo**, del quale andavano maturando le condizioni per una più ampia diffusione.
-

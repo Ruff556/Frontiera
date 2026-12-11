@@ -1,0 +1,145 @@
+{
+  "versione": 1,
+  "dataset": "genealogia-fpv",
+  "ambiti": {
+    "contenuti/analisi/genealogia-fpv.md": [
+      {
+        "id": "FPV-E001",
+        "livello": "confermato",
+        "titolo": "Il radiocomando e la televisione nel programma TDR-1",
+        "motivazione": "Il National Naval Aviation Museum fa risalire al 1936 le ricerche navali sui velivoli bersaglio, documenta il contributo della RCA e colloca la disponibilità del TDR-1 alla fine del 1942 e l’impiego nel Pacifico nel 1944. La scheda descrive il controllo in volo da un secondo aeroplano e l’uso della visione televisiva di bordo. È un precedente funzionale del punto di vista remoto; le fonti non attestano una filiazione diretta con l’aeromodellismo FPV.",
+        "fonti": [
+          {
+            "nome": "National Naval Aviation Museum — TDR-1 Edna III",
+            "url": "https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/t/tdr-1-edna-iii.html"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E002",
+        "livello": "confermato",
+        "titolo": "Il Signal Corps sperimenta la ricognizione televisiva nel 1956",
+        "motivazione": "La ricostruzione dell’archivio CECOM riproduce e data una fotografia di personale ai radiocomandi di un velivolo sperimentale che trasmetteva riprese aeree. L’articolo affianca alla fotografia una notizia di Tec-Tac su una piattaforma per riprese fotografiche e cinematografiche: sono reperti distinti. La fotografia e la sua didascalia documentano il radiocomando e la trasmissione di immagini, senza dimostrare che il velivolo fosse pilotato guardando quelle immagini.",
+        "fonti": [
+          {
+            "nome": "U.S. Army CECOM Historical Archive — Signal Corps radio-controlled drones, foto 1/3 e didascalia",
+            "url": "https://www.army.mil/article/287973/signal_corps_radio_controlled_drones_origins_of_the_uas_program"
+          },
+          {
+            "nome": "U.S. Army CECOM Historical Archive — fotografia dei radiocomandi del TV robot plane, 1956",
+            "url": "https://api.army.mil/e2/c/images/2025/08/20/0b24628e/original.jpg"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E003",
+        "livello": "confermato",
+        "titolo": "Dale Reed, i modelli volanti e l’Hyper III",
+        "motivazione": "Le storie del Flight Research Center ricostruiscono l’attività di Dale Reed sui modelli volanti e datano il volo dell’Hyper III al dicembre 1969. L’Hyper III documenta il pilotaggio a distanza nel programma NASA; la scheda della foto ECN-2301 non attribuisce a quel volo l’uso della sola visione televisiva.",
+        "fonti": [
+          {
+            "nome": "Richard P. Hallion, NASA SP-4303 — On the Frontier, p. 232 del PDF",
+            "url": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4303.pdf#page=232"
+          },
+          {
+            "nome": "NASA — Hyper III Remotely Piloted Research Vehicle, scheda della foto ECN-2301",
+            "url": "https://www.nasa.gov/image-article/hyper-iii-remotely-piloted-research-vehicle-2/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E004",
+        "livello": "confermato",
+        "titolo": "La NASA prova l’avvicinamento con la sola visione televisiva",
+        "motivazione": "Il rapporto di S. W. Gee e colleghi presenta il programma di prova sul Piper PA-30 Twin Comanche e distingue le prove dalla cabina da quelle con controllo da terra. L’ordine di grandezza di trenta atterraggi riguarda la familiarizzazione osservata nel programma su quello specifico apparecchio e con quell’interfaccia.",
+        "fonti": [
+          {
+            "nome": "NASA Technical Reports Server — Development of systems and techniques for landing an aircraft using onboard television, NASA TP-1171",
+            "url": "https://ntrs.nasa.gov/citations/19780012171",
+            "data": "1978-02-01"
+          },
+          {
+            "nome": "NASA — Piper PA-30 Twin Comanche, scheda storica delle prove dei primi anni Settanta",
+            "url": "https://www.nasa.gov/image-article/piper-pa-30-twin-comanche-2/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E005",
+        "livello": "confermato",
+        "titolo": "L’aeromodellismo si organizza come pratica sportiva",
+        "motivazione": "La FAI attesta competizioni di aeromodelli già nel 1905 e regole internazionali dal 1936; la BMFA documenta il passaggio dalla London Aeromodellers Association alla Society of Model Aeronautical Engineers nel 1922. Le ricostruzioni FAI collocano negli anni Trenta la formalizzazione di competizioni internazionali, con partecipanti europei e statunitensi nelle competizioni Wakefield.",
+        "fonti": [
+          {
+            "nome": "FAI — Aeromodelling, storia della disciplina",
+            "url": "https://www-demo.fai.org/sport/aeromodelling"
+          },
+          {
+            "nome": "FAI — History of the Aeromodelling Commission",
+            "url": "https://www.fai.org/page/ciam-history"
+          },
+          {
+            "nome": "British Model Flying Association — Our History, riunione del 1922",
+            "url": "https://bmfa.org/about-us/our-history"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E006",
+        "livello": "confermato",
+        "titolo": "Le sperimentazioni radiocomandate dei fratelli Good",
+        "motivazione": "Il museo dell’Academy of Model Aeronautics colloca le prove dei fratelli Good nel 1937 e distingue l’interesse di Walt per gli aeromodelli da quello di Bill per la radio. Il racconto che raccoglie la testimonianza dei fratelli situa le prove a Kalamazoo, Michigan. La scheda riguarda l’esperienza dei Good e l’incontro delle due competenze, senza assegnare un primato assoluto.",
+        "fonti": [
+          {
+            "nome": "Academy of Model Aeronautics — History Moment, Bill and Walt Good",
+            "url": "https://www.modelaircraft.org/august-2011-history-moment"
+          },
+          {
+            "nome": "Radio Controlled Soaring Digest — testimonianza di Walt Good, aprile 1993, p. 16 PDF",
+            "url": "https://www.rcsoaring.com/rcsd/RCSD-1993-04.pdf#page=16"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E007",
+        "livello": "plausibile",
+        "titolo": "Il radiocomando diventa un mercato specialistico",
+        "motivazione": "La storia tecnica di Model Aviation documenta la progressione dai primi controlli a canale singolo agli apparati a più canali e proporzionali, insieme alla diffusione commerciale di apparati dedicati. La biografia di Phil Kraft permette di seguire un caso di passaggio dalla pratica sportiva allo sviluppo industriale. Le fonti documentano prodotti e cambiamenti nelle prestazioni, ma non quantificano la crescita del mercato nel suo complesso.",
+        "fonti": [
+          {
+            "nome": "Model Aviation (Academy of Model Aeronautics) — The history of Radio Control",
+            "url": "https://www.modelaviation.com/article/history-radio-control"
+          },
+          {
+            "nome": "Academy of Model Aeronautics — Phil Kraft, Model Building History e sviluppo commerciale",
+            "url": "https://www.modelaircraft.org/sites/default/files/KraftPhilipPhil.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E008",
+        "livello": "confermato",
+        "titolo": "Carl Berry e il progetto Cyclops nel luglio 1996",
+        "motivazione": "La rubrica contemporanea R/C Aircraft ATV attribuisce a Carl Berry il Cyclops, descrive la visione di bordo tramite televisione amatoriale presso la postazione dell’operatore e segnala il sito del progetto. La scheda data la circolazione pubblica della descrizione, non un primo volo o un primato nella pratica FPV.",
+        "fonti": [
+          {
+            "nome": "73 Amateur Radio Today — R/C Aircraft ATV, luglio 1996, p. 59 a stampa",
+            "url": "https://www.worldradiohistory.com/Archive-DX/73-magazine/73-magazine-1996/73-magazine-07-july-1996.pdf#page=61"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E009",
+        "livello": "confermato",
+        "titolo": "Una proposta commerciale INCAB-RC nel luglio 2000",
+        "motivazione": "La scansione del fascicolo di luglio 2000 di Radio Control Modeler contiene l’annuncio Supercircuits, che indica separatamente il video INCAB-RC Videolink di Dave Upton Productions e l’offerta commerciale relativa al sistema. È documentabile la presenza dell’offerta nella rivista a quella data; l’annuncio non documenta vendite, diffusione o primato.",
+        "fonti": [
+          {
+            "nome": "Radio Control Modeler — annuncio Supercircuits, luglio 2000, p. 105 a stampa (p. 6 del PDF «Article», scheda Outerzone 14250)",
+            "url": "https://outerzone.co.uk/plan_details.asp?ID=14250"
+          }
+        ]
+      }
+    ]
+  }
+}
