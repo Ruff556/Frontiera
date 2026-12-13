@@ -34,16 +34,20 @@
       {
         "id": "FPV-E003",
         "livello": "confermato",
-        "titolo": "Dale Reed, i modelli volanti e l’Hyper III",
-        "motivazione": "Le storie del Flight Research Center ricostruiscono l’attività di Dale Reed sui modelli volanti e datano il volo dell’Hyper III al dicembre 1969. L’Hyper III documenta il pilotaggio a distanza nel programma NASA; la scheda della foto ECN-2301 non attribuisce a quel volo l’uso della sola visione televisiva.",
+        "titolo": "Dale Reed porta i modelli volanti nella ricerca aeronautica",
+        "motivazione": "Reed racconta la propria esperienza di aeromodellista e l’impiego di modelli in scala nelle prime prove sui corpi portanti al Flight Research Center. La ricostruzione NASA segue il passaggio dai modelli a volo libero alle prove con radiocomando e distingue i diversi apparecchi. L’Hyper III rientra nella successiva ricerca sul pilotaggio remoto; non è il modello M2-F1 che Reed tiene in mano nella fotografia.",
         "fonti": [
           {
-            "nome": "Richard P. Hallion, NASA SP-4303 — On the Frontier, p. 232 del PDF",
-            "url": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4303.pdf#page=232"
+            "nome": "R. Dale Reed e Darlene Lister, Wingless Flight: The Lifting Body Story, NASA SP-4220",
+            "url": "https://ntrs.nasa.gov/citations/19980169231"
           },
           {
-            "nome": "NASA — Hyper III Remotely Piloted Research Vehicle, scheda della foto ECN-2301",
-            "url": "https://www.nasa.gov/image-article/hyper-iii-remotely-piloted-research-vehicle-2/"
+            "nome": "NASA, NASA’s Contributions to Aeronautics, vol. 2 — Case 5: Dynamically Scaled Free-Flight Models, p. 282 del PDF",
+            "url": "https://www.nasa.gov/wp-content/uploads/2015/01/601333main_NASAsContributionsToAeronauticsVolume2-ebook.pdf#page=282"
+          },
+          {
+            "nome": "Richard P. Hallion, On the Frontier, NASA SP-4303, p. 232 del PDF",
+            "url": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4303.pdf#page=232"
           }
         ]
       },
@@ -51,7 +55,7 @@
         "id": "FPV-E004",
         "livello": "confermato",
         "titolo": "La NASA prova l’avvicinamento con la sola visione televisiva",
-        "motivazione": "Il rapporto di S. W. Gee e colleghi presenta il programma di prova sul Piper PA-30 Twin Comanche e distingue le prove dalla cabina da quelle con controllo da terra. L’ordine di grandezza di trenta atterraggi riguarda la familiarizzazione osservata nel programma su quello specifico apparecchio e con quell’interfaccia.",
+        "motivazione": "La scheda fotografica NASA documenta prima le prove dal PA-30 con i finestrini oscurati e un monitor a bordo, poi quelle da una postazione a terra. Il rapporto NASA TP-1171 del febbraio 1978 riporta circa trenta atterraggi per acquisire familiarità sufficiente ad avvicinarsi e atterrare con il solo riferimento visivo televisivo, nelle condizioni di quel programma.",
         "fonti": [
           {
             "nome": "NASA Technical Reports Server — Development of systems and techniques for landing an aircraft using onboard television, NASA TP-1171",
@@ -68,7 +72,7 @@
         "id": "FPV-E005",
         "livello": "confermato",
         "titolo": "L’aeromodellismo si organizza come pratica sportiva",
-        "motivazione": "La FAI attesta competizioni di aeromodelli già nel 1905 e regole internazionali dal 1936; la BMFA documenta il passaggio dalla London Aeromodellers Association alla Society of Model Aeronautical Engineers nel 1922. Le ricostruzioni FAI collocano negli anni Trenta la formalizzazione di competizioni internazionali, con partecipanti europei e statunitensi nelle competizioni Wakefield.",
+        "motivazione": "La FAI attesta competizioni di aeromodelli già nel 1905 e regole internazionali dal 1936; la BMFA documenta il passaggio alla Society of Model Aeronautical Engineers nel 1922. La storia della commissione FAI distingue le gare prebelliche disputate secondo regole federali; la ricostruzione della Wakefield Cup del 1937 elenca squadre europee, statunitensi e canadesi.",
         "fonti": [
           {
             "nome": "FAI — Aeromodelling, storia della disciplina",
@@ -81,6 +85,14 @@
           {
             "nome": "British Model Flying Association — Our History, riunione del 1922",
             "url": "https://bmfa.org/about-us/our-history"
+          },
+          {
+            "nome": "FAI — Years 1936–1949, gare internazionali sotto regole FAI",
+            "url": "https://www.fai.org/page/years-1936-1949"
+          },
+          {
+            "nome": "FAI — Wakefield International Cup 1937, squadre partecipanti",
+            "url": "https://www.fai.org/wakefield-international-cup-1937"
           }
         ]
       },

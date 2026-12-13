@@ -25,12 +25,20 @@ immagini_inline:
     fonte: "https://www.army.mil/article/287973/signal_corps_radio_controlled_drones_origins_of_the_uas_program"
     licenza: "Riproducibile secondo la policy di Army.mil; nessuna restrizione indicata per l’immagine."
     fit: contain
-  hyper_iii:
-    file: /immagini/strategia/fpv/hyper-iii.webp
-    alt: "Il velivolo sperimentale Hyper III della NASA fermo al suolo, visto frontalmente."
-    didascalia: "L’Hyper III del Flight Research Center."
-    credito: "NASA, foto ECN-2301 (conversione in WebP)"
-    fonte: "https://www.nasa.gov/image-article/hyper-iii-remotely-piloted-research-vehicle-2/"
+  piper_pa30:
+    file: /immagini/strategia/fpv/piper-pa30.webp
+    alt: "Il Piper PA-30 Twin Comanche della NASA in avvicinamento sopra Rogers Dry Lake."
+    didascalia: "Il PA-30 della NASA in atterraggio telecomandato, 1971."
+    credito: "NASA, foto ECN-2845 (conversione in WebP)"
+    fonte: "https://www.nasa.gov/image-article/piper-pa-30-twin-comanche-2/"
+    licenza: "Immagine NASA; riuso informativo consentito dalle linee guida NASA."
+    fit: contain
+  reed_m2f1:
+    file: /immagini/strategia/fpv/reed-m2f1.webp
+    alt: "Dale Reed regge un aeromodello davanti al velivolo sperimentale M2-F1."
+    didascalia: "Dale Reed con il modello dell’M2-F1."
+    credito: "NASA, foto E-16475 (conversione in WebP)"
+    fonte: "https://www.nasa.gov/image-article/dryden-people-52/"
     licenza: "Immagine NASA; riuso informativo consentito dalle linee guida NASA."
     fit: contain
 ---
@@ -47,23 +55,31 @@ La prima di queste storie affonda le proprie radici nell'incontro fra due tecnol
 
 Ad interessarsi a questa possibilità fu, fra le altre istituzioni, la **marina statunitense**, che già nella seconda metà degli anni Trenta aveva avviato ricerche sull'impiego di velivoli senza equipaggio come bersagli per addestramento contraereo. La collaborazione con la Radio Corporation of America (RCA), impegnata nello sviluppo della tecnologia televisiva, avrebbe contribuito ad estendere le prospettive d'impiego militare di questi apparecchi. Da questo ambiente di ricerca emerse l'**Interstate TDR-1**, un velivolo senza equipaggio sviluppato nel corso del 1942 e impiegato a partire dal 1944 nel teatro del Pacifico. Attraverso uno schermo televisivo, il pilota poteva osservare lo spazio antistante il velivolo **pur trovandosi fisicamente a bordo di un altro aeroplano**. {% affV1 "FPV-E001" %}
 
+{% figura immagini_inline.tdr_1, "2/4", "right" %}
+
 L'interesse degli apparati militari per le possibilità offerte dalla trasmissione di immagini aeree sopravvisse alla conclusione del conflitto. Nel corso degli anni Cinquanta, le ricerche condotte dal Signal Corps dell'esercito statunitense si orientarono verso lo sviluppo di velivoli senza equipaggio destinati alla **ricognizione**. Una fotografia conservata negli archivi dell'esercito documenta, già nel 1956, la sperimentazione di un apparecchio radiocomandato capace di trasmettere immagini televisive del territorio sorvolato. La possibilità di acquisire informazioni visive a distanza andava così maturando accanto a quella di esercitare il controllo remoto del volo, sebbene le due capacità non fossero necessariamente integrate nella medesima esperienza di pilotaggio. {% affV1 "FPV-E002" %}
+
+{% figura immagini_inline.signal_corps_1956, "2/4", "left" %}
 
 La separazione fisica fra il pilota e il velivolo poneva tuttavia problemi che investivano la natura stessa dell'esperienza di pilotaggio. Quanto delle **facoltà percettive** di cui dispone un pilota a bordo poteva essere restituito attraverso uno schermo? E in quale misura sarebbe stato necessario **rielaborare le competenze** maturate nell'esperienza del volo convenzionale?
 
-Questi problemi sarebbero divenuti essi stessi oggetto di sperimentazione nell'ambito della ricerca aeronautica. Nei primi anni Settanta, presso il Flight Research Center della **NASA**, in California, veniva impiegato un Piper PA-30 Twin Comanche per studiare il pilotaggio mediante immagini televisive. In una prima fase, gli esperimenti si svolgevano oscurando i finestrini della cabina e affidando la visione esterna del pilota a un monitor; successivamente, la postazione di pilotaggio venne trasferita a terra. Un rapporto pubblicato dalla NASA nel febbraio del 1978 documentava le difficoltà incontrate nell'apprendimento di questa forma di pilotaggio, rilevando come fossero necessari circa trenta atterraggi affinché un pilota acquisisse sufficiente familiarità con l'apparecchio e con la rappresentazione televisiva dello spazio esterno. {% affV1 "FPV-E003" %}
+Questi problemi sarebbero divenuti essi stessi oggetto di sperimentazione nell'ambito della ricerca aeronautica. Nei primi anni Settanta, presso il Flight Research Center della **NASA**, in California, veniva impiegato un Piper PA-30 Twin Comanche per studiare il pilotaggio mediante immagini televisive. In una prima fase, gli esperimenti si svolgevano oscurando i finestrini della cabina e affidando la visione esterna del pilota a un monitor; successivamente, la postazione di pilotaggio venne trasferita a terra. Un rapporto pubblicato dalla NASA nel febbraio del 1978 documentava le difficoltà incontrate nell'apprendimento di questa forma di pilotaggio, rilevando come fossero necessari circa trenta atterraggi affinché un pilota acquisisse sufficiente familiarità con l'apparecchio e con la rappresentazione televisiva dello spazio esterno. {% affV1 "FPV-E004" %}
+
+{% figura immagini_inline.piper_pa30, "2/4", "right" %}
 
 Mentre il pilotaggio remoto dischiudeva nuove possibilità nell'ambito della ricerca aeronautica e militare, un'altra tradizione tecnologica andava maturando attorno ad una delle grandi passioni suscitate dall'avvento dell'aviazione: quella per la **costruzione e il volo di aeromodelli**.
 
-**L'aeromodellismo aveva accompagnato lo sviluppo dell'aviazione sin dai suoi albori**. Già nel 1905 si organizzavano competizioni aeromodellistiche e, nei decenni successivi, attorno a questa attività cominciarono a costituirsi associazioni e organizzazioni sportive. In Gran Bretagna, nel 1922, veniva istituita la *Society of Model Aeronautical Engineers*, mentre nel corso degli anni Trenta le competizioni internazionali promosse dalla Fédération Aéronautique Internationale riunivano appassionati provenienti da diversi paesi europei e nordamericani. {% affV1 "FPV-E004" %}
+**L'aeromodellismo aveva accompagnato lo sviluppo dell'aviazione sin dai suoi albori**. Già nel 1905 si organizzavano competizioni aeromodellistiche e, nei decenni successivi, attorno a questa attività cominciarono a costituirsi associazioni e organizzazioni sportive. In Gran Bretagna, nel 1922, veniva istituita la *Society of Model Aeronautical Engineers*, mentre nel corso degli anni Trenta le competizioni internazionali promosse dalla Fédération Aéronautique Internationale riunivano appassionati provenienti da diversi paesi europei e nordamericani. {% affV1 "FPV-E005" %}
 
 La pratica dell'aeromodellismo avrebbe conosciuto una trasformazione decisiva proprio attraverso l'incontro con il **radiocomando**. Ancora nei primi anni Trenta, gran parte delle competizioni si svolgeva con modelli a volo libero, prevalentemente alianti e apparecchi azionati da motori ad elastico, il cui comportamento in volo dipendeva essenzialmente dalle proprietà aerodinamiche conferite loro in fase di costruzione e regolazione. L'introduzione del radiocomando consentiva all'aeromodellista di intervenire durante il volo, conferendo all'attività una nuova dimensione, quella del pilotaggio.
 
-Fra i protagonisti di questa trasformazione figuravano, negli Stati Uniti, i fratelli **Walter e William Good**, che nel 1937 sperimentavano in Michigan il volo radiocomandato di un aeromodello. Le loro esperienze maturavano in un ambiente nel quale le conoscenze dei radioamatori si intrecciavano con quelle degli appassionati di aviazione, dando origine a una pratica che avrebbe progressivamente acquisito una propria identità nell'ambito dell'aeromodellismo. {% affV1 "FPV-E005" %}
+Fra i protagonisti di questa trasformazione figuravano, negli Stati Uniti, i fratelli **Walter e William Good**, che nel 1937 sperimentavano in Michigan il volo radiocomandato di un aeromodello. Le loro esperienze maturavano in un ambiente nel quale le conoscenze dei radioamatori si intrecciavano con quelle degli appassionati di aviazione, dando origine a una pratica che avrebbe progressivamente acquisito una propria identità nell'ambito dell'aeromodellismo. {% affV1 "FPV-E006" %}
 
-Nel secondo dopoguerra, la crescente disponibilità di apparecchiature commerciali per il radiocomando e il perfezionamento delle tecnologie elettroniche contribuirono ad estendere le possibilità offerte da questa pratica. Fra gli anni Cinquanta e Sessanta si svilupparono sistemi capaci di restituire un controllo sempre più articolato e preciso del volo, mentre attorno all'aeromodellismo radiocomandato andava consolidandosi un **mercato specialistico**. {% affV1 "FPV-E006" %}
+Nel secondo dopoguerra, la crescente disponibilità di apparecchiature commerciali per il radiocomando e il perfezionamento delle tecnologie elettroniche contribuirono ad estendere le possibilità offerte da questa pratica. Fra gli anni Cinquanta e Sessanta si svilupparono sistemi capaci di restituire un controllo sempre più articolato e preciso del volo, mentre attorno all'aeromodellismo radiocomandato andava consolidandosi un **mercato specialistico**. {% affV1 "FPV-E007" %}
 
-Le conoscenze maturate in questo ambiente trovavano applicazione anche al di fuori della sfera ricreativa. Negli anni Sessanta, presso lo stesso centro di ricerca della NASA nel quale si sarebbero successivamente svolti gli esperimenti con il Twin Comanche, l'ingegnere **Robert Dale Reed**, appassionato di aeromodellismo, aveva cominciato ad avvalersi di piccoli modelli volanti per esplorare le proprietà aerodinamiche di velivoli sperimentali. Il ricorso a modelli radiocomandati consentiva di studiare in volo configurazioni aerodinamiche innovative attraverso apparecchi di dimensioni contenute. L'esperienza aeromodellistica di Reed contribuì così allo sviluppo di programmi di ricerca sul volo sperimentale e sul pilotaggio remoto. {% affV1 "FPV-E007" %}
+Le conoscenze maturate in questo ambiente trovavano applicazione anche al di fuori della sfera ricreativa. Negli anni Sessanta, presso lo stesso centro di ricerca della NASA nel quale si sarebbero successivamente svolti gli esperimenti con il Twin Comanche, l'ingegnere **Robert Dale Reed**, appassionato di aeromodellismo, aveva cominciato ad avvalersi di piccoli modelli volanti per esplorare le proprietà aerodinamiche di velivoli sperimentali. Il ricorso a modelli radiocomandati consentiva di studiare in volo configurazioni aerodinamiche innovative attraverso apparecchi di dimensioni contenute. L'esperienza aeromodellistica di Reed contribuì così allo sviluppo di programmi di ricerca sul volo sperimentale e sul pilotaggio remoto. {% affV1 "FPV-E003" %}
+
+{% figura immagini_inline.reed_m2f1, "2/4", "left" %}
 
 Le due tradizioni tecnologiche avevano dunque già avuto occasione di incontrarsi nell'ambito della ricerca aeronautica. Sul finire del Novecento, tuttavia, venivano maturando le condizioni affinché un incontro di altra natura potesse prodursi **all'interno dello stesso ambiente amatoriale**. L'aeromodellismo radiocomandato disponeva ormai di una propria tradizione tecnica, di comunità di praticanti e di un'offerta commerciale, sulle quali la progressiva accessibilità delle tecnologie di ripresa e trasmissione video avrebbe aperto nuove prospettive di sperimentazione.
 
