@@ -41,6 +41,46 @@ immagini_inline:
     fonte: "https://www.nasa.gov/image-article/dryden-people-52/"
     licenza: "Immagine NASA; riuso informativo consentito dalle linee guida NASA."
     fit: contain
+  radioplane_oq2a:
+    file: /immagini/strategia/fpv/radioplane-oq2a.webp
+    alt: "L’OQ-2A esposto al National Museum of the U.S. Air Force."
+    didascalia: "Il Radioplane OQ-2A."
+    credito: "National Museum of the U.S. Air Force (ridimensionamento e conversione in WebP)"
+    fonte: "https://commons.wikimedia.org/wiki/File:Radioplane_OQ-2A_USAF.jpg"
+    licenza: "Pubblico dominio (U.S. Government)."
+    fit: contain
+  breguet_gyroplane:
+    file: /immagini/strategia/fpv/breguet-gyroplane.webp
+    alt: "Modello museale del Gyroplane Bréguet-Richet con quattro rotori."
+    didascalia: "Modello del Gyroplane Bréguet-Richet del 1907."
+    credito: "PHGCOM (ridimensionamento e conversione in WebP)"
+    fonte: "https://commons.wikimedia.org/wiki/File:Breguet_Gyroplane_1907.jpg"
+    licenza: "CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/"
+    fit: contain
+  parrot_ar_drone:
+    file: /immagini/strategia/fpv/parrot-ar-drone.webp
+    alt: "Il prototipo Parrot AR.Drone, con scocca nera e blu e quattro rotori a vista."
+    didascalia: "Un prototipo del Parrot AR.Drone."
+    credito: "Nicolas Halftermeyer (ridimensionamento e conversione in WebP)"
+    fonte: "https://commons.wikimedia.org/wiki/File:Ardrone-img5-front.jpg"
+    licenza: "CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/"
+    fit: contain
+  dji_phantom_1:
+    file: /immagini/strategia/fpv/dji-phantom-1.webp
+    alt: "Un DJI Phantom di prima generazione, con scocca bianca e strisce rosse."
+    didascalia: "Un DJI Phantom di prima generazione."
+    credito: "Clément Bucco-Lechat (ridimensionamento e conversione in WebP)"
+    fonte: "https://commons.wikimedia.org/wiki/File:WMCH_Drone.jpg"
+    licenza: "CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/"
+    fit: contain
+  racing_pilots:
+    file: /immagini/strategia/fpv/racing-pilots.webp
+    alt: "Due piloti con visori e radiocomandi durante una competizione di drone racing."
+    didascalia: "Piloti di drone racing con visori FPV, 2018."
+    credito: "Slakteriitis (ridimensionamento e conversione in WebP)"
+    fonte: "https://commons.wikimedia.org/wiki/File:REN_6285.jpg"
+    licenza: "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/"
+    fit: contain
 ---
 
 Tra i grandi protagonisti della guerra russo-ucraina figurano i droni FPV (*First Person View*). L'efficacia dimostrata sul campo e la portata della loro diffusione hanno richiamato l'attenzione degli apparati militari di tutto il mondo, imprimendo ulteriore impulso allo sviluppo di queste tecnologie e alla loro assimilazione nelle forze armate.
@@ -77,11 +117,13 @@ Fra i protagonisti di questa trasformazione figuravano, negli Stati Uniti, i fra
 
 L'interesse per l'impiego di velivoli radiocomandati nell'addestramento della contraerea, che abbiamo già visto animare le ricerche della marina statunitense, trovava espressione anche nell'incontro fra le esigenze dell'esercito e le possibilità offerte dall'aeromodellismo. Particolarmente significativa fu in questo senso l'esperienza di **Reginald Denny**, attore cinematografico di origine britannica e appassionato di aeromodellismo, che già nei primi anni Trenta aveva avviato un'attività commerciale nel settore a Los Angeles. A partire dal 1935, Denny si dedicò allo sviluppo di apparecchi radiocomandati da destinare all'addestramento militare. Nel giugno del 1938, la rivista aeronautica *Flying Aces* dava notizia di una dimostrazione di uno di questi apparecchi, alla quale avevano assistito rappresentanti dell'esercito e della marina statunitensi. Da queste esperienze sarebbe maturata l'attività industriale della **Radioplane Company**, la cui produzione di velivoli radiocomandati destinati all'addestramento militare avrebbe assunto considerevoli dimensioni nel corso della Seconda guerra mondiale. {% affV1 "FPV-E032" %}
 
+{% figura immagini_inline.radioplane_oq2a, "2/4", "left" %}
+
 Nel secondo dopoguerra, la crescente disponibilità di apparecchiature commerciali per il radiocomando e il perfezionamento delle tecnologie elettroniche contribuirono ad estendere le possibilità offerte da questa pratica. Fra gli anni Cinquanta e Sessanta si svilupparono sistemi capaci di restituire un controllo sempre più articolato e preciso del volo, mentre attorno all'aeromodellismo radiocomandato andava consolidandosi un **mercato specialistico**. {% affV1 "FPV-E007" %}
 
 Le conoscenze maturate in questo ambiente trovavano applicazione anche al di fuori della sfera ricreativa. Negli anni Sessanta, presso lo stesso centro di ricerca della NASA nel quale si sarebbero successivamente svolti gli esperimenti con il Twin Comanche, l'ingegnere **Robert Dale Reed**, appassionato di aeromodellismo, aveva cominciato ad avvalersi di piccoli modelli volanti per esplorare le proprietà aerodinamiche di velivoli sperimentali. Il ricorso a modelli radiocomandati consentiva di studiare in volo configurazioni aerodinamiche innovative attraverso apparecchi di dimensioni contenute. L'esperienza aeromodellistica di Reed contribuì così allo sviluppo di programmi di ricerca sul volo sperimentale e sul pilotaggio remoto. {% affV1 "FPV-E003" %}
 
-{% figura immagini_inline.reed_m2f1, "2/4", "left" %}
+{% figura immagini_inline.reed_m2f1, "2/4", "right" %}
 
 Le due tradizioni tecnologiche avevano dunque già avuto occasione di incontrarsi nell'ambito della ricerca aeronautica. Sul finire del Novecento, tuttavia, venivano maturando le condizioni affinché un incontro di altra natura potesse prodursi **all'interno dello stesso ambiente amatoriale**. L'aeromodellismo radiocomandato disponeva ormai di una propria tradizione tecnica, di comunità di praticanti e di un'offerta commerciale, sulle quali la progressiva accessibilità delle tecnologie di ripresa e trasmissione video avrebbe aperto nuove prospettive di sperimentazione.
 
@@ -90,7 +132,7 @@ Le due tradizioni tecnologiche avevano dunque già avuto occasione di incontrars
 Nell'ambiente aeromodellistico, l'**acquisizione della prospettiva visiva di bordo** assumeva un significato peculiare. Alla possibilità di governare e osservare il volo del proprio modello dall'esterno si aggiungeva quella di farne esperienza dall'interno, sperimentando una **forma di immersione** fino ad allora estranea alla pratica convenzionale dell'aeromodellismo.
 
 
-Attorno a questa esperienza cominciava intanto a delinearsi anche un'offerta commerciale. Sfogliando le pagine di Radio Control Modeler del luglio del 2000, un aeromodellista statunitense avrebbe potuto imbattersi in una pubblicità della Supercircuits, azienda che commercializzava apparecchiature per la trasmissione di immagini video dagli aeromodelli. L'inserzione promuoveva anche una videocassetta realizzata da Dave Upton, intitolata INCAB-RC Videolink, nella quale venivano illustrate le possibilità offerte da questa tecnologia e mostrate riprese aeree effettuate lungo le coste dell'Oregon.
+Attorno a questa esperienza cominciava intanto a delinearsi anche un'offerta commerciale. Sfogliando le pagine di Radio Control Modeler del luglio del 2000, un aeromodellista statunitense avrebbe potuto imbattersi in una pubblicità della Supercircuits, azienda che commercializzava apparecchiature per la trasmissione di immagini video dagli aeromodelli. L'inserzione promuoveva anche una videocassetta realizzata da Dave Upton, intitolata INCAB-RC Videolink, nella quale venivano illustrate le possibilità offerte da questa tecnologia e mostrate riprese aeree effettuate lungo le coste dell'Oregon. {% affV1 "FPV-E009" %}
 
 ## La costruzione di un mondo
 
@@ -118,6 +160,8 @@ La semplicità meccanica di questa configurazione si accompagna tuttavia ad una 
 
 La storia del multirotore presenta, in questo senso, un notevole intervallo fra l'elaborazione della configurazione aeronautica e la sua diffusione. Già nel 1907, in Francia, i fratelli Bréguet avevano condotto, in collaborazione con il fisiologo Charles Richet, sperimentazioni con un apparecchio a quattro rotori, il *Gyroplane n. 1*. Nei primi decenni del Novecento sarebbero seguite ulteriori esperienze, senza che questa configurazione riuscisse ad acquisire una diffusione paragonabile a quella successivamente conosciuta dall'elicottero convenzionale. {% affV1 "FPV-E016" %}
 
+{% figura immagini_inline.breguet_gyroplane, "2/4", "left" %}
+
 A dischiudere nuove prospettive per lo sviluppo dei multirotori di piccole dimensioni furono, sul finire del secolo, i progressi compiuti nell'ambito dell'**elettronica**. La crescente disponibilità di **microprocessori e sensori inerziali miniaturizzati**, ai quali si accompagnava il perfezionamento dei **sistemi di propulsione elettrica** e di **accumulo dell'energia**, consentiva di incorporare in apparecchi di dimensioni contenute le capacità di rilevamento e di elaborazione necessarie alla stabilizzazione automatica del volo. {% affV1 "FPV-E017" %}
 
 Fra le prime manifestazioni commerciali di questi sviluppi figuravano alcuni apparecchi concepiti per il mercato ricreativo. Già nel 1989, l'azienda giapponese Keyence aveva introdotto il *Gyrosaucer II*, un piccolo quadricottero radiocomandato. Nel 1999, la commercializzazione del **Draganflyer**, sviluppato in Canada, contribuiva ad estendere la circolazione di questa tipologia di apparecchi anche al di fuori della sfera ricreativa: esemplari del modello avrebbero trovato impiego nell'ambito della **ricerca universitaria sul volo robotico**. {% affV1 "FPV-E018" %}
@@ -128,9 +172,13 @@ Allo sviluppo commerciale dei multirotori contribuivano intanto le stesse dinami
 
 Sul finire del decennio, lo sviluppo dei multirotori aveva ormai espresso prospettive commerciali che si estendevano ben oltre il mercato aeromodellistico. Nel gennaio del 2010, al Consumer Electronics Show di Las Vegas, l'azienda francese Parrot presentava un apparecchio destinato a portare l'esperienza del volo in prima persona presso un pubblico nuovo: l'**AR.Drone**. Il quadricottero poteva essere **pilotato attraverso un iPhone o un iPod touch**, sul cui schermo venivano riprodotte in tempo reale le immagini acquisite dalla telecamera frontale dell'apparecchio. L'integrazione fra le tecnologie di ripresa video, di stabilizzazione automatica del volo e di comunicazione senza fili consentiva alla Parrot di rivolgersi direttamente al **mercato videoludico**, proponendo esperienze di gioco in realtà aumentata nelle quali il volo dell'apparecchio si svolgeva fisicamente nell'ambiente circostante. {% affV1 "FPV-E021" %}
 
+{% figura immagini_inline.parrot_ar_drone, "2/4", "right" %}
+
 Il crescente grado di integrazione delle diverse componenti tecnologiche avrebbe caratterizzato anche lo sviluppo dei prodotti destinati alla ripresa aerea. Nel gennaio del 2013, l'azienda cinese DJI annunciava la commercializzazione del suo primo **Phantom**, un quadricottero concepito per essere utilizzato senza le operazioni di assemblaggio e configurazione tradizionalmente richieste all'aeromodellista. La possibilità di equipaggiare l'apparecchio con una videocamera commerciale, come quelle prodotte da GoPro, costituiva uno degli elementi centrali della sua presentazione al pubblico. {% affV1 "FPV-E022" %}
 
 È nel contesto di questi sviluppi che andava maturando, nell'immaginario degli stessi aeromodellisti, la **sempre più stretta associazione fra multirotore e volo in prima persona**. Nell'aprile del 2014, in un articolo introduttivo all'FPV pubblicato su *Model Aviation*, Patrick Sherman riconduceva esplicitamente questa associazione alla maturazione pressoché contemporanea delle due tecnologie, individuando nella stabilità e nella semplicità meccanica dei multirotori caratteristiche particolarmente favorevoli all'avvicinamento all'aeromodellismo di quanti vi erano attratti proprio dalle possibilità offerte dal volo in prima persona. {% affV1 "FPV-E023" %}
+
+{% figura immagini_inline.dji_phantom_1, "2/4", "left" %}
 
 ### La nascita di uno sport
 
@@ -153,5 +201,7 @@ Su queste possibilità avrebbe investito la **Drone Racing League** (DRL), socie
 Parallelamente allo sviluppo dei circuiti commerciali procedeva l'assimilazione del drone racing nell'ambito delle istituzioni sportive aeronautiche. Nel 2016, la Fédération Aéronautique Internationale (FAI) organizzava una prima edizione della propria *Drone Racing World Cup*, nelle cui classifiche finali figuravano 229 concorrenti di 17 paesi. Già nell'edizione successiva, i concorrenti classificati sarebbero stati 435, in rappresentanza di 37 paesi. {% affV1 "FPV-E030" %}
 
 Il processo di istituzionalizzazione della disciplina avrebbe trovato un'ulteriore espressione nel novembre del 2018, con lo svolgimento a Shenzhen, in Cina, del primo **campionato mondiale di drone racing della FAI**, al quale presero parte 128 concorrenti. Ad aggiudicarsi il titolo fu il quindicenne australiano Rudi Browning. {% affV1 "FPV-E031" %}
+
+{% figura immagini_inline.racing_pilots, "2/4", "right" %}
 
 A poco più di un decennio dalla formazione delle prime comunità dedite al volo in prima persona, attorno all'FPV si era dunque costituito un ambiente sportivo di dimensioni internazionali, nel quale si intrecciavano l'attività delle associazioni aeromodellistiche, gli interessi dell'industria, le iniziative degli organizzatori privati e quelle delle grandi istituzioni dello sport aeronautico.

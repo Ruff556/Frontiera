@@ -151,6 +151,330 @@
             "url": "https://outerzone.co.uk/plan_details.asp?ID=14250"
           }
         ]
+      },
+      {
+        "id": "FPV-E010",
+        "livello": "confermato",
+        "titolo": "Scott Sells e la circolazione delle conoscenze FPV",
+        "motivazione": "Il reportage di Roger Mola, basato anche sul racconto di Sells, colloca il suo ingresso nell’FPV nel 2003 e l’apertura di FPVPilot.com nel gennaio 2007. Descrive lo scambio sui forum e la successiva attività commerciale con clienti all’estero. È la traiettoria di un praticante, non una data di origine della comunità.",
+        "fonti": [
+          {
+            "nome": "Air & Space/Smithsonian, Roger Mola, Pilot Cam (2011)",
+            "url": "https://www.smithsonianmag.com/air-space-magazine/pilot-cam-161499978/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E011",
+        "livello": "confermato",
+        "titolo": "Il lessico del volo in immersione nei forum francofoni",
+        "motivazione": "L’apertura di una sezione specializzata e le discussioni degli utenti documentano l’uso in parallelo dei termini vol en immersion e vidéo-pilotage. Sono attestazioni d’uso e di aggregazione, non prove della prima comparsa dei termini.",
+        "fonti": [
+          {
+            "nome": "Modelisme.com, Bienvenue dans ce nouveau sous-forum",
+            "url": "https://www.modelisme.com/forum/threads/bienvenue-dans-ce-nouveau-sous-forum.61396/"
+          },
+          {
+            "nome": "Modelisme.com, Comment qualifier l’inverse de « piloter en immersion » ?",
+            "url": "https://www.modelisme.com/forum/threads/comment-qualifier-linverse-de-piloter-en-immersion.19662/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E012",
+        "livello": "confermato",
+        "titolo": "I praticanti spiegano che cosa cercano nel volo in immersione",
+        "motivazione": "Gli interventi della discussione di marzo 2007 distinguono motivazioni quali il piacere della prospettiva aerea e l’esperienza del volo in prima persona. Sono testimonianze auto-selezionate, non una misura della diffusione delle diverse motivazioni.",
+        "fonti": [
+          {
+            "nome": "Modelisme.com, Le vol en immersion pour vous c’est quoi ?",
+            "url": "https://www.modelisme.com/forum/threads/le-vol-en-immersion-pour-vous-cest-quoi.70477/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E013",
+        "livello": "confermato",
+        "titolo": "I forum orientano gli acquisti degli aeromodellisti FPV",
+        "motivazione": "Discussioni e annunci tra appassionati attestano la circolazione di indicazioni su prodotti, acquisti e disponibilità. Il materiale mostra un meccanismo di scambio, senza misurare la dimensione del mercato.",
+        "fonti": [
+          {
+            "nome": "Modelisme.com, Choix d’un émetteur pour vol en immersion",
+            "url": "https://www.modelisme.com/forum/threads/choix-dun-emetteur-pour-vol-en-immersion.89925/"
+          },
+          {
+            "nome": "Modelisme.com, [VENTE] Kit vidéo pilotage immersion X10",
+            "url": "https://www.modelisme.com/forum/threads/vente-kit-video-pilotage-immersion-x10.50400/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E014",
+        "livello": "confermato",
+        "titolo": "Pilot View e le prime regole FPV dell’Academy",
+        "motivazione": "La pubblicazione dell’Academy of Model Aeronautics colloca il sistema Hobby Lobby attorno ai primi mesi del 2008 e riferisce l’adozione delle prime regole interne nell’ottobre dello stesso anno. Si tratta di storia istituzionale retrospettiva e di regole associative, non di una prima norma pubblica.",
+        "fonti": [
+          {
+            "nome": "Academy of Model Aeronautics, The growing world of first person view model aviation, agosto 2012",
+            "url": "https://amablog.modelaircraft.org/blog/the-growing-world-of-first-person-view-model-aviation/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E015",
+        "livello": "confermato",
+        "titolo": "Proprietà di volo dei piccoli multirotori",
+        "motivazione": "La letteratura di dinamica del volo distingue volo stazionario, controllo di quota e spostamento. L’indipendenza riguarda il movimento rispetto alla direzione della prua; in un quadricottero convenzionale la traslazione comporta l’inclinazione del velivolo. La semplicità meccanica non elimina la necessità della stabilizzazione.",
+        "fonti": [
+          {
+            "nome": "Hoffmann et al., Quadrotor Helicopter Flight Dynamics and Control, AIAA, 2007, introduzione e modello dinamico",
+            "url": "https://ai.stanford.edu/~gabeh/papers/Quadrotor_Dynamics_GNC07.pdf"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E016",
+        "livello": "confermato",
+        "titolo": "Il Gyroplane n. 1 di Bréguet e Richet",
+        "motivazione": "La ricostruzione della Vertical Flight Society e la scheda museale collocano nel 1907 gli esperimenti del quadrimotore a quattro rotori. L’esperimento di sollevamento era vincolato: non è un precedente di volo autonomo né la prova di una filiazione diretta.",
+        "fonti": [
+          {
+            "nome": "Vertical Flight Society, First manned VTOL flight (Breguet Gyroplane No. 1)",
+            "url": "https://vertipedia.vtol.org/milestones/getMilestone/milestoneID/1"
+          },
+          {
+            "nome": "Musée des Arts et Métiers, Bréguet-Richet no. 1 gyroplane",
+            "url": "https://artsandculture.google.com/asset/breguet-richet-no-1-gyroplane-louis-breguet/JwH1CFNu44563Q?hl=en"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E017",
+        "livello": "confermato",
+        "titolo": "L’elettronica rende praticabili i piccoli multirotori",
+        "motivazione": "La letteratura riconduce la diffusione dei quadricotteri radiocomandati stabilizzati ai progressi dei microprocessori e dei sensori inerziali MEMS. L’accostamento con propulsione elettrica e batterie spiega l’integrazione su piattaforme piccole, senza isolare il contributo di ciascuna innovazione.",
+        "fonti": [
+          {
+            "nome": "Hoffmann et al., Quadrotor Helicopter Flight Dynamics and Control, AIAA, 2007, introduzione",
+            "url": "https://ai.stanford.edu/~gabeh/papers/Quadrotor_Dynamics_GNC07.pdf#page=3"
+          },
+          {
+            "nome": "Waslander et al., Multi-Agent Quadrotor Testbed Control Design, IROS 2005",
+            "url": "https://ai.stanford.edu/~gabeh/papers/waslander_hoffmann_jang_tomlin_IROS05.pdf"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E018",
+        "livello": "plausibile",
+        "titolo": "Il Gyrosaucer e il Draganflyer tra mercato e ricerca",
+        "motivazione": "Il museo AMA data al luglio 1989 il Gyrosaucer Keyence E-170: non lo identifica come Gyro Saucer II E-570. La data riferita nel testo è quindi supportata per la famiglia Gyrosaucer, non per la variante II. Draganfly data al 1999 l’introduzione dei suoi primi sistemi; la ricerca universitaria attesta il successivo uso della piattaforma Draganflyer.",
+        "fonti": [
+          {
+            "nome": "National Model Aviation Museum, New Addition: Early Multi-Rotors",
+            "url": "https://amablog.modelaircraft.org/amamuseum/2015/03/19/new-addition-early-multi-rotors/"
+          },
+          {
+            "nome": "FMT, Porträt: Keyence Gyro Saucer II E-570",
+            "url": "https://www.vth.de/fmt/unsere-beitraege/portraet-keyence-gyro-saucer-ii-e-570"
+          },
+          {
+            "nome": "Draganfly, Form 20-F, Item 4: Information on the Company",
+            "url": "https://www.sec.gov/Archives/edgar/data/1786286/000164117225000949/form20-f.htm"
+          },
+          {
+            "nome": "Hoffmann et al., Quadrotor Helicopter Flight Dynamics and Control, AIAA, 2007, p. 3 del PDF: banchi universitari derivati da Draganflyer",
+            "url": "https://ai.stanford.edu/~gabeh/papers/Quadrotor_Dynamics_GNC07.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E019",
+        "livello": "confermato",
+        "titolo": "Camera di bordo e usi prospettati per il Draganflyer III",
+        "motivazione": "La notizia contemporanea di Macworld descrive il Draganflyer III con microcamera e stabilizzazione e include fra gli usi prospettati la ripresa immobiliare. Documenta una proposta di mercato, non vendite in quel settore o pilotaggio tramite la camera.",
+        "fonti": [
+          {
+            "nome": "Macworld, Draganflyer site soars with Apple technology, maggio 2002",
+            "url": "https://www.macworld.com/article/154266/dragonflyer.html"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E020",
+        "livello": "confermato",
+        "titolo": "La comunità MikroKopter tra rete, laboratorio e mercato",
+        "motivazione": "La cronologia del progetto attribuisce l’avvio a Buss e Busker nel 2006 e distingue i componenti da assemblare dalle schede preassemblate del 2007. Il programma contemporaneo del Chaos Communication Camp documenta il laboratorio indipendentemente dalla retrospettiva del progetto.",
+        "fonti": [
+          {
+            "nome": "MikroKopter, Starting / cronologia del progetto",
+            "url": "https://wiki.mikrokopter.de/en/starting"
+          },
+          {
+            "nome": "Chaos Communication Camp 2007, Open Source Drone workshop",
+            "url": "https://events.ccc.de/camp/2007/Open_Source_Drone_workshop/index.html"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E021",
+        "livello": "confermato",
+        "titolo": "Parrot presenta AR.Drone al CES del 2010",
+        "motivazione": "Il comunicato del produttore depositato in Francia descrive il controllo tramite iPhone o iPod touch, la ripresa frontale restituita in diretta e il gioco in realtà aumentata. Attesta la presentazione e il posizionamento commerciale, non i volumi di vendita.",
+        "fonti": [
+          {
+            "nome": "Parrot, dossier AR.Drone, 6 gennaio 2010, pp. 1–4 (archivio AMF)",
+            "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2010/01/FCECO014359_20100106.pdf"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E022",
+        "livello": "confermato",
+        "titolo": "DJI lancia il Phantom come quadricottero pronto al volo",
+        "motivazione": "DJI annuncia il Phantom nel gennaio 2013 e promuove la predisposizione a una camera GoPro. Il supporto per la ripresa aerea è parte della proposta commerciale; il comunicato non dimostra l’adozione del pilotaggio mediante il video.",
+        "fonti": [
+          {
+            "nome": "DJI, DJI releases All-in-One Solution, Read-to-Fly Phantom Quadcopter, gennaio 2013",
+            "url": "https://www.dji.com/uk/newsroom/news/dji-releases-all-in-one-solution-read-to-fly-phantom-quadcopter"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E023",
+        "livello": "confermato",
+        "titolo": "Il multirotore nella divulgazione aeromodellistica dell’FPV",
+        "motivazione": "Nell’aprile 2014 Sherman presenta multirotori e volo in prima persona come sviluppi maturati nello stesso periodo, sottolineando la facilità d’accesso. L’indicatore riguarda la lettura contemporanea di un praticante, non una misura della diffusione.",
+        "fonti": [
+          {
+            "nome": "Patrick Sherman, FPV for Beginners, Model Aviation, aprile 2014",
+            "url": "https://library.modelaviation.com/article/fpv-beginners-201404"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E024",
+        "livello": "confermato",
+        "titolo": "La genesi delle corse di Argonay secondo Airgonay",
+        "motivazione": "Hervé Pellarin racconta nell’ottobre 2014 i primi percorsi improvvisati tra gli alberi e la convenzione comunale per gli allenamenti. Si tratta della testimonianza coeva dell’organizzatore, senza attribuzione di un primato assoluto.",
+        "fonti": [
+          {
+            "nome": "Le Monde, intervista a Hervé Pellarin, 13 ottobre 2014, « Qu’est-ce qui vous a amené à ce projet ? »",
+            "url": "https://www.lemonde.fr/la-foire-du-drone/article/2014/10/13/mieux-que-la-f1-les-courses-de-drones_5992923_5037916.html"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E025",
+        "livello": "confermato",
+        "titolo": "Ventiquattro piloti alla manifestazione di Argonay del 2014",
+        "motivazione": "Le Monde riporta 24 piloti e incorpora il video della manifestazione. La pubblicazione e la circolazione del filmato sono documentabili; non è quantificabile il suo contributo alla diffusione internazionale della disciplina.",
+        "fonti": [
+          {
+            "nome": "Le Monde, Mieux que la F1, les courses de drones, 13 ottobre 2014, apertura e video",
+            "url": "https://www.lemonde.fr/la-foire-du-drone/article/2014/10/13/mieux-que-la-f1-les-courses-de-drones_5992923_5037916.html"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E026",
+        "livello": "confermato",
+        "titolo": "Airgonay immagina un nuovo sport motoristico",
+        "motivazione": "Pellarin accosta la nascente disciplina agli sport meccanici e nomina esplicitamente pilotaggio, ingegneria e tecnologia. La fonte attesta il progetto culturale espresso allora.",
+        "fonti": [
+          {
+            "nome": "Le Monde, intervista a Hervé Pellarin, 13 ottobre 2014",
+            "url": "https://www.lemonde.fr/la-foire-du-drone/article/2014/10/13/mieux-que-la-f1-les-courses-de-drones_5992923_5037916.html"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E027",
+        "livello": "confermato",
+        "titolo": "Sacramento 2015: circa 120 piloti e i titoli di Chad Nowak",
+        "motivazione": "L’organizzatore documenta la manifestazione a Sacramento e i risultati del pilota australiano; il museo AMA, che conserva materiali dell’evento, riporta oltre 120 partecipanti. Il dato è una stima arrotondata.",
+        "fonti": [
+          {
+            "nome": "US Drone Racing Nationals, sito ufficiale dell’edizione 2015, risultati e testimonianze",
+            "url": "https://2015.dronenationals.com/"
+          },
+          {
+            "nome": "National Model Aviation Museum, New Addition: 2015 US Drone Nationals",
+            "url": "https://amablog.modelaircraft.org/amamuseum/2017/05/24/new-addition-2015-us-drone-nationals/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E028",
+        "livello": "confermato",
+        "titolo": "Il milione di dollari annunciato per il World Drone Prix 2016",
+        "motivazione": "L’annuncio coevo indica il montepremi complessivo; il resoconto della gara documenta la vittoria del team del quindicenne Luke Bannister e i 250.000 dollari del primo premio. Il montepremi complessivo è annunciato, non ricostruito da quietanze.",
+        "fonti": [
+          {
+            "nome": "Emirates News Agency, annuncio del World Drone Prix",
+            "url": "https://www.wam.ae/en/article/hszl3c1e-first-world-drone-prix-event-to-be-held-skydive-dubai"
+          },
+          {
+            "nome": "Gulf News, Teenager from UK wins $250,000 in Dubai World Drone Prix, marzo 2016",
+            "url": "https://gulfnews.com/going-out/society/teenager-from-uk-wins-250000-in-dubai-world-drone-prix-1.1689977"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E029",
+        "livello": "confermato",
+        "titolo": "La Drone Racing League arriva sulla televisione sportiva",
+        "motivazione": "Il comunicato congiunto del settembre 2016 identifica ESPN, Sky e ProSiebenSat.1, la natura pluriennale degli accordi, dieci appuntamenti annunciati e l’origine della DRL nel 2015. Attesta il palinsesto annunciato, non dieci trasmissioni verificate a posteriori.",
+        "fonti": [
+          {
+            "nome": "ESPN Press Room, ESPN, Drone Racing League Announce U.S. and International Telecast Agreement, settembre 2016",
+            "url": "https://espnpressroom.com/press-release/drone-racing-league-drl-announces-u-s-international-broadcast-distribution-espn-sky-prosiebensat-1-content-partnership-mgm-television/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E030",
+        "livello": "confermato",
+        "titolo": "La crescita dei classificati nella World Cup FAI",
+        "motivazione": "La FAI riporta 229 concorrenti classificati da 17 paesi nel 2016 e 435 da 37 nel 2017. Sono classificati nel circuito per edizione, non iscritti o partecipanti a una singola gara.",
+        "fonti": [
+          {
+            "nome": "FAI, Drone Racing World Cup, riepilogo delle edizioni 2016 e 2017",
+            "url": "https://old.fai.org/world-cups/drone-racing"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E031",
+        "livello": "confermato",
+        "titolo": "Il primo mondiale FAI di drone racing a Shenzhen",
+        "motivazione": "La FAI documenta 128 concorrenti, la sede cinese e il titolo a Rudi Browning, quindicenne. Il primato riguarda il campionato mondiale della FAI, distinto dai circuiti privati e dalla World Cup.",
+        "fonti": [
+          {
+            "nome": "FAI, Rudi Browning becomes the first FAI World Drone Racing Champion, novembre 2018",
+            "url": "https://www.fai.org/news/rudi-browning-becomes-first-fai-world-drone-racing-champion"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E032",
+        "livello": "confermato",
+        "titolo": "Reginald Denny dall’aeromodellismo ai velivoli bersaglio",
+        "motivazione": "Il trafiletto contemporaneo di Flying Aces documenta la dimostrazione davanti a rappresentanti di esercito e marina. Le ricostruzioni museali collegano l’attività aeromodellistica e commerciale di Denny alle prove degli anni Trenta e alla successiva produzione Radioplane. L’esemplare OQ-2A illustrato rappresenta lo sviluppo industriale, non il prototipo mostrato nel 1938.",
+        "fonti": [
+          {
+            "nome": "Flying Aces, Denny’s Radio Model Tested, giugno 1938, facsimile IEEE REACH",
+            "url": "https://reach.ieee.org/primary-sources/dennys-radio-model-tested/"
+          },
+          {
+            "nome": "National Air and Space Museum, The Secret History of Drones",
+            "url": "https://airandspace.si.edu/air-and-space-quarterly/issue-12/secret-history-of-drones"
+          },
+          {
+            "nome": "National Museum of the USAF, Radioplane OQ-2A",
+            "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196292/radioplane-oq-2a/"
+          }
+        ]
       }
     ]
   }
