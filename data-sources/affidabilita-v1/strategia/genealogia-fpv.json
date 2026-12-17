@@ -266,17 +266,13 @@
       },
       {
         "id": "FPV-E018",
-        "livello": "plausibile",
+        "livello": "confermato",
         "titolo": "Il Gyrosaucer e il Draganflyer tra mercato e ricerca",
-        "motivazione": "Il museo AMA data al luglio 1989 il Gyrosaucer Keyence E-170: non lo identifica come Gyro Saucer II E-570. La data riferita nel testo è quindi supportata per la famiglia Gyrosaucer, non per la variante II. Draganfly data al 1999 l’introduzione dei suoi primi sistemi; la ricerca universitaria attesta il successivo uso della piattaforma Draganflyer.",
+        "motivazione": "Il National Model Aviation Museum data al luglio 1989 la prima vendita giapponese del Keyence Gyrosaucer E-170. Il Form 20-F di Draganfly data al 1999 l’introduzione dei suoi primi sistemi; Hoffmann et al. documentano il successivo uso universitario di piattaforme derivate da Draganflyer.",
         "fonti": [
           {
             "nome": "National Model Aviation Museum, New Addition: Early Multi-Rotors",
             "url": "https://amablog.modelaircraft.org/amamuseum/2015/03/19/new-addition-early-multi-rotors/"
-          },
-          {
-            "nome": "FMT, Porträt: Keyence Gyro Saucer II E-570",
-            "url": "https://www.vth.de/fmt/unsere-beitraege/portraet-keyence-gyro-saucer-ii-e-570"
           },
           {
             "nome": "Draganfly, Form 20-F, Item 4: Information on the Company",
@@ -473,6 +469,618 @@
           {
             "nome": "National Museum of the USAF, Radioplane OQ-2A",
             "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196292/radioplane-oq-2a/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E033",
+        "livello": "plausibile",
+        "titolo": "Brill e la ricognizione aeromodellistica sul canale di Suez",
+        "motivazione": "Lo studio storico conferma l’iniziativa e le sperimentazioni fotografiche israeliane nel 1969. Luglio è la data riportata nella ricostruzione retrospettiva basata sul racconto di Brill.",
+        "fonti": [
+          {
+            "nome": "British Journal for Military History, 10(1), marzo 2024",
+            "url": "https://www.bjmh.org.uk/index.php/bjmh/article/download/1783/1891/2197#page=4"
+          },
+          {
+            "nome": "The Jerusalem Post, The birth of the drone",
+            "url": "https://www.jpost.com/opinion/editors-notes-the-birth-of-the-drone-593947"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E034",
+        "livello": "plausibile",
+        "titolo": "Alvin Ellis, il Mastiff di Tadiran e lo Scout di IAI",
+        "motivazione": "Le ricostruzioni attestano il ruolo di Ellis e di Tadiran e l’iniziativa parallela di IAI. Il 1973 è la data riportata da una ricostruzione accademica per il volo del prototipo; il racconto raccolto da Ellis non consente da solo di fissarne l’anno.",
+        "fonti": [
+          {
+            "nome": "Assembling Israeli drone warfare",
+            "url": "https://academic.oup.com/sd/article/52/5/401/8369418"
+          },
+          {
+            "nome": "Washington Monthly, intervista a Ellis",
+            "url": "https://washingtonmonthly.com/1984/07/01/the-armys-800000-model-airplane/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E035",
+        "livello": "plausibile",
+        "titolo": "Dalla pellicola alle immagini in tempo reale",
+        "motivazione": "L’U.S. Army documenta i Ryan nella ricognizione fotografica. Il confronto con Mastiff e Scout nel 1982 riguarda la disponibilità delle immagini durante le operazioni rispetto allo sviluppo della pellicola dopo il volo.",
+        "fonti": [
+          {
+            "nome": "U.S. Army Combat Studies Institute, Occasional Paper 37",
+            "url": "https://www.armyupress.army.mil/Portals/7/combat-studies-institute/csi-books/OP37.pdf"
+          },
+          {
+            "nome": "British Journal for Military History, campagna del Libano",
+            "url": "https://www.bjmh.org.uk/index.php/bjmh/article/download/1783/1891/2197"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E036",
+        "livello": "plausibile",
+        "titolo": "Le immagini di bordo nell’esperienza croata",
+        "motivazione": "Il comandante Hucaljuk ricorda il passaggio dalle fotografie al video per la navigazione e la stabilità tra fine 1991 e inizio 1992. Cronologia e funzione del video provengono da una testimonianza retrospettiva.",
+        "fonti": [
+          {
+            "nome": "Hrvatski vojnik, n. 742, intervista a Milivoj Hucaljuk",
+            "url": "https://hrvatski-vojnik.hr/inovacijom-do-pune-operativnosti/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E037",
+        "livello": "confermato",
+        "titolo": "L’inquadramento degli aeromodellisti croati nel 280º plotone",
+        "motivazione": "L’intervista istituzionale indica la data dell’11 marzo 1993 e il ruolo informativo per lo Stato maggiore. Il museo di Karlovac corrobora il quadro della ricognizione croata nel periodo.",
+        "fonti": [
+          {
+            "nome": "Hrvatski vojnik, n. 742",
+            "url": "https://hrvatski-vojnik.hr/inovacijom-do-pune-operativnosti/"
+          },
+          {
+            "nome": "Museo della guerra d’indipendenza di Karlovac, Oči iz zraka",
+            "url": "https://mgk.hr/muzej-domovinskog-rata/izlozba/oci-iz-zraka-bespilotna-letjelica-u-vro-oluja-zborno-podrucje-karlovac/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E038",
+        "livello": "confermato",
+        "titolo": "Dallo Scout al Pioneer statunitense",
+        "motivazione": "Lo Smithsonian distingue lo Scout dal Pioneer sviluppato con l’industria statunitense e documenta la prima consegna alla Marina nel giugno 1986 e l’impiego nella guerra del Golfo del 1991.",
+        "fonti": [
+          {
+            "nome": "Smithsonian, Pioneer RQ-2A",
+            "url": "https://www.si.edu/object/pioneer-rq-2a-uav%3Anasm_A20000794000"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E039",
+        "livello": "confermato",
+        "titolo": "Un quadricottero commerciale in Libia nel 2011",
+        "motivazione": "Il gruppo di esperti delle Nazioni Unite, sulla base di un comunicato del produttore, documenta il trasferimento di un Aeryon Scout ai ribelli per ricognizione. Il trasferimento non identifica la modalità di pilotaggio.",
+        "fonti": [
+          {
+            "nome": "Consiglio di sicurezza delle Nazioni Unite, S/2013/99",
+            "url": "https://documents.un.org/doc/undoc/gen/n13/254/43/pdf/n1325443.pdf#page=22"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E040",
+        "livello": "plausibile",
+        "titolo": "Aerorozvidka nel Donbass",
+        "motivazione": "Soesanto ricostruisce le sperimentazioni del 2014 e l’inquadramento istituzionale. La cronaca contemporanea dell’ABC sostiene il quadro della ricognizione volontaria, senza provare il pilotaggio FPV in quelle prime attività.",
+        "fonti": [
+          {
+            "nome": "ETH Zürich, § 1",
+            "url": "https://ethz.ch/content/dam/ethz/special-interest/gess/cis/center-for-securities-studies/pdfs/CSS_Cyberdefense_Report_Ukrainian_Way_of_Digital_Warfighting.pdf#page=8"
+          },
+          {
+            "nome": "ABC, Ukraine’s DIY drone war, 22 aprile 2015",
+            "url": "https://www.abc.net.au/news/2015-04-22/ukraines-diy-drone-war/6401688"
+          },
+          {
+            "nome": "Akshat Upadhyay, Emerging Frontiers, p. 107",
+            "url": "https://www.idsa.in/wp-content/uploads/2025/09/book-emergin-frontiers-akshat-upadhayaya.pdf#page=122"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E041",
+        "livello": "confermato",
+        "titolo": "L’iniziativa del Rotary di Ivano-Frankivsk nel 2014",
+        "motivazione": "L’annuncio coevo attesta un progetto per le forze ucraine e richiama FPV nella versione inglese. Documenta un’iniziativa di acquisizione e formazione, senza attestare consegne o voli.",
+        "fonti": [
+          {
+            "nome": "Rotary Club di Ivano-Frankivsk, 1º settembre 2014",
+            "url": "https://www.rotary.if.ua/ти-можеш-зберегти-життя-українських-в-2/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E042",
+        "livello": "plausibile",
+        "titolo": "Il ricordo di Berlinska sulla formazione FPV",
+        "motivazione": "Berlinska ricorda la formazione presso il Centro di sostegno alla ricognizione aerea nel 2015 e attribuisce i primi impieghi a singoli equipaggi. Fonte diretta per il ricordo, retrospettiva per data e diffusione.",
+        "fonti": [
+          {
+            "nome": "Ukraїner, intervista a Marija Berlinska",
+            "url": "https://www.ukrainer.net/mariia-berlinska/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E043",
+        "livello": "confermato",
+        "titolo": "Documenti sull’organizzazione dello Stato Islamico",
+        "motivazione": "L’analisi pubblicata dal CTC nel gennaio 2017 data al 2015 i documenti interni recuperati in Iraq. Il materiale attesta una struttura dedicata e una gestione amministrativa; non identifica una derivazione dal drone racing.",
+        "fonti": [
+          {
+            "nome": "Combating Terrorism Center, analisi documentaria, gennaio 2017",
+            "url": "https://ctc.westpoint.edu/ctc-perspectives-the-islamic-states-drone-documents-management-acquisitions-and-diy-tradecraft"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E044",
+        "livello": "confermato",
+        "titolo": "Kyiv e Dnipro nel circuito FAI del 2017",
+        "motivazione": "Il rapporto FAI registra due appuntamenti nel circuito. La prova di Kyiv si svolse ma i risultati non furono conteggiati dopo la perdita dei dati a causa del maltempo.",
+        "fonti": [
+          {
+            "nome": "FAI, Drone Racing World Cup 2017",
+            "url": "https://www.fai.org/sites/default/files/ciam/wcup_drones/report_droneracing_world_cup_2017_v2.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E045",
+        "livello": "plausibile",
+        "titolo": "Dal drone racing all’esperienza israeliana del 2018",
+        "motivazione": "La cronaca coeva attribuisce l’iniziativa a un militare appassionato di aeromodellismo e attesta la visione in prima persona. Il riscontro sostiene il caso storico, non un primato assoluto.",
+        "fonti": [
+          {
+            "nome": "Ynet, 21 maggio 2018",
+            "url": "https://www.ynet.co.il/articles/mobile/0,7340,L-5266905,00.html"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E046",
+        "livello": "confermato",
+        "titolo": "La squadra di drone racing della Royal Navy",
+        "motivazione": "Nel 2019 la Royal Navy data al 2018 l’avvio della squadra e riporta la valutazione del comandante del 700X Naval Air Squadron sulle potenzialità professionali delle competenze sportive.",
+        "fonti": [
+          {
+            "nome": "Royal Navy, 7 agosto 2019",
+            "url": "https://www.royalnavy.mod.uk/news/2019/august/07/190807-rn-drone-racing-team"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E047",
+        "livello": "confermato",
+        "titolo": "La mobilitazione civile e Army of Drones",
+        "motivazione": "UNITED24 documenta il lancio del programma del 1º luglio 2022 con Stato maggiore e ministero della Trasformazione digitale e la possibilità di donare apparecchi. L’appello ministeriale di febbraio è attestato dalla cronaca coeva.",
+        "fonti": [
+          {
+            "nome": "UNITED24, 1º luglio 2022",
+            "url": "https://u24.gov.ua/news/army_of_drones"
+          },
+          {
+            "nome": "DroneDJ, 26 febbraio 2022",
+            "url": "https://dronedj.com/2022/02/26/ukraines-defense-ministry-asks-drone-owners-to-help-repel-invading-russian-troops/"
+          },
+          {
+            "nome": "CNAS, Evolution Not Revolution",
+            "url": "https://www.cnas.org/publications/reports/evolution-not-revolution"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E048",
+        "livello": "plausibile",
+        "titolo": "Cronologia retrospettiva del progetto R18",
+        "motivazione": "La cronologia 2017–2019 è attribuita a una testimonianza retrospettiva. La ricostruzione CNAS colloca l’esistenza dell’apparecchio alla vigilia dell’invasione su vasta scala.",
+        "fonti": [
+          {
+            "nome": "CNAS, Evolution Not Revolution, p. 28",
+            "url": "https://www.cnas.org/publications/reports/evolution-not-revolution"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E049",
+        "livello": "plausibile",
+        "titolo": "La testimonianza di Žukovin sulle prove del 2022",
+        "motivazione": "Il racconto raccolto da NV nel gennaio 2024 fa risalire l’iniziativa alla primavera 2022 e ricorda il contributo dei volontari e lo scetticismo iniziale. Il riscontro è testimoniale e retrospettivo.",
+        "fonti": [
+          {
+            "nome": "NV, intervista a Serhij Žukovin, gennaio 2024",
+            "url": "https://nv.ua/ukr/ukraine/events/yak-pochali-zastosovuvati-fpv-droni-na-rosiysko-ukrajinskiy-viyni-novini-ukrajini-50385570.html"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E050",
+        "livello": "plausibile",
+        "titolo": "Una segnalazione coeva dell’estate 2022",
+        "motivazione": "Il 3 agosto DroneDJ riferì della circolazione di un filmato attribuito alla 93ª brigata ucraina. La data prova la circolazione della testimonianza; attribuzione e circostanze non furono verificate indipendentemente dalla testata.",
+        "fonti": [
+          {
+            "nome": "DroneDJ, 3 agosto 2022",
+            "url": "https://dronedj.com/2022/08/03/ukraine-fpv-drone/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E051",
+        "livello": "plausibile",
+        "titolo": "La diffusione degli FPV presso i due belligeranti nel 2023",
+        "motivazione": "CNAS colloca nel 2023 l’adozione russa e documenta la diffusione presso entrambi i belligeranti. L’ampiezza è una valutazione qualitativa, senza consuntivi comparabili di impiego.",
+        "fonti": [
+          {
+            "nome": "CNAS, Evolution Not Revolution",
+            "url": "https://www.cnas.org/publications/reports/evolution-not-revolution"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E052",
+        "livello": "confermato",
+        "titolo": "Il decimo modello FPV ammesso all’impiego",
+        "motivazione": "Il governo ucraino comunica nell’agosto 2023 l’ammissione del decimo modello. Il dato conta modelli ammessi e non esemplari acquistati o consegnati.",
+        "fonti": [
+          {
+            "nome": "Governo ucraino, agosto 2023",
+            "url": "https://www.kmu.gov.ua/en/news/perekonlyvi-ttkh-i-novyi-masshtab-vyrobnytstva-10-ta-model-fpv-drona-staie-v-ekspluatatsiiu-u-zsu"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E053",
+        "livello": "confermato",
+        "titolo": "L’obiettivo di un milione di FPV per il 2024",
+        "motivazione": "La Presidenza documenta la conferenza del 19 dicembre 2023 e l’obiettivo di un milione di FPV nell’anno seguente. È un obiettivo annunciato.",
+        "fonti": [
+          {
+            "nome": "Presidenza ucraina, 19 dicembre 2023",
+            "url": "https://www.president.gov.ua/en/news/prezident-mi-pidtrimuyemo-virobnitstvo-bpla-dlya-vijska-i-nas-87865"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E054",
+        "livello": "plausibile",
+        "titolo": "Una segnalazione del comando ucraino nel maggio 2016",
+        "motivazione": "La cronaca coeva documenta la dichiarazione del comando ucraino e la sua attribuzione ai separatisti. Non stabilisce in modo indipendente circostanze o modalità di pilotaggio.",
+        "fonti": [
+          {
+            "nome": "Ukrainska Pravda, 17 maggio 2016",
+            "url": "https://www.pravda.com.ua/news/2016/05/17/7108657/index.amp"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E055",
+        "livello": "confermato",
+        "titolo": "Composizione delle consegne FPV nel 2024",
+        "motivazione": "Il ministero distingue 1,1 milioni di FPV a perdere e più di 5.000 riutilizzabili nei primi undici mesi. La composizione qualifica le forniture rendicontate; non misura le frequenze d’impiego.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino, 11 dicembre 2024",
+            "url": "https://mod.gov.ua/en/news/the-ministry-of-defence-has-delivered-over-1-2-million-drones-to-the-defence-forces-by-the-end-of-december-an-additional-100-000-will-be-provided"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E056",
+        "livello": "confermato",
+        "titolo": "Il catalogo FPV di DOT-Chain Defence nel novembre 2025",
+        "motivazione": "Il ministero riporta più di 180 modelli di 40 produttori tramite DOT-Chain Defence. Si tratta dell’offerta in un canale pubblico, non dell’intero mercato.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino, novembre 2025",
+            "url": "https://mod.gov.ua/en/news/first-100-000-fpv-drones-delivered-to-ukrainian-military-through-the-dot-chain-defence-procurement-platform"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E057",
+        "livello": "confermato",
+        "titolo": "Produzione e assemblaggio di FPV nel 2024",
+        "motivazione": "Il ministero attribuisce a Umerov una cifra superiore a 1,5 milioni di FPV fabbricati e assemblati nel 2024. Il 96,2% si riferisce invece all’origine dell’insieme degli UAV forniti.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino, 28 dicembre 2024",
+            "url": "https://mod.gov.ua/news/ukrayinski-droni-u-2024-roczi-sklali-96-2-vid-usih-bpla-dlya-sil-oboroni-rustem-umyerov"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E058",
+        "livello": "confermato",
+        "titolo": "Gli acquisti dichiarati di FPV nel 2022 e 2023",
+        "motivazione": "Fedorov indica 500 apparecchi acquistati nel 2022 e circa 100.000 nel 2023. Il dato è distinto dagli oltre 300.000 UAV di varie tipologie contrattualizzati da Army of Drones nel 2023.",
+        "fonti": [
+          {
+            "nome": "Mychajlo Fedorov, Ukrainska Pravda, 21 febbraio 2024",
+            "url": "https://www.pravda.com.ua/articles/2024/02/21/7442817/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E059",
+        "livello": "plausibile",
+        "titolo": "Coesistenza delle funzioni e peso degli FPV nelle forniture",
+        "motivazione": "Le fonti attestano la coesistenza della ricognizione e delle nuove funzioni militari e il predominio della configurazione a perdere nelle forniture dichiarate nei primi undici mesi del 2024. Non misurano la distribuzione dei bersagli o la frequenza d’impiego.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino, 11 dicembre 2024",
+            "url": "https://mod.gov.ua/en/news/the-ministry-of-defence-has-delivered-over-1-2-million-drones-to-the-defence-forces-by-the-end-of-december-an-additional-100-000-will-be-provided"
+          },
+          {
+            "nome": "CNAS, Evolution Not Revolution",
+            "url": "https://www.cnas.org/publications/reports/evolution-not-revolution"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E060",
+        "livello": "confermato",
+        "titolo": "La crescita della produzione per gli apparati centrali",
+        "motivazione": "StateWatch, su dati ministeriali, riporta 1.197 velivoli nel 2022, 415.029 nel 2023 e circa 1,7 milioni nel 2024. La serie comprende più famiglie ed esclude gli ordini di enti locali, unità e organizzazioni non governative.",
+        "fonti": [
+          {
+            "nome": "StateWatch, dati delle Industrie strategiche",
+            "url": "https://statewatch.org.ua/publications/novyny/oboronni-zakupivli/strong-torik-dlia-oboronnykh-vidomstv-ukrainski-kompanii-vyhotovyly-1-7-mln-droniv-tse-v-1400-raziv-bilshe-za-2022-rik-statewatch-strong/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E061",
+        "livello": "confermato",
+        "titolo": "Capacità stimata e programma di acquisto per il 2025",
+        "motivazione": "Il 10 marzo 2025 Kanievskyi stimava una capacità di circa 4,5 milioni di FPV nell’anno e dichiarava l’intenzione di acquistarli. È una stima accompagnata da un obiettivo di approvvigionamento.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino, 10 marzo 2025",
+            "url": "https://mod.gov.ua/en/news/glib-kanievskyi-in-2025-the-ministry-of-defence-plans-to-procure-4-5-million-fpv-drones"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E062",
+        "livello": "confermato",
+        "titolo": "Le consegne della DPA nel 2025",
+        "motivazione": "Il ministero comunica oltre un milione di FPV consegnati tra gennaio e luglio e 2,4 milioni consegnati dall’Agenzia al 24 dicembre. Il valore di tre milioni era la previsione per fine anno.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino, 1º agosto 2025",
+            "url": "https://mod.gov.ua/news/minoboroni-postavilo-zsu-1-miljon-fpv-droniv-z-pochatku-roku"
+          },
+          {
+            "nome": "Ministero della Difesa ucraino, 24 dicembre 2025",
+            "url": "https://mod.gov.ua/news/do-kinczya-roku-zsu-otrimayut-3-miljoni-odinicz-fpv-droniv-denis-shmigal"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E063",
+        "livello": "confermato",
+        "titolo": "Il volume degli FPV sotto contratto nel 2026",
+        "motivazione": "L’11 ottobre il ministero indica per la DPA un volume di FPV contrattualizzati dall’inizio del 2026 superiore del 54% all’intero 2025. La percentuale riguarda i contratti.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino, 11 ottobre 2026",
+            "url": "https://mod.gov.ua/news/u-2026-roczi-aoz-u-sistemi-ministerstva-oboroni-ukrayini-zakontraktuvala-na-300-bilshe-bp-la-nizh-za-minulij-rik"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E064",
+        "livello": "confermato",
+        "titolo": "La capacità industriale dichiarata a dicembre 2026",
+        "motivazione": "Il 14 dicembre il ministero attribuisce alle imprese ucraine una capacità annua superiore a dieci milioni di droni, senza circoscrivere il dato agli FPV. È capacità stimata, distinta dalla produzione realizzata.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino, 14 dicembre 2026",
+            "url": "https://mod.gov.ua/en/news/ukraine-drone-production-capacity-10-million"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E065",
+        "livello": "plausibile",
+        "titolo": "La provenienza industriale delle imprese UAV ucraine",
+        "motivazione": "L’IISS stima che circa il 10% delle aziende produttrici attive al momento dello studio operasse già nel settore o in ambiti affini prima del 2022. Il rapporto non espone il denominatore della stima, che non coincide con la quota di imprese fondate prima del 2022.",
+        "fonti": [
+          {
+            "nome": "IISS, The Uninhabited War in Ukraine, p. 50",
+            "url": "https://www.iiss.org/globalassets/media-library---content--migration/files/publications---free-files/strategic-dossier/uavs-2026/iiss_ch-3-uavs-isr-deterrence-and-war_032026.pdf#page=12"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E066",
+        "livello": "plausibile",
+        "titolo": "La provenienza della componentistica commerciale nel 2023",
+        "motivazione": "Reuters raccoglie testimonianze secondo le quali la grande maggioranza dei componenti commerciali proveniva dalla Cina. Il riscontro è contemporaneo e circoscritto alle imprese interpellate.",
+        "fonti": [
+          {
+            "nome": "Max Hunder, Reuters, 9 ottobre 2023",
+            "url": "https://uk.investing.com/news/world-news/ukraine-races-to-make-more-war-drone-components-at-home-3183007"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E067",
+        "livello": "confermato",
+        "titolo": "La produzione su licenza di Ukroboronprom",
+        "motivazione": "Smetanin riferisce la sottoscrizione di accordi con tre imprese private per produrne i modelli e dichiara che la produzione era in corso. Il numero riguarda le imprese coinvolte.",
+        "fonti": [
+          {
+            "nome": "Ukrainska Pravda, intervista a Herman Smetanin, novembre 2023",
+            "url": "https://www.pravda.com.ua/eng/articles/2023/11/08/7427774/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E068",
+        "livello": "confermato",
+        "titolo": "I fornitori sotto contratto con la DPA",
+        "motivazione": "Il ministero indica 76 produttori UAV sotto contratto nel periodo 2024–2025, 36 nella categoria FPV. Il dato riguarda i rapporti contrattuali della DPA.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino, 16 aprile 2025",
+            "url": "https://mod.gov.ua/en/news/glib-kanievskyi-in-2024-2025-the-ministry-of-defence-allocated-uah-104-2-billion-to-ukrainian-drone-manufacturers"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E069",
+        "livello": "confermato",
+        "titolo": "Il comparto ucraino degli UAV a duplice uso",
+        "motivazione": "KSE rileva 35 imprese e 27 milioni di euro nominali nel 2020, contro 155 imprese e 2,741 miliardi nel 2024. La figura 8 sostiene la quota maggioritaria di ricavi di piccole e medie imprese secondo le soglie del rapporto; il 41% delle prime cinque imprese è un altro indicatore di concentrazione.",
+        "fonti": [
+          {
+            "nome": "KSE Institute, giugno 2026, pp. 10–13, figg. 5, 7, 8 e 11",
+            "url": "https://institute.kse.ua/wp-content/uploads/2026/06/ukraines_dual-use_sector_market_overview_and_financing_opportunities_eng_june_2026.pdf#page=11"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E070",
+        "livello": "plausibile",
+        "titolo": "Articolazione industriale e domanda pubblica",
+        "motivazione": "I conteggi DPA attestano la pluralità dei produttori sotto contratto; KSE ricostruisce la crescita del comparto e il ruolo della domanda di guerra e delle acquisizioni pubbliche. Il nesso proposto è una sintesi interpretativa.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino, 16 aprile 2025",
+            "url": "https://mod.gov.ua/en/news/glib-kanievskyi-in-2024-2025-the-ministry-of-defence-allocated-uah-104-2-billion-to-ukrainian-drone-manufacturers"
+          },
+          {
+            "nome": "KSE Institute, giugno 2026",
+            "url": "https://institute.kse.ua/wp-content/uploads/2026/06/ukraines_dual-use_sector_market_overview_and_financing_opportunities_eng_june_2026.pdf#page=11"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E071",
+        "livello": "plausibile",
+        "titolo": "Configurazioni industriali russa e ucraina a confronto",
+        "motivazione": "L’IISS descrive in termini qualitativi l’industria russa come apparentemente più integrata verticalmente e più sotto controllo statale di quella ucraina.",
+        "fonti": [
+          {
+            "nome": "IISS, The Uninhabited War in Ukraine, p. 50",
+            "url": "https://www.iiss.org/globalassets/media-library---content--migration/files/publications---free-files/strategic-dossier/uavs-2026/iiss_ch-3-uavs-isr-deterrence-and-war_032026.pdf#page=12"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E072",
+        "livello": "confermato",
+        "titolo": "Dall’aeromodellismo al 280º plotone croato",
+        "motivazione": "La rivista militare croata indica l’11 marzo 1993 come data di costituzione e attribuisce al plotone la raccolta informativa per lo Stato maggiore. Il precedente aeromodellistico è documentato nella testimonianza del comandante.",
+        "fonti": [
+          {
+            "nome": "Hrvatski vojnik, n. 742",
+            "url": "https://hrvatski-vojnik.hr/inovacijom-do-pune-operativnosti/"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E073",
+        "livello": "confermato",
+        "titolo": "L’inquadramento militare di Aerorozvidka",
+        "motivazione": "Soesanto ricostruisce l’origine volontaria e l’integrazione nelle forze armate tramite l’A2724. Upadhyay data al 2015 la costituzione dell’unità.",
+        "fonti": [
+          {
+            "nome": "Stefan Soesanto, ETH Zürich, pp. 7–9",
+            "url": "https://ethz.ch/content/dam/ethz/special-interest/gess/cis/center-for-securities-studies/pdfs/CSS_Cyberdefense_Report_Ukrainian_Way_of_Digital_Warfighting.pdf#page=8"
+          },
+          {
+            "nome": "Akshat Upadhyay, MP-IDSA, p. 107",
+            "url": "https://www.idsa.in/wp-content/uploads/2025/09/book-emergin-frontiers-akshat-upadhayaya.pdf#page=122"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E074",
+        "livello": "confermato",
+        "titolo": "Il coinvolgimento di piloti civili in Israele nel 2018",
+        "motivazione": "Le cronache contemporanee raccolgono dichiarazioni militari e testimonianze sul coinvolgimento di appassionati e piloti civili presso Gaza. Le attestazioni riguardano il coinvolgimento mirato di quelle competenze.",
+        "fonti": [
+          {
+            "nome": "The Times of Israel, 8 giugno 2018",
+            "url": "https://www.timesofisrael.com/disputing-news-report-colonel-declares-idfs-anti-kite-drones-a-success/"
+          },
+          {
+            "nome": "Ynet, 21 maggio 2018",
+            "url": "https://www.ynet.co.il/articles/mobile/0,7340,L-5266905,00.html"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E076",
+        "livello": "confermato",
+        "titolo": "Scioglimento dell’A2724 e redistribuzione delle funzioni",
+        "motivazione": "Soesanto ricostruisce lo scioglimento dell’unità nel 2020 e la redistribuzione di funzioni e personale verso strutture esistenti, richiamando una testimonianza istituzionale contemporanea raccolta da ArmyInform.",
+        "fonti": [
+          {
+            "nome": "Stefan Soesanto, ETH Zürich, pp. 20–21 e nn. 91–95",
+            "url": "https://ethz.ch/content/dam/ethz/special-interest/gess/cis/center-for-securities-studies/pdfs/CSS_Cyberdefense_Report_Ukrainian_Way_of_Digital_Warfighting.pdf#page=20"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E077",
+        "livello": "confermato",
+        "titolo": "Acquisti autonomi e iniziative volontarie dal 2022",
+        "motivazione": "Berthelsen documenta acquisti di droni commerciali da parte di alcuni militari appena mobilitati, accanto ai contributi volontari. Il caso attesta più canali di acquisizione senza quantificarne l’incidenza.",
+        "fonti": [
+          {
+            "nome": "Emilie Berthelsen, Innovating at the pace of relevance, n. 21",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/14702436.2026.2692416"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E078",
+        "livello": "confermato",
+        "titolo": "Dalle prime attestazioni all’integrazione di fine 2024",
+        "motivazione": "KSE colloca nel 2022 le prime adozioni attestate nel conflitto su vasta scala. L’AARC riferisce che entro fine 2024 gli FPV erano integrati su ampia scala nelle formazioni d’assalto ucraine, sulla base di uno studio qualitativo.",
+        "fonti": [
+          {
+            "nome": "KSE Institute, novembre 2025, sezione FPV Drones",
+            "url": "https://institute.kse.ua/wp-content/uploads/2026/02/harnessing_ukraines_drone_innovations_to_advance_us_military_capabilities_eng_november_2025.pdf#page=8"
+          },
+          {
+            "nome": "Australian Army Research Centre, Drones in Modern Warfare (2024–2026)",
+            "url": "https://researchcentre.army.gov.au/library/occasional-papers/drones-modern-warfare-lessons-learnt-war-ukraine-2024-2026"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E079",
+        "livello": "plausibile",
+        "titolo": "Diffusione e nuova specializzazione istituzionale",
+        "motivazione": "Il decreto del febbraio 2024 avvia la nuova branca; l’AARC inquadra la diffusione a fine 2024. Le fonti documentano processi sovrapposti; la relazione tra diffusione e nuova specializzazione è un’interpretazione.",
+        "fonti": [
+          {
+            "nome": "Presidenza dell’Ucraina, decreto n. 51/2024",
+            "url": "https://www.president.gov.ua/documents/512024-49625"
+          },
+          {
+            "nome": "Australian Army Research Centre, Drones in Modern Warfare (2024–2026)",
+            "url": "https://researchcentre.army.gov.au/library/occasional-papers/drones-modern-warfare-lessons-learnt-war-ukraine-2024-2026"
           }
         ]
       }

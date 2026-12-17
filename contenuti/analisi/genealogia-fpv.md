@@ -81,6 +81,38 @@ immagini_inline:
     fonte: "https://commons.wikimedia.org/wiki/File:REN_6285.jpg"
     licenza: "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/"
     fit: contain
+  mastiff_iii:
+    file: /immagini/strategia/fpv/tadiran-mastiff-iii.webp
+    alt: "Un Tadiran Mastiff III esposto al Museo dell’Aeronautica israeliana."
+    didascalia: "Un Tadiran Mastiff III al museo di Hatzerim."
+    credito: "Bukvoed (conversione in WebP)"
+    fonte: "https://commons.wikimedia.org/wiki/File:Tadiran-Mastiff-III-hatzerim-1.jpg"
+    licenza: "CC BY 2.5 — https://creativecommons.org/licenses/by/2.5/"
+    fit: contain
+  produzione_uav:
+    file: /immagini/strategia/fpv/produzione-uav-ucraina-2022-2024.webp
+    alt: "Produzione ucraina per gli apparati centrali della difesa: 1.197 UAV nel 2022, 415.029 nel 2023 e circa 1,7 milioni nel 2024."
+    didascalia: "La crescita della produzione ucraina di UAV per gli apparati centrali della difesa."
+    credito: "Elaborazione grafica Frontiera su dati StateWatch"
+    fonte: "https://statewatch.org.ua/publications/novyny/oboronni-zakupivli/strong-torik-dlia-oboronnykh-vidomstv-ukrainski-kompanii-vyhotovyly-1-7-mln-droniv-tse-v-1400-raziv-bilshe-za-2022-rik-statewatch-strong/"
+    licenza: "Grafica originale Frontiera"
+    fit: contain
+  settore_uav_kse:
+    file: /immagini/strategia/fpv/settore-uav-ucraino-kse.webp
+    alt: "Tra 2020 e 2024: da 35 a 155 imprese e da 27 milioni a 2,74 miliardi di euro di ricavi nominali; nel 2024, il 41% dei ricavi alle prime cinque imprese."
+    didascalia: "Crescita e concentrazione del comparto ucraino degli UAV a duplice uso."
+    credito: "Elaborazione grafica Frontiera su dati KSE Institute"
+    fonte: "https://institute.kse.ua/wp-content/uploads/2026/06/ukraines_dual-use_sector_market_overview_and_financing_opportunities_eng_june_2026.pdf#page=11"
+    licenza: "Grafica originale Frontiera"
+    fit: contain
+  produttori_dpa:
+    file: /immagini/strategia/fpv/produttori-dpa-per-categoria.webp
+    alt: "Fornitori di droni sotto contratto con la DPA nel 2024 e fino al 16 aprile 2025: 76 complessivi, di cui 36 nella categoria FPV."
+    didascalia: "I produttori sotto contratto con la DPA per categoria."
+    credito: "Elaborazione grafica Frontiera su dati del Ministero della Difesa ucraino"
+    fonte: "https://mod.gov.ua/en/news/glib-kanievskyi-in-2024-2025-the-ministry-of-defence-allocated-uah-104-2-billion-to-ukrainian-drone-manufacturers"
+    licenza: "Grafica originale Frontiera"
+    fit: contain
 ---
 
 Tra i grandi protagonisti della guerra russo-ucraina figurano i droni FPV (*First Person View*). L'efficacia dimostrata sul campo e la portata della loro diffusione hanno richiamato l'attenzione degli apparati militari di tutto il mondo, imprimendo ulteriore impulso allo sviluppo di queste tecnologie e alla loro assimilazione nelle forze armate.
@@ -218,6 +250,8 @@ Particolarmente significativa fu in questo senso l'esperienza israeliana. Nel co
 
 Le possibilità di cui queste prime esperienze avevano dato dimostrazione avrebbero trovato, nel corso del decennio successivo, una più compiuta espressione attraverso lo **sviluppo di velivoli specificamente concepiti per la ricognizione militare**. Fra i protagonisti di questo sviluppo figurava l'ingegnere statunitense **Alvin Ellis**, trasferitosi in Israele nella seconda metà degli anni Sessanta, che aveva intravisto la possibilità di avvalersi di un apparecchio di derivazione aeromodellistica per acquisire immagini del territorio sorvolato e trasmetterle in tempo reale. L'interesse manifestato dall'azienda israeliana di elettronica Tadiran per il progetto avrebbe condotto, nel 1973, alla sperimentazione di un prototipo del velivolo da ricognizione **Mastiff**, entrato in servizio alcuni anni più tardi. Parallelamente, presso Israel Aircraft Industries (IAI) maturava lo sviluppo di un altro velivolo destinato ad assolvere analoghe funzioni, lo **Scout**. {% affV1 "FPV-E034" %}
 
+{% figura immagini_inline.mastiff_iii, "2/4", "left" %}
+
 La portata del progresso compiuto attraverso queste esperienze sarebbe emersa con particolare evidenza nel corso della **guerra del Libano del 1982**. Ancora durante la guerra dello Yom Kippur del 1973, le informazioni fotografiche acquisite attraverso i velivoli senza equipaggio di provenienza statunitense in dotazione alle forze armate israeliane divenivano disponibili soltanto in seguito al **recupero dell'apparecchio e allo sviluppo delle immagini**. Attraverso il Mastiff e lo Scout diveniva invece possibile disporre di informazioni visive sul campo di battaglia **nel corso stesso delle operazioni**. {% affV1 "FPV-E035" %}
 
 L'esperienza israeliana avrebbe suscitato notevole interesse anche presso gli apparati militari statunitensi. Dalla collaborazione fra le industrie dei due paesi maturò lo sviluppo del **Pioneer**, un velivolo derivato dallo Scout, i cui primi esemplari furono consegnati alle forze armate statunitensi nel 1986 e che avrebbe conosciuto un significativo impiego in occasione della guerra del Golfo del 1991. {% affV1 "FPV-E038" %}
@@ -281,6 +315,8 @@ L'affermazione dell'FPV a perdere aveva introdotto una particolarità nella doma
 
 Una prospettiva sulla rapidità della trasformazione industriale maturata in Ucraina è offerta dai dati raccolti dall'organizzazione indipendente StateWatch sulla produzione di velivoli senza equipaggio destinati agli apparati centrali della difesa ucraina. Dai 1.197 apparecchi prodotti nel 2022 si era passati agli oltre 415.000 del 2023, per raggiungere, nell'anno successivo, una produzione di circa 1,7 milioni di esemplari. Benché comprendano diverse famiglie di velivoli senza equipaggio, queste cifre restituiscono una misura dell'espansione industriale entro la quale si inscriveva la fortuna degli FPV. {% affV1 "FPV-E060" %}
 
+{% figura immagini_inline.produzione_uav, "4/4" %}
+
 Già alla fine del 2023 questi ultimi emergevano come oggetto di una specifica ambizione produttiva nazionale. Nel corso di una conferenza stampa tenutasi il 19 dicembre, il presidente ucraino Volodymyr Zelensky aveva annunciato l'obiettivo di produrre **un milione di droni FPV nel 2024**. {% affV1 "FPV-E053" %} La produzione avrebbe assunto dimensioni ancora maggiori: il 28 dicembre dell'anno successivo il ministero della Difesa ucraino riferiva che nel corso del 2024 erano stati fabbricati e assemblati oltre un milione e mezzo di FPV. {% affV1 "FPV-E057" %}
 
 Le prospettive produttive delineate all'indomani di questa esperienza danno un'idea di quanto rapidamente stesse mutando la concezione delle quantità di apparecchi richieste dal conflitto. Nel marzo del 2025 il ministero della Difesa stimava che l'industria ucraina disponesse della capacità necessaria alla produzione di 4,5 milioni di FPV nell'arco dell'anno, quantità attorno alla quale venivano formulati i nuovi programmi di acquisizione. {% affV1 "FPV-E061" %} Già nei primi sette mesi del 2025 l'Agenzia per gli approvvigionamenti della difesa aveva consegnato alle forze armate oltre un milione di FPV, cifra che al 24 dicembre avrebbe raggiunto i 2,4 milioni di esemplari. {% affV1 "FPV-E062" %}
@@ -297,7 +333,11 @@ La formazione di questa nuova realtà industriale si inscriveva inizialmente ent
 
 All'affermazione del nuovo settore industriale partecipavano soggetti di diversa provenienza. Accanto alle imprese di recente costituzione e alle iniziative sorte nell'ambito delle attività di sostegno alle forze armate, **anche gli apparati produttivi dell'industria militare tradizionale andavano estendendo le proprie attività a questa famiglia di velivoli**. Nel novembre del 2023, il direttore generale del gruppo industriale statale Ukroboronprom, Herman Smetanin, rendeva conto della produzione di FPV intrapresa dal gruppo sulla base di accordi di licenza stipulati con tre imprese private. La partecipazione del gruppo alla produzione di questi apparecchi rappresentava una delle espressioni dell'**incontro fra le capacità** sviluppatesi presso i nuovi soggetti industriali e quelle di cui disponeva l'industria militare preesistente. {% affV1 "FPV-E067" %}
 
+{% figura immagini_inline.produttori_dpa, "2/4", "right" %}
+
 Una particolarità dell'esperienza ucraina risiede nella **pluralità dei soggetti attraverso i quali si è realizzata l'espansione della produzione**. Nell'aprile del 2025 il ministero della Difesa riferiva dei rapporti contrattuali intrattenuti dall'Agenzia per gli approvvigionamenti della difesa con trentasei differenti produttori di FPV. {% affV1 "FPV-E068" %} Una prospettiva sulla più ampia trasformazione della struttura industriale entro la quale si inscriveva questo fenomeno è offerta da uno studio del KSE Institute pubblicato nel giugno del 2026. Fra il 2020 e il 2024 il numero di produttori attivi nel segmento dei velivoli senza equipaggio a duplice uso era passato **da trentacinque a centocinquantacinque**, mentre i ricavi complessivi del segmento erano cresciuti di **circa due ordini di grandezza.** **Alle piccole e medie imprese era ormai riconducibile oltre la metà dei ricavi** del segmento. {% affV1 "FPV-E069" %}
+
+{% figura immagini_inline.settore_uav_kse, "2/4", "right" %}
 
 La crescita delle dimensioni complessive della produzione si era dunque accompagnata, nell'esperienza ucraina, a una considerevole articolazione del tessuto imprenditoriale. Attraverso le acquisizioni pubbliche, una domanda militare di dimensioni sempre maggiori trovava espressione economica presso una pluralità di imprese, le cui attività andavano assumendo un peso crescente nell'ambito dell'industria nazionale della difesa. {% affV1 "FPV-E070" %}
 
