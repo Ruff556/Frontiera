@@ -1,7 +1,7 @@
 ---
 titolo: "FPV, genealogia di un'arma. Dall'aeromodellismo alla guerra contemporanea."
 slug: genealogia-fpv
-data: "2026-12-11"
+data: "2026-12-20"
 sezione: Strategia
 sommario: "Dall’aeromodellismo e dal drone racing alla guerra in Ucraina: una genealogia delle pratiche, delle comunità e delle istituzioni che hanno dato forma al fenomeno FPV."
 teatro: "Globale · Ucraina"
