@@ -6,8 +6,11 @@ sezione: Strategia
 sommario: "Dall’aeromodellismo e dal drone racing alla guerra in Ucraina: una genealogia delle pratiche, delle comunità e delle istituzioni che hanno dato forma al fenomeno FPV."
 teatro: "Globale · Ucraina"
 domini: [aria, droni, industria]
-sistemi_citati: []
+sistemi_citati: [Interstate TDR-1, Piper PA-30 Twin Comanche, Radioplane OQ-2A, M2-F1, Cyclops, Pilot View FPV, Bréguet-Richet Gyroplane n. 1, Keyence Gyrosaucer E-170, Draganflyer, Draganflyer III, MikroKopter, Parrot AR.Drone, DJI Phantom, Tadiran Mastiff, IAI Scout, RQ-2 Pioneer, Aeryon Scout, DJI Mavic, Aerorozvidka R18, DOT-Chain Defence, DELTA, Mission Control]
 immagine:
+  file: /immagini/strategia/fpv/copertina.webp
+  alt: "Dall'aeromodellismo e dal drone racing all'impiego militare contemporaneo degli FPV."
+  didascalia: "La genealogia degli FPV, dalle sperimentazioni sul pilotaggio remoto alla guerra contemporanea. Elaborazione grafica di Frontiera mediante IA."
 immagini_inline:
   tdr_1:
     file: /immagini/strategia/fpv/tdr-1.webp
@@ -113,6 +116,38 @@ immagini_inline:
     fonte: "https://mod.gov.ua/en/news/glib-kanievskyi-in-2024-2025-the-ministry-of-defence-allocated-uah-104-2-billion-to-ukrainian-drone-manufacturers"
     licenza: "Grafica originale Frontiera"
     fit: contain
+infobox:
+  tipo: 3
+  titolo: "Le tappe della trasformazione"
+  gruppi:
+    - titolo: "Le radici tecnologiche"
+      voci:
+        - nome: "Pilotaggio remoto"
+          descrizione: "Interstate TDR-1, 1944. Pilotaggio attraverso immagini televisive trasmesse da bordo."
+        - nome: "Aeromodellismo radiocomandato"
+          descrizione: "Sviluppo delle tecnologie e delle pratiche del volo radiocomandato a partire dagli anni Trenta."
+    - titolo: "La maturazione civile"
+      voci:
+        - nome: "Comunità FPV"
+          descrizione: "Dalle sperimentazioni degli anni Novanta alla formazione di comunità e mercati specialistici."
+        - nome: "Multirotori"
+          descrizione: "Miniaturizzazione elettronica, stabilizzazione automatica e diffusione commerciale."
+        - nome: "Drone racing"
+          descrizione: "Fra il 2014 e il 2018, affermazione e istituzionalizzazione internazionale della disciplina."
+    - titolo: "L'appropriazione militare"
+      voci:
+        - nome: "Le esperienze pionieristiche"
+          descrizione: "Croazia, Donbass e Israele: acquisizione militare di tecnologie e competenze aeromodellistiche."
+        - nome: "L'FPV a perdere"
+          descrizione: "Dal 2022, affermazione dell'FPV d'attacco nella guerra russo-ucraina."
+    - titolo: "La pervasività"
+      voci:
+        - nome: "Scala industriale"
+          descrizione: "1,1 milioni di FPV a perdere consegnati alle forze ucraine nei primi undici mesi del 2024."
+        - nome: "Specializzazione militare"
+          descrizione: "Costituzione delle Unmanned Systems Forces ucraine e del centro russo Rubikon."
+        - nome: "Integrazione informativa"
+          descrizione: "DELTA e Mission Control: aggregazione delle informazioni sul campo di battaglia e sulle attività delle unità."
 ---
 
 Tra i grandi protagonisti della guerra russo-ucraina figurano i droni FPV (*First Person View*). L'efficacia dimostrata sul campo e la portata della loro diffusione hanno richiamato l'attenzione degli apparati militari di tutto il mondo, imprimendo ulteriore impulso allo sviluppo di queste tecnologie e alla loro assimilazione nelle forze armate.
@@ -345,7 +380,7 @@ Forme in parte differenti ha assunto la trasformazione industriale maturata pres
 
 ## Le forme dell'integrazione militare
 
-Alle trasformazioni intervenute nelle forme di impiego e di produzione dei piccoli velivoli radiocomandati si accompagnavano quelle relative al loro **inquadramento nell'organizzazione militare**. Già nell'esperienza croata, lo sviluppo delle capacità di ricognizione aerea maturate attraverso le iniziative degli aeromodellisti aveva trovato una propria espressione istituzionale nella costituzione, l'11 marzo del 1993, del **280º plotone di velivoli senza equipaggio**, le cui attività di acquisizione informativa erano poste al servizio dello Stato maggiore croato. {% affV1 "FPV-E072" %}
+Alle trasformazioni intervenute nelle forme di impiego e di produzione dei piccoli velivoli radiocomandati si accompagnavano quelle relative al loro **inquadramento nell'organizzazione militare**. Già nell'esperienza croata, abbiamo osservato, lo sviluppo delle capacità di ricognizione aerea maturate attraverso le iniziative degli aeromodellisti aveva trovato una propria espressione istituzionale nella costituzione, l'11 marzo del 1993, del **280º plotone di velivoli senza equipaggio**, le cui attività di acquisizione informativa erano poste al servizio dello Stato maggiore croato. {% affV1 "FPV-E072" %}
 
 Analogamente, nell'Ucraina del 2014, attorno alle attività di Aerorozvidka andava costituendosi un **patrimonio di competenze specialistiche**, parte del quale avrebbe trovato un proprio inquadramento nell'organizzazione delle forze armate attraverso la costituzione, nel 2015, dell'unità militare **A2724**. {% affV1 "FPV-E073" %} Una diversa modalità di acquisizione militare delle competenze maturate in ambiente civile si manifestava nel 2018 presso le forze armate israeliane, attraverso il **coinvolgimento** di appassionati e piloti di droni nelle attività di contrasto agli ordigni incendiari aerotrasportati provenienti dalla Striscia di Gaza. {% affV1 "FPV-E074" %}
 
@@ -365,4 +400,18 @@ La trasformazione avrebbe investito la stessa articolazione delle forze armate u
 
 Anche presso l'apparato militare russo, alla diffusione delle capacità di impiego dei droni si accompagnava la costituzione di nuove strutture specialistiche. Nell'agosto del 2024, su disposizione del ministro della Difesa Andrej Belousov, veniva istituito il centro **Rubikon**, presso il quale trovavano espressione attività di ricerca, sperimentazione, formazione del personale e impiego militare dei sistemi senza equipaggio. {% affV1 "FPV-E083" %} Nel novembre del 2025 veniva inoltre annunciata la costituzione delle forze dei sistemi senza equipaggio (*Vojskà bespilotnych sistem*) nell'ambito delle forze armate russe. {% affV1 "FPV-E084" %}
 
-La crescente diffusione dei droni nell'organizzazione militare e il loro inquadramento organico conferivano nuove dimensioni anche alle possibilità di integrazione del **patrimonio informativo** acquisito attraverso questi strumenti. Proprio nell'ambiente di Aerorozvidka aveva avuto origine, già nel 2016, lo sviluppo del sistema DELTA, la cui introduzione nelle forze di difesa ucraine sarebbe stata approvata dal governo nel febbraio del 2023. {% affV1 "FPV-E085" %} Nell'agosto del 2024 il ministero della Difesa rendeva conto dell'ampia diffusione raggiunta dal sistema, mentre il 6 agosto dell'anno successivo veniva emanato l'ordine ministeriale relativo alla sua introduzione a tutti i livelli delle forze di difesa. {% affV1 "FPV-E086" %} La moltiplicazione dei soggetti attraverso i quali venivano esercitate le capacità di osservazione aerea si accompagnava così alla possibilità di ricondurre le informazioni da essi acquisite entro un **ambiente informativo comune all'apparato militare**. {% affV1 "FPV-E087" %}
+Se nelle prime fasi della diffusione degli FPV l'interesse delle unità terrestri era rivolto soprattutto alle nuove possibilità di osservazione e di offesa offerte da questi apparecchi, le attività delle odierne formazioni specializzate investono un campo assai più ampio. La ricognizione, l'offesa, la difesa aerea e il sostegno logistico figurano, ad esempio, fra le funzioni attribuite alle unità delle Unmanned Systems Forces ucraine. A queste si accompagnano attività rivolte allo **sviluppo delle capacità** delle formazioni stesse, **dalla sperimentazione tecnologica alla formazione del personale**. {% affV1 "FPV-E088" %} Attorno all'impiego militare dei droni si va così delineando una crescente differenziazione delle mansioni e delle competenze professionali.
+
+Un'altra dimensione della trasformazione si coglie nella crescente quantità di informazioni che, attraverso l'impiego dei droni, le diverse unità militari acquisiscono sul campo di battaglia. Quanto più si estendono e si differenziano le capacità di osservazione di cui dispone un apparato militare, tanto più acquista rilevanza la possibilità di mettere in comune le informazioni raccolte attraverso il loro esercizio.
+
+Proprio nell'ambiente di Aerorozvidka aveva avuto origine, già nel 2016, lo sviluppo del sistema **DELTA**, la cui introduzione nelle forze di difesa ucraine sarebbe stata approvata dal governo nel febbraio del 2023. {% affV1 "FPV-E085" %} Nell'agosto del 2024 il ministero della Difesa rendeva conto dell'ampia diffusione raggiunta dal sistema, mentre il 6 agosto dell'anno successivo veniva emanato l'ordine ministeriale relativo alla sua introduzione a tutti i livelli delle forze di difesa. {% affV1 "FPV-E086" %} Attraverso DELTA, le informazioni provenienti da fonti di diversa natura concorrono alla costruzione di una **rappresentazione condivisa dello spazio del conflitto**, della quale possono avvalersi formazioni che dispongono di capacità operative differenti. Le informazioni acquisite attraverso l'attività di una di queste formazioni possono così concorrere all'esercizio delle funzioni militari delle altre. {% affV1 "FPV-E087" %}
+
+Lo sviluppo del sistema ha inoltre consentito di estendere questa dimensione informativa comune alle attività svolte attraverso i sistemi senza equipaggio. Nel gennaio del 2026 il ministero della Difesa ucraino annunciava l'introduzione di *Mission Control*, un modulo dell'ecosistema digitale DELTA attraverso il quale vengono documentate le attività delle unità di droni. Già il 26 marzo dello stesso anno il ministero riferiva del suo impiego presso tutti i corpi d'armata e i raggruppamenti di forze. {% affV1 "FPV-E089" %} Al patrimonio delle informazioni acquisite attraverso i droni si aggiunge così quello delle **informazioni relative al loro stesso impiego**, attraverso le quali è possibile condurre analisi sistematiche delle attività delle diverse unità e dalle quali possono essere informate anche le successive decisioni di approvvigionamento. {% affV1 "FPV-E090" %}
+
+### L'orizzonte dell'FPV
+
+Dall'ambiente aeromodellistico a una delle componenti fondamentali delle capacità di difesa ucraine, il drone FPV ha ormai acquisito un proprio posto nella storia militare. La pervasività raggiunta sul campo di battaglia dalle capacità di osservazione e di offesa esercitate attraverso i droni ha suscitato un interesse che investe oggi lo sviluppo delle dottrine militari ben oltre i confini del conflitto russo-ucraino.
+
+Al di là delle capacità di cui gli FPV hanno già dato dimostrazione, nella loro diffusione possiamo scorgere alcune delle prospettive verso le quali si orienta lo sviluppo delle tecnologie militari. Da una parte, la possibilità di **allontanare progressivamente il personale** dal luogo in cui si esercita l'azione militare, attraverso il ricorso a sistemi controllati a distanza. Dall'altra, quella di affidare a questi stessi sistemi, attraverso il progresso delle tecnologie di automazione, una **parte crescente delle attività oggi esercitate dall'uomo.**
+
+Si delinea così la prospettiva di una trasformazione dello stesso ruolo dell'essere umano nell'esercizio delle funzioni militari: **sempre meno coinvolto nell'esecuzione materiale dell'azione, ma investito delle decisioni che la governano.**
