@@ -1083,6 +1083,174 @@
             "url": "https://researchcentre.army.gov.au/library/occasional-papers/drones-modern-warfare-lessons-learnt-war-ukraine-2024-2026"
           }
         ]
+      },
+      {
+        "id": "FPV-E080",
+        "livello": "confermato",
+        "titolo": "Le prime compagnie del programma Army of Drones",
+        "motivazione": "Il ministero ucraino della Trasformazione digitale colloca nel marzo 2023 la formazione delle prime compagnie dedicate nel quadro di Army of Drones. La fonte riguarda l’istituzione delle formazioni, non la diffusione del mezzo nel resto dell’esercito.",
+        "fonti": [
+          {
+            "nome": "Ministero della Trasformazione digitale, comunicato del 2023 sul programma Army of Drones",
+            "url": "https://thedigital.gov.ua/news/army/armiya-droniv-ukomplektuvala-8-novikh-udarnikh-rot-bpla-viyskovi-otrimali-pikapi-ta-bezpilotniki"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E081",
+        "livello": "confermato",
+        "titolo": "La costituzione delle Unmanned Systems Forces ucraine",
+        "motivazione": "Il decreto presidenziale n. 51/2024 del 6 febbraio dispone l’avvio del percorso. Il 3 settembre la Rada annuncia l’approvazione della legge che inserisce le forze dei sistemi senza equipaggio nella struttura delle forze armate.",
+        "fonti": [
+          {
+            "nome": "Presidenza ucraina, decreto 51/2024",
+            "url": "https://www.president.gov.ua/documents/512024-49625"
+          },
+          {
+            "nome": "Verkhovna Rada, annuncio del 3 settembre 2024",
+            "url": "https://www.rada.gov.ua/news/razom/253082.html"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E082",
+        "livello": "confermato",
+        "titolo": "Riorganizzazione istituzionale delle formazioni ucraine",
+        "motivazione": "La comunicazione di ottobre 2025 attesta il passaggio da reggimenti a brigate per K‑2 e Nemesis. La presentazione istituzionale delle USF conferma la denominazione delle formazioni citate nella stesura e la loro presenza nell’articolazione della componente nel 2026.",
+        "fonti": [
+          {
+            "nome": "ArmyInform, comunicazione istituzionale del 5 ottobre 2025",
+            "url": "https://armyinform.com.ua/en/2025/10/05/from-regiments-to-brigades-the-unmanned-systems-forces-grouping-is-bulking-up/"
+          },
+          {
+            "nome": "Unmanned Systems Forces, presentazione istituzionale",
+            "url": "https://usforces.army/en/about-us"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E083",
+        "livello": "confermato",
+        "titolo": "Istituzione del centro russo Rubikon",
+        "motivazione": "La nota del ministero russo riprodotta da GlobalSecurity colloca l’istituzione nell’agosto 2024 e la riconduce a una disposizione del ministro. La ricostruzione ECFR corrobora il mese e inquadra il centro come sede di formazione e sperimentazione.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa russo, comunicato dell’11 ottobre 2024 riprodotto da GlobalSecurity",
+            "url": "https://www.globalsecurity.org/wmd/library/news/russia/2024/10/russia-241011-russia-mod02.htm"
+          },
+          {
+            "nome": "ECFR, The bear’s new claws, 2026",
+            "url": "https://ecfr.eu/wp-content/uploads/2026/12/The-bears-new-claws-Russias-military-after-Ukraine.pdf#page=6"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E084",
+        "livello": "confermato",
+        "titolo": "Annuncio delle forze russe dei sistemi senza equipaggio",
+        "motivazione": "Il 12 novembre 2025 TASS riporta la dichiarazione pubblica del vicecapo della nuova componente. La data attesta l’annuncio pubblico; il grado di attuazione dichiarato esula dalla proposizione.",
+        "fonti": [
+          {
+            "nome": "TASS, dichiarazione del 12 novembre 2025",
+            "url": "https://tass.com/defense/2042371/amp"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E085",
+        "livello": "confermato",
+        "titolo": "Origini di DELTA e introduzione governativa",
+        "motivazione": "Soesanto riconduce i primi sviluppi ad Aerorozvidka dal 2015; NATO ACT attesta il lavoro del Centro per l’innovazione dal 2016. La cronologia documenta uno sviluppo già in corso almeno nel 2016. Il governo approvò l’introduzione del sistema il 4 febbraio 2023.",
+        "fonti": [
+          {
+            "nome": "Stefan Soesanto, CSS–ETH Zürich, introduzione",
+            "url": "https://css.ethz.ch/en/publications/risk-and-resilience-reports/details.html?id=%2Ft%2Fh%2Fe%2Fu%2Fthe_ukrainian_way_of_digital_warfighting"
+          },
+          {
+            "nome": "NATO ACT, ricostruzione istituzionale del 2024",
+            "url": "https://www.act.nato.int/article/delta-system-cwix/"
+          },
+          {
+            "nome": "Gabinetto dei ministri ucraino, 4 febbraio 2023",
+            "url": "https://www.kmu.gov.ua/en/news/uriad-ukhvalyv-rishennia-shchodo-zaprovadzhennia-systemy-delta-v-sylakh-oborony"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E086",
+        "livello": "confermato",
+        "titolo": "Diffusione dichiarata e formalizzazione di DELTA",
+        "motivazione": "Il ministero riferiva già nell’agosto 2024 un uso ampio del sistema. Il comunicato del 6 agosto 2025 presenta l’ordine relativo all’introduzione a tutti i livelli: un passaggio di formalizzazione di una diffusione avviata in precedenza.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino, 26 agosto 2024",
+            "url": "https://mod.gov.ua/en/news/rustem-umerov-the-delta-system-led-to-the-destruction-of-enemy-equipment-valued-at-more-than-15-billion"
+          },
+          {
+            "nome": "Ministero della Difesa ucraino, 6 agosto 2025",
+            "url": "https://mod.gov.ua/en/news/the-delta-combat-system-has-been-deployed-across-all-levels-of-defence-forces-of-ukraine"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E087",
+        "livello": "plausibile",
+        "titolo": "DELTA e la condivisione delle informazioni",
+        "motivazione": "Le descrizioni pubbliche attestano l’integrazione di informazioni eterogenee in una rappresentazione comune. Il significato organizzativo che il testo ne ricava è una sintesi interpretativa; le fonti non misurano il contributo specifico degli FPV.",
+        "fonti": [
+          {
+            "nome": "NATO ACT, presentazione di DELTA a CWIX24",
+            "url": "https://www.act.nato.int/article/delta-system-cwix/"
+          },
+          {
+            "nome": "Gabinetto dei ministri ucraino, decisione del 4 febbraio 2023",
+            "url": "https://www.kmu.gov.ua/en/news/uriad-ukhvalyv-rishennia-shchodo-zaprovadzhennia-systemy-delta-v-sylakh-oborony"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E088",
+        "livello": "plausibile",
+        "titolo": "Pluralità delle funzioni istituzionali delle USF",
+        "motivazione": "La presentazione ufficiale descrive un ventaglio di funzioni e comprende la formazione e lo sviluppo tecnologico. Si tratta delle USF nel loro complesso: la fonte sostiene il repertorio dichiarato della componente, ma non una comparazione omogenea con le prime unità terrestri né una differenziazione delle mansioni misurata per i soli FPV.",
+        "fonti": [
+          {
+            "nome": "Unmanned Systems Forces, presentazione istituzionale",
+            "url": "https://usforces.army/en/about-us"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E089",
+        "livello": "confermato",
+        "titolo": "Introduzione e diffusione dichiarata di Mission Control",
+        "motivazione": "Il 23 gennaio 2026 il ministero annuncia l’ordine di lancio. Il 26 marzo riferisce che personale di tutti i corpi e raggruppamenti utilizza il modulo. Il secondo comunicato descrive la copertura per formazione, senza quantificare l’adozione fra le singole unità.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino, 23 gennaio 2026",
+            "url": "https://mod.gov.ua/en/news/mykhailo-fedorov-signs-order-to-launch-mission-control-drone-command-and-control-system-in-delta"
+          },
+          {
+            "nome": "Ministero della Difesa ucraino, 26 marzo 2026",
+            "url": "https://mod.gov.ua/en/news/two-months-since-the-launch-of-mission-control-within-the-delta-ecosystem-the-system-is-now-operational-across-all-corps-and-force-groupings"
+          }
+        ]
+      },
+      {
+        "id": "FPV-E090",
+        "livello": "plausibile",
+        "titolo": "Documentazione delle attività e ricadute sugli acquisti",
+        "motivazione": "Il ministero presenta l’analisi dei dati documentati come una possibilità del sistema e, nel consuntivo del primo semestre 2026, include Mission Control fra più fonti alla base del nuovo approccio agli acquisti. Il contributo del singolo modulo alle decisioni non è isolabile.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino, 6 marzo 2026",
+            "url": "https://mod.gov.ua/en/news/over-150-000-digital-reports-mission-control-system-simplifies-drone-operations-control"
+          },
+          {
+            "nome": "Ministero della Difesa ucraino, consuntivo del primo semestre 2026",
+            "url": "https://mod.gov.ua/en/news/drone-contracts-totaling-more-than-uah-333-billion-signed-for-the-military-in-the-first-half-of-the-year"
+          }
+        ]
       }
     ]
   }
