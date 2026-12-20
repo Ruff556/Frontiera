@@ -76,14 +76,6 @@ immagini_inline:
     fonte: "https://commons.wikimedia.org/wiki/File:WMCH_Drone.jpg"
     licenza: "CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/"
     fit: contain
-  racing_pilots:
-    file: /immagini/strategia/fpv/racing-pilots.webp
-    alt: "Due piloti con visori e radiocomandi durante una competizione di drone racing."
-    didascalia: "Piloti di drone racing con visori FPV, 2018."
-    credito: "Slakteriitis (ridimensionamento e conversione in WebP)"
-    fonte: "https://commons.wikimedia.org/wiki/File:REN_6285.jpg"
-    licenza: "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/"
-    fit: contain
   mastiff_iii:
     file: /immagini/strategia/fpv/tadiran-mastiff-iii.webp
     alt: "Un Tadiran Mastiff III esposto al Museo dell’Aeronautica israeliana."
@@ -269,8 +261,6 @@ Parallelamente allo sviluppo dei circuiti commerciali procedeva l'assimilazione 
 
 Il processo di istituzionalizzazione della disciplina avrebbe trovato un'ulteriore espressione nel novembre del 2018, con lo svolgimento a Shenzhen, in Cina, del primo **campionato mondiale di drone racing della FAI**, al quale presero parte 128 concorrenti. Ad aggiudicarsi il titolo fu il quindicenne australiano Rudi Browning. {% affV1 "FPV-E031" %}
 
-{% figura immagini_inline.racing_pilots, "2/4", "right" %}
-
 A poco più di un decennio dalla formazione delle prime comunità dedite al volo in prima persona, attorno all'FPV si era dunque costituito un ambiente sportivo di dimensioni internazionali, nel quale si intrecciavano l'attività delle associazioni aeromodellistiche, gli interessi dell'industria, le iniziative degli organizzatori privati e quelle delle grandi istituzioni dello sport aeronautico.
 
 ## L'invenzione di altre funzioni
@@ -390,7 +380,7 @@ L'invasione del febbraio del 2022 avrebbe profondamente mutato le dimensioni di 
 
 Entro queste circostanze si inscriveva anche la diffusione degli FPV suicidi. Alla progressiva estensione delle capacità di osservazione esercitate attraverso i piccoli droni si accompagnava quella di una capacità offensiva direttamente disponibile alle unità terrestri. Ancora circoscritto nel 2022, l'impiego degli FPV derivati dai droni da competizione avrebbe assunto nel volgere di pochi anni una dimensione pervasiva, trovando espressione, entro la fine del 2024, in un'**estesa integrazione di questi apparecchi presso le formazioni d'assalto ucraine**. {% affV1 "FPV-E078" %}
 
-La diffusione di queste capacità avrebbe costituito a sua volta la premessa di ulteriori trasformazioni dell'organizzazione militare. **La costituzione di strutture specialistiche si andava ora realizzando in un apparato militare entro il quale le possibilità di impiego dei piccoli velivoli senza equipaggio avevano già trovato un'espressione largamente diffusa.** {% affV1 "FPV-E079" %}
+**Le strutture specialistiche prendevano forma mentre l’uso dei piccoli velivoli senza equipaggio si diffondeva nelle formazioni ordinarie.** {% affV1 "FPV-E079" %}
 
 ### La specializzazione nella pervasività
 
@@ -400,11 +390,11 @@ La trasformazione avrebbe investito la stessa articolazione delle forze armate u
 
 Anche presso l'apparato militare russo, alla diffusione delle capacità di impiego dei droni si accompagnava la costituzione di nuove strutture specialistiche. Nell'agosto del 2024, su disposizione del ministro della Difesa Andrej Belousov, veniva istituito il centro **Rubikon**, presso il quale trovavano espressione attività di ricerca, sperimentazione, formazione del personale e impiego militare dei sistemi senza equipaggio. {% affV1 "FPV-E083" %} Nel novembre del 2025 veniva inoltre annunciata la costituzione delle forze dei sistemi senza equipaggio (*Vojskà bespilotnych sistem*) nell'ambito delle forze armate russe. {% affV1 "FPV-E084" %}
 
-Se nelle prime fasi della diffusione degli FPV l'interesse delle unità terrestri era rivolto soprattutto alle nuove possibilità di osservazione e di offesa offerte da questi apparecchi, le attività delle odierne formazioni specializzate investono un campo assai più ampio. La ricognizione, l'offesa, la difesa aerea e il sostegno logistico figurano, ad esempio, fra le funzioni attribuite alle unità delle Unmanned Systems Forces ucraine. A queste si accompagnano attività rivolte allo **sviluppo delle capacità** delle formazioni stesse, **dalla sperimentazione tecnologica alla formazione del personale**. {% affV1 "FPV-E088" %} Attorno all'impiego militare dei droni si va così delineando una crescente differenziazione delle mansioni e delle competenze professionali.
+La specializzazione investiva anche il modo in cui si formava il personale e si sviluppavano nuove competenze. La presentazione istituzionale delle Unmanned Systems Forces ucraine attribuisce alla componente nel suo insieme, accanto ai compiti operativi, funzioni di **formazione e sviluppo tecnologico**. {% affV1 "FPV-E088" %}
 
 Un'altra dimensione della trasformazione si coglie nella crescente quantità di informazioni che, attraverso l'impiego dei droni, le diverse unità militari acquisiscono sul campo di battaglia. Quanto più si estendono e si differenziano le capacità di osservazione di cui dispone un apparato militare, tanto più acquista rilevanza la possibilità di mettere in comune le informazioni raccolte attraverso il loro esercizio.
 
-Proprio nell'ambiente di Aerorozvidka aveva avuto origine, già nel 2016, lo sviluppo del sistema **DELTA**, la cui introduzione nelle forze di difesa ucraine sarebbe stata approvata dal governo nel febbraio del 2023. {% affV1 "FPV-E085" %} Nell'agosto del 2024 il ministero della Difesa rendeva conto dell'ampia diffusione raggiunta dal sistema, mentre il 6 agosto dell'anno successivo veniva emanato l'ordine ministeriale relativo alla sua introduzione a tutti i livelli delle forze di difesa. {% affV1 "FPV-E086" %} Attraverso DELTA, le informazioni provenienti da fonti di diversa natura concorrono alla costruzione di una **rappresentazione condivisa dello spazio del conflitto**, della quale possono avvalersi formazioni che dispongono di capacità operative differenti. Le informazioni acquisite attraverso l'attività di una di queste formazioni possono così concorrere all'esercizio delle funzioni militari delle altre. {% affV1 "FPV-E087" %}
+Il sistema **DELTA** era in sviluppo nell’ambiente di Aerorozvidka almeno dal 2016. Nel febbraio del 2023 il governo ne approvò l’introduzione nelle forze di difesa ucraine. {% affV1 "FPV-E085" %} Nell'agosto del 2024 il ministero della Difesa rendeva conto dell'ampia diffusione raggiunta dal sistema, mentre il 6 agosto dell'anno successivo veniva emanato l'ordine ministeriale relativo alla sua introduzione a tutti i livelli delle forze di difesa. {% affV1 "FPV-E086" %} Attraverso DELTA, le informazioni provenienti da fonti di diversa natura concorrono alla costruzione di una **rappresentazione condivisa dello spazio del conflitto**, della quale possono avvalersi formazioni che dispongono di capacità operative differenti. Le informazioni acquisite attraverso l'attività di una di queste formazioni possono così concorrere all'esercizio delle funzioni militari delle altre. {% affV1 "FPV-E087" %}
 
 Lo sviluppo del sistema ha inoltre consentito di estendere questa dimensione informativa comune alle attività svolte attraverso i sistemi senza equipaggio. Nel gennaio del 2026 il ministero della Difesa ucraino annunciava l'introduzione di *Mission Control*, un modulo dell'ecosistema digitale DELTA attraverso il quale vengono documentate le attività delle unità di droni. Già il 26 marzo dello stesso anno il ministero riferiva del suo impiego presso tutti i corpi d'armata e i raggruppamenti di forze. {% affV1 "FPV-E089" %} Al patrimonio delle informazioni acquisite attraverso i droni si aggiunge così quello delle **informazioni relative al loro stesso impiego**, attraverso le quali è possibile condurre analisi sistematiche delle attività delle diverse unità e dalle quali possono essere informate anche le successive decisioni di approvvigionamento. {% affV1 "FPV-E090" %}
 
