@@ -431,6 +431,454 @@
             "url": "https://www.csis.org/analysis/land-domain-lessons-russia-ukraine-conflict-focus"
           }
         ]
+      },
+      {
+        "id": "CA-E027",
+        "livello": "plausibile",
+        "titolo": "Composizione e disponibilità di personale dei BTG nel 2022",
+        "motivazione": "CSIS, Ground Operations, ricostruisce il divario tra organizzazione prevista e consistenza reale dei BTG impiegati nel 2022. Kofman e Lee confermano la carenza di personale e il rapporto squilibrato fra veicoli e fanteria. Le stime sono retrospettive e non costituiscono un censimento uniforme di tutte le formazioni.",
+        "fonti": [
+          {
+            "nome": "Seth G. Jones, CSIS, Russia’s Ill-Fated Invasion of Ukraine, Ground Operations",
+            "url": "https://www.csis.org/analysis/russias-ill-fated-invasion-ukraine-lessons-modern-warfare",
+            "data": "2022-06-01"
+          },
+          {
+            "nome": "Michael Kofman e Rob Lee, Not Built for Purpose: The Russian Military’s Ill-Fated Force Design, War on the Rocks",
+            "url": "https://warontherocks.com/not-built-for-purpose-the-russian-militarys-ill-fated-force-design/",
+            "data": "2022-06-02"
+          }
+        ]
+      },
+      {
+        "id": "CA-E028",
+        "livello": "plausibile",
+        "titolo": "Limiti organizzativi della componente meccanizzata nelle operazioni del 2022",
+        "motivazione": "La ricostruzione di Kofman e Lee documenta le difficoltà delle formazioni russe a operare nel 2022, anche in ambiente urbano, e riconduce parte dei problemi alla composizione della forza. CSIS offre riscontro sul carattere organizzativo di queste difficoltà. Il giudizio si riferisce a quella fase storica; non isola quantitativamente il contributo di ciascuna componente.",
+        "fonti": [
+          {
+            "nome": "Michael Kofman e Rob Lee, Not Built for Purpose: The Russian Military’s Ill-Fated Force Design, War on the Rocks",
+            "url": "https://warontherocks.com/not-built-for-purpose-the-russian-militarys-ill-fated-force-design/",
+            "data": "2022-06-02"
+          },
+          {
+            "nome": "Seth G. Jones, CSIS, Russia’s Ill-Fated Invasion of Ukraine, Ground Operations",
+            "url": "https://www.csis.org/analysis/russias-ill-fated-invasion-ukraine-lessons-modern-warfare",
+            "data": "2022-06-01"
+          }
+        ]
+      },
+      {
+        "id": "CA-E029",
+        "livello": "plausibile",
+        "titolo": "Logoramento e cambio d'impiego corazzato nella campagna orientale del 2022",
+        "motivazione": "RUSI, pp. 39–40, ricostruisce il cambiamento delle funzioni della componente corazzata russa nella primavera–estate 2022; Kofman e Lee e il CSIS documentano la carenza di personale nelle formazioni russe. La concatenazione proposta nell'articolo è interpretativa: le fonti non ripartiscono numericamente le perdite dei carri per fattore.",
+        "fonti": [
+          {
+            "nome": "Zabrodskyi, Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons in Conventional Warfighting",
+            "url": "https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf",
+            "data": "2022-11-30"
+          },
+          {
+            "nome": "Seth G. Jones, CSIS, Russia’s Ill-Fated Invasion of Ukraine, Ground Operations",
+            "url": "https://www.csis.org/analysis/russias-ill-fated-invasion-ukraine-lessons-modern-warfare",
+            "data": "2022-06-01"
+          }
+        ]
+      },
+      {
+        "id": "CA-E030",
+        "livello": "plausibile",
+        "titolo": "Logoramento e costituzione di nuove formazioni ucraine",
+        "motivazione": "RUSI, luglio 2024, pp. 9–13, descrive l'eredità delle campagne del 2022 per le forze ucraine e le esigenze organizzative emerse nella preparazione delle operazioni successive. La testimonianza si basa anche su dati dello Stato maggiore ucraino non integralmente pubblici.",
+        "fonti": [
+          {
+            "nome": "Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons from Ukraine’s Offensive Operations, 2022–23",
+            "url": "https://static.rusi.org/lessons-learned-ukraine-offensive-2022-23.pdf",
+            "data": "2024-07-18"
+          }
+        ]
+      },
+      {
+        "id": "CA-E031",
+        "livello": "confermato",
+        "titolo": "Le esigenze materiali espresse da Zalužnyj e precisate da Reznikov",
+        "motivazione": "L'intervista del 15 dicembre 2022 è riprodotta da Ukrainska Pravda; il 20 dicembre Interfax-Ukraine riporta la precisazione di Reznikov circa la finalità della richiesta. L'indicatore certifica l'attribuzione storica delle dichiarazioni, non l'effettiva correttezza della previsione formulata dai protagonisti.",
+        "fonti": [
+          {
+            "nome": "Valerij Zalužnyj, intervista a The Economist, riprodotta da Ukrainska Pravda",
+            "url": "https://www.pravda.com.ua/eng/news/2022/12/15/7380873/",
+            "data": "2022-12-15"
+          },
+          {
+            "nome": "Interfax-Ukraine, dichiarazione di Oleksij Reznikov",
+            "url": "https://en.interfax.com.ua/news/general/879537.html",
+            "data": "2022-12-20"
+          }
+        ]
+      },
+      {
+        "id": "CA-E032",
+        "livello": "confermato",
+        "titolo": "Le decisioni occidentali di fornitura del gennaio 2023",
+        "motivazione": "La dichiarazione congiunta Biden–Scholz del 5 gennaio, il comunicato britannico del 14 gennaio e le dichiarazioni ufficiali tedesca e statunitense del 25 gennaio attestano i quattro distinti annunci riportati nel testo. Si tratta di impegni politici e programmi di fornitura, da distinguere dalle date delle consegne.",
+        "fonti": [
+          {
+            "nome": "Dichiarazione congiunta Biden–Scholz, American Presidency Project",
+            "url": "https://www.presidency.ucsb.edu/documents/joint-press-statement-following-call-between-the-president-joe-biden-and-the-chancellor",
+            "data": "2023-01-05"
+          },
+          {
+            "nome": "Governo britannico, PM accelerates Ukraine support ahead of anniversary of Putin’s war",
+            "url": "https://www.gov.uk/government/news/pm-accelerates-ukraine-support-ahead-of-anniversary-of-putins-war",
+            "data": "2023-01-14"
+          },
+          {
+            "nome": "Governo federale tedesco, annuncio di fornitura dei Leopard 2",
+            "url": "https://www.bundesregierung.de/breg-de/aktuelles/bundesregierung-kuendigt-lieferung-von-leopard-2-panzern-an-die-ukraine-an-2160236.pdf",
+            "data": "2023-01-25"
+          },
+          {
+            "nome": "Joe Biden, Remarks on Security Assistance to Ukraine, GovInfo",
+            "url": "https://www.govinfo.gov/content/pkg/DCPD-202300051/pdf/DCPD-202300051.pdf",
+            "data": "2023-01-25"
+          }
+        ]
+      },
+      {
+        "id": "CA-E033",
+        "livello": "confermato",
+        "titolo": "Le priorità pubblicamente espresse da Zelensky nel gennaio 2023",
+        "motivazione": "Il discorso ufficiale del 25 gennaio annuncia l'esistenza della coalizione internazionale e individua espressamente la rapidità della formazione, della fornitura e l'entità delle risorse come questioni centrali. Si documenta la posizione espressa dal presidente in quella data.",
+        "fonti": [
+          {
+            "nome": "Presidenza ucraina, discorso del 25 gennaio 2023",
+            "url": "https://www.president.gov.ua/en/news/mayemo-sformuvati-takij-tankovij-kulak-svobodi-pislya-udariv-80621",
+            "data": "2023-01-25"
+          }
+        ]
+      },
+      {
+        "id": "CA-E034",
+        "livello": "confermato",
+        "titolo": "Le differenti date di acquisizione dei mezzi occidentali",
+        "motivazione": "Il ministero britannico certifica il 27 marzo il completamento della formazione e il ritorno degli equipaggi; la conferma tedesca delle consegne dei 18 Leopard è riportata da Janes a fine marzo; il discorso presidenziale ucraino del 25 settembre attesta l'arrivo dei primi Abrams. Non si presume che la consegna coincida con l'effettivo impiego operativo.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa britannico, Ukrainian tank crews complete Challenger 2 training in UK",
+            "url": "https://www.gov.uk/government/news/ukrainian-tank-crews-complete-challenger-2-training-in-uk",
+            "data": "2023-03-27"
+          },
+          {
+            "nome": "Janes, conferma del Ministero della Difesa tedesco delle consegne Leopard 2A6",
+            "url": "https://www.janes.com/defence-intelligence-insights/defence-news/land/ukraine-conflict-leopard-2a6-and-challenger-2-mbts-delivered-to-kyiv"
+          },
+          {
+            "nome": "Presidenza ucraina, discorso del 25 settembre 2023",
+            "url": "https://www.president.gov.ua/en/news/najkrashe-shob-mi-mogli-viroblyati-peredovi-zrazki-zbroyi-sh-85885",
+            "data": "2023-09-25"
+          }
+        ]
+      },
+      {
+        "id": "CA-E035",
+        "livello": "confermato",
+        "titolo": "Le dodici brigate contemplate nel piano del 2023",
+        "motivazione": "RUSI, luglio 2024, sintesi e p. 16, ricostruisce un piano originario che contemplava dodici brigate, in una configurazione corazzata e meccanizzata, e attribuisce rilievo all'esperienza di Kharkiv nel processo di pianificazione. È la scala contemplata nel progetto, non quella degli impieghi effettivi. Le tre brigate di sostegno previste dalla descrizione dettagliata non sono tutte esplicitamente classificate per tipologia nella stessa pagina.",
+        "fonti": [
+          {
+            "nome": "Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons from Ukraine’s Offensive Operations, 2022–23",
+            "url": "https://static.rusi.org/lessons-learned-ukraine-offensive-2022-23.pdf",
+            "data": "2024-07-18"
+          }
+        ]
+      },
+      {
+        "id": "CA-E036",
+        "livello": "confermato",
+        "titolo": "La mobilitazione russa annunciata nel settembre 2022",
+        "motivazione": "La presidenza russa conserva la dichiarazione di Šojgu del 28 ottobre, pubblicata anche in traduzione. CNA e SWP attestano la successione degli annunci e la natura del numero di 300.000 richiamati. La cifra fu comunicata dal governo; non equivale a verifica indipendente delle disponibilità effettive. La conclusione della campagna di reclutamento annunciata a ottobre non implica la revoca giuridica del decreto.",
+        "fonti": [
+          {
+            "nome": "Presidenza russa, incontro con il ministro della Difesa del 28 ottobre 2022, copia GlobalSecurity",
+            "url": "https://www.globalsecurity.org/wmd/library/news/russia/2022/10/russia-221028-kremlin01.htm",
+            "data": "2022-10-28"
+          },
+          {
+            "nome": "CNA, Russian Military Mobilization During the Ukraine War: Evolution, Methods and Net Impact, pp. 36–37",
+            "url": "https://www.cna.org/reports/2024/10/Russian-Military-Mobilization-During-the-Ukraine-War.pdf#page=42"
+          },
+          {
+            "nome": "Stiftung Wissenschaft und Politik, How Russia Is Recruiting for the Long War",
+            "url": "https://www.swp-berlin.org/en/publication/how-russia-is-recruiting-for-the-long-war"
+          }
+        ]
+      },
+      {
+        "id": "CA-E037",
+        "livello": "confermato",
+        "titolo": "Trasformazione organizzativa delle formazioni russe",
+        "motivazione": "La ricostruzione Carnegie dell'8 ottobre 2024 attesta cambiamenti nell'organizzazione dei reparti già dall'estate 2022; la ricerca RUSI del maggio 2023 descrive la differenziazione funzionale della fanteria osservata all'epoca. Le due analisi corroborano l'esistenza del mutamento organizzativo, con variazioni tra reparti e periodi.",
+        "fonti": [
+          {
+            "nome": "Michael Kofman, Carnegie Endowment, Assessing Russian Military Adaptation in 2023",
+            "url": "https://carnegieendowment.org/research/2024/10/assessing-russian-military-adaptation-in-2023",
+            "data": "2024-10-08"
+          },
+          {
+            "nome": "Watling e Reynolds, RUSI, Meatgrinder: Russian Tactics in the Second Year of Its Invasion of Ukraine",
+            "url": "https://www.rusi.org/explore-our-research/publications/special-resources/meatgrinder-russian-tactics-second-year-its-invasion-ukraine",
+            "data": "2023-05-19"
+          }
+        ]
+      },
+      {
+        "id": "CA-E038",
+        "livello": "confermato",
+        "titolo": "Le perdite corazzate nella campagna di Vuhledar",
+        "motivazione": "ISW, 9 febbraio 2023, documenta perdite di mezzi nella campagna mediante riprese pubblicate all'epoca. Carnegie ricostruisce retrospettivamente le sconfitte russe e il concorso di diversi fattori nel periodo in esame; RUSI, luglio 2024, inquadra Vuhledar nella più ampia offensiva invernale. Non è attribuita una quota delle perdite a una specifica arma; la mancata conquista riguarda la campagna del 2023.",
+        "fonti": [
+          {
+            "nome": "ISW/Critical Threats, Russian Offensive Campaign Assessment, 9 febbraio 2023",
+            "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-february-9-2023",
+            "data": "2023-02-09"
+          },
+          {
+            "nome": "Michael Kofman, Carnegie Endowment, Assessing Russian Military Adaptation in 2023",
+            "url": "https://carnegieendowment.org/research/2024/10/assessing-russian-military-adaptation-in-2023",
+            "data": "2024-10-08"
+          },
+          {
+            "nome": "Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons from Ukraine’s Offensive Operations, 2022–23",
+            "url": "https://static.rusi.org/lessons-learned-ukraine-offensive-2022-23.pdf",
+            "data": "2024-07-18"
+          }
+        ]
+      },
+      {
+        "id": "CA-E039",
+        "livello": "confermato",
+        "titolo": "La composizione del parco russo secondo IISS",
+        "motivazione": "Nel discorso di presentazione del Military Balance del febbraio 2023, John Chipman stima le perdite e la riduzione del parco delle famiglie di carri citate nell'articolo, e discute l'impatto della ricostituzione sulle disponibilità. Il dato vale come stima IISS esplicitamente attribuita, non come consuntivo ufficiale o misura indipendentemente replicata.",
+        "fonti": [
+          {
+            "nome": "John Chipman, IISS, Military Balance 2023 launch event remarks",
+            "url": "https://www.iiss.org/online-analysis/online-analysis/2023/02/john-chipmans-military-balance-launch-event-remarks/",
+            "data": "2023-02-15"
+          }
+        ]
+      },
+      {
+        "id": "CA-E040",
+        "livello": "confermato",
+        "titolo": "Il mutato rilievo del sostegno di fuoco russo",
+        "motivazione": "RUSI, Meatgrinder, Armour, p. 15, individua il maggiore rilievo del sostegno di fuoco e il più raro ricorso ai carri per tentativi di sfondamento, menzionando espressamente anche le famiglie più risalenti citate nell'articolo. La descrizione si riferisce al periodo osservato e non definisce una quota statistica di impieghi.",
+        "fonti": [
+          {
+            "nome": "Watling e Reynolds, RUSI, Meatgrinder, p. 15 (copia Australian Army)",
+            "url": "https://cove.army.gov.au/sites/default/files/2024-03/Report-RUSI-Meatgrinder%2C%20Russian%20tactics%20in%20the%20second%20year%20of%20its%20invasion%20of%20Ukraine-2023%20copy.pdf",
+            "data": "2023-05-19"
+          }
+        ]
+      },
+      {
+        "id": "CA-E041",
+        "livello": "confermato",
+        "titolo": "Estensione stimata delle opere difensive russe nel giugno 2023",
+        "motivazione": "CSIS, 9 giugno 2023, How Are Russia’s Defenses Organized?, valuta la dimensione complessiva delle fortificazioni in circa 2.000 km, dei quali circa 1.000 ricadenti in Ucraina. La misura è un'approssimazione storica riferita al sistema osservato nel 2023 e non implica continuità assoluta né censimento di tutte le mine.",
+        "fonti": [
+          {
+            "nome": "Jones, Palmer e Bermudez, CSIS, Ukraine’s Offensive Operations: Shifting the Offense-Defense Balance",
+            "url": "https://www.csis.org/analysis/ukraines-offensive-operations-shifting-offense-defense-balance",
+            "data": "2023-06-09"
+          }
+        ]
+      },
+      {
+        "id": "CA-E042",
+        "livello": "confermato",
+        "titolo": "Sviluppo delle capacità russe di osservazione e artiglieria",
+        "motivazione": "La sintesi di Meatgrinder del maggio 2023 descrive un processo di integrazione delle capacità di osservazione e delle altre componenti a partire dalle difficoltà incontrate nella campagna precedente. La proposizione concerne la valutazione retrospettiva attribuita agli autori, su testimonianze e osservazioni contemporanee, senza una misura indipendente della sua efficacia.",
+        "fonti": [
+          {
+            "nome": "Watling e Reynolds, RUSI, Meatgrinder: Russian Tactics in the Second Year of Its Invasion of Ukraine",
+            "url": "https://www.rusi.org/explore-our-research/publications/special-resources/meatgrinder-russian-tactics-second-year-its-invasion-ukraine",
+            "data": "2023-05-19"
+          }
+        ]
+      },
+      {
+        "id": "CA-E043",
+        "livello": "confermato",
+        "titolo": "Obiettivi e concezione generale dell'offensiva ucraina del 2023",
+        "motivazione": "RUSI, luglio 2024, p. 16, e CSIS, ottobre 2023, Defense Dominance, sostengono la ricostruzione storica del progetto offensivo, della partecipazione delle formazioni corazzate e della finalità territoriale. Il progetto riferito nelle fonti non coincide con l'esecuzione dell'offensiva.",
+        "fonti": [
+          {
+            "nome": "Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons from Ukraine’s Offensive Operations, 2022–23",
+            "url": "https://static.rusi.org/lessons-learned-ukraine-offensive-2022-23.pdf",
+            "data": "2024-07-18"
+          },
+          {
+            "nome": "Jones, McCabe e Palmer, CSIS, Seizing the Initiative in Ukraine: Waging War in a Defense Dominant World",
+            "url": "https://www.csis.org/analysis/seizing-initiative-ukraine-waging-war-defense-dominant-world",
+            "data": "2023-10-12"
+          }
+        ]
+      },
+      {
+        "id": "CA-E044",
+        "livello": "confermato",
+        "titolo": "Divario fra le risorse previste e quelle disponibili all'avvio dell'offensiva",
+        "motivazione": "RUSI, luglio 2024, sintesi e pp. 13–16, documenta insufficienze e ritardi nelle consegne, limitazioni della preparazione delle nuove formazioni e l'impiego di reparti con diverso grado di esperienza. Si tratta di una ricostruzione attribuita agli autori, in collaborazione con lo Stato maggiore ucraino.",
+        "fonti": [
+          {
+            "nome": "Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons from Ukraine’s Offensive Operations, 2022–23",
+            "url": "https://static.rusi.org/lessons-learned-ukraine-offensive-2022-23.pdf",
+            "data": "2024-07-18"
+          }
+        ]
+      },
+      {
+        "id": "CA-E045",
+        "livello": "confermato",
+        "titolo": "Perdite documentate di mezzi occidentali nella prima fase dell'offensiva",
+        "motivazione": "RUSI, luglio 2024, p. 20, ricostruisce l'andamento iniziale delle operazioni e richiama documentazione contemporanea sulle perdite di mezzi occidentali. Le immagini pubblicate il 9 giugno attestano la presenza di esempi di tali perdite. La documentazione visuale non stabilisce un bilancio complessivo né distingue sempre l'esito temporaneo da quello definitivo.",
+        "fonti": [
+          {
+            "nome": "Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons from Ukraine’s Offensive Operations, 2022–23",
+            "url": "https://static.rusi.org/lessons-learned-ukraine-offensive-2022-23.pdf",
+            "data": "2024-07-18"
+          },
+          {
+            "nome": "The War Zone, documentazione fotografica delle perdite materiali ucraine del giugno 2023",
+            "url": "https://www.twz.com/russia-has-destroyed-its-first-ukrainian-bradley-fighting-vehicles",
+            "data": "2023-06-09"
+          }
+        ]
+      },
+      {
+        "id": "CA-E046",
+        "livello": "plausibile",
+        "titolo": "Pluralità delle condizioni che contribuirono alle perdite dell'offensiva",
+        "motivazione": "CSIS, 12 ottobre 2023, Defense Dominance e introduzione, documenta l'interazione di più fattori materiali e di capacità nel corso della campagna storica. RUSI esamina la stessa vicenda retrospettivamente. Le fonti supportano un concorso di condizioni, senza isolare il contributo delle singole categorie citate.",
+        "fonti": [
+          {
+            "nome": "Jones, McCabe e Palmer, CSIS, Seizing the Initiative in Ukraine: Waging War in a Defense Dominant World",
+            "url": "https://www.csis.org/analysis/seizing-initiative-ukraine-waging-war-defense-dominant-world",
+            "data": "2023-10-12"
+          },
+          {
+            "nome": "Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons from Ukraine’s Offensive Operations, 2022–23",
+            "url": "https://static.rusi.org/lessons-learned-ukraine-offensive-2022-23.pdf",
+            "data": "2024-07-18"
+          }
+        ]
+      },
+      {
+        "id": "CA-E047",
+        "livello": "confermato",
+        "titolo": "La valutazione di RUSI sulla protezione del personale",
+        "motivazione": "Stormbreak, sintesi del 4 settembre 2023, descrive la dissociazione osservata tra perdite materiali e perdite di personale nei veicoli forniti dagli alleati. È la valutazione attribuita agli autori. Non contiene una comparazione rappresentativa e controllata per tipo di veicolo o un tasso generale di sopravvivenza.",
+        "fonti": [
+          {
+            "nome": "Watling e Reynolds, RUSI, Stormbreak: Fighting Through Russian Defences in Ukraine’s 2023 Offensive",
+            "url": "https://www.rusi.org/explore-our-research/publications/special-resources/stormbreak-fighting-through-russian-defences-ukraines-2023-offensive",
+            "data": "2023-09-04"
+          }
+        ]
+      },
+      {
+        "id": "CA-E048",
+        "livello": "plausibile",
+        "titolo": "Mutamento della scala delle attività e degli esiti territoriali nel 2023",
+        "motivazione": "RUSI, Stormbreak e Preliminary Lessons, documenta il mutamento delle modalità storiche d'impiego e delle perdite riportate; CSIS confronta i ritmi di acquisizione territoriale delle campagne. L'interpretazione integra rapporti che descrivono grandezze differenti e non consente di quantificare la riduzione delle perdite attribuibile esclusivamente alla nuova forma d'impiego.",
+        "fonti": [
+          {
+            "nome": "Watling e Reynolds, RUSI, Stormbreak: Fighting Through Russian Defences in Ukraine’s 2023 Offensive",
+            "url": "https://www.rusi.org/explore-our-research/publications/special-resources/stormbreak-fighting-through-russian-defences-ukraines-2023-offensive",
+            "data": "2023-09-04"
+          },
+          {
+            "nome": "Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons from Ukraine’s Offensive Operations, 2022–23",
+            "url": "https://static.rusi.org/lessons-learned-ukraine-offensive-2022-23.pdf",
+            "data": "2024-07-18"
+          },
+          {
+            "nome": "Jones, McCabe e Palmer, CSIS, Seizing the Initiative in Ukraine: Waging War in a Defense Dominant World",
+            "url": "https://www.csis.org/analysis/seizing-initiative-ukraine-waging-war-defense-dominant-world",
+            "data": "2023-10-12"
+          }
+        ]
+      },
+      {
+        "id": "CA-E049",
+        "livello": "confermato",
+        "titolo": "Divergenza fra formazione e dimensione degli impieghi",
+        "motivazione": "RUSI, luglio 2024, p. 20 (PDF p. 23), attesta che in alcuni casi azioni di scala compagnia coinvolsero elementi di sostegno provenienti da fino a tre brigate. Il passo documenta la divergenza fra la scala dell'azione e l'affiliazione organizzativa degli elementi coinvolti, senza descriverne la frequenza complessiva.",
+        "fonti": [
+          {
+            "nome": "Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons from Ukraine’s Offensive Operations, 2022–23",
+            "url": "https://static.rusi.org/lessons-learned-ukraine-offensive-2022-23.pdf#page=23",
+            "data": "2024-07-18"
+          }
+        ]
+      },
+      {
+        "id": "CA-E050",
+        "livello": "confermato",
+        "titolo": "Robotyne, annuncio e stima CSIS della progressione territoriale",
+        "motivazione": "Ukrainska Pravda del 28 agosto riproduce la dichiarazione della viceministra Hanna Maliar. CSIS, 12 ottobre 2023, Southern Front, quantifica in circa 90 m al giorno la progressione media osservata fra inizio giugno e fine agosto nel settore. L'estensione di territorio interessata è una grandezza complessiva, non una velocità dei carri.",
+        "fonti": [
+          {
+            "nome": "Ukrainska Pravda, dichiarazione di Hanna Maliar sulla liberazione di Robotyne",
+            "url": "https://www.pravda.com.ua/eng/news/2023/08/28/7417351/",
+            "data": "2023-08-28"
+          },
+          {
+            "nome": "Jones, McCabe e Palmer, CSIS, Seizing the Initiative in Ukraine: Waging War in a Defense Dominant World",
+            "url": "https://www.csis.org/analysis/seizing-initiative-ukraine-waging-war-defense-dominant-world",
+            "data": "2023-10-12"
+          }
+        ]
+      },
+      {
+        "id": "CA-E051",
+        "livello": "confermato",
+        "titolo": "Esito territoriale generale dell'offensiva del 2023",
+        "motivazione": "RUSI, luglio 2024, ricostruzione della campagna e conclusioni, documenta il progressivo esaurimento della capacità offensiva e il mancato conseguimento dell'obiettivo territoriale generale del piano. La constatazione riguarda la campagna del 2023, senza attribuzione monocausale.",
+        "fonti": [
+          {
+            "nome": "Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons from Ukraine’s Offensive Operations, 2022–23",
+            "url": "https://static.rusi.org/lessons-learned-ukraine-offensive-2022-23.pdf",
+            "data": "2024-07-18"
+          }
+        ]
+      },
+      {
+        "id": "CA-E052",
+        "livello": "confermato",
+        "titolo": "La diagnosi di Zalužnyj sulla guerra di posizione",
+        "motivazione": "Nel novembre 2023 Zalužnyj presenta una diagnosi multidimensionale della guerra di posizione, esaminando i cinque ambiti generali ricordati nel testo. Il saggio, conservato dal National Security Archive, documenta la posizione dell'autore; non certifica l'efficacia delle soluzioni da lui prospettate.",
+        "fonti": [
+          {
+            "nome": "Valerii Zaluzhnyi, Modern Positional Warfare and How to Win in It, copia National Security Archive",
+            "url": "https://nsarchive.gwu.edu/document/32129-24-zaluzhny-modern-positional-warfare-and-how-win-i-t-economist-website",
+            "data": "2023-11-01"
+          }
+        ]
+      },
+      {
+        "id": "CA-E053",
+        "livello": "confermato",
+        "titolo": "L'effetto politico dei risultati di Kharkiv",
+        "motivazione": "RUSI, luglio 2024, pp. 9–10, attribuisce esplicitamente ai risultati di Kharkiv, rilevanti e superiori alle aspettative ucraine, un effetto sulla disponibilità dei partner a sostenere nuove operazioni offensive. Si tratta di una ricostruzione storica degli autori, non di una misurazione indipendente del contributo di ogni singolo evento alle singole decisioni.",
+        "fonti": [
+          {
+            "nome": "Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons from Ukraine’s Offensive Operations, 2022–23",
+            "url": "https://static.rusi.org/lessons-learned-ukraine-offensive-2022-23.pdf",
+            "data": "2024-07-18"
+          }
+        ]
       }
     ]
   }
