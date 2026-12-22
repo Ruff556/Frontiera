@@ -1,0 +1,437 @@
+{
+  "versione": 1,
+  "dataset": "carro-armato-guerra-ucraina",
+  "ambiti": {
+    "contenuti/analisi/carro-armato-guerra-ucraina.md": [
+      {
+        "id": "CA-E001",
+        "livello": "confermato",
+        "titolo": "Il convoglio russo in immagini Maxar",
+        "motivazione": "Military Times conserva la stima attribuita a Maxar del 28 febbraio 2022, rivista da circa 17 a quasi 40 miglia sulla base di ulteriori immagini, pari approssimativamente a 64 km. Didascalie e classificazioni descrivono una colonna mista di veicoli da combattimento, artiglieria e mezzi di sostegno; non consentono di ricavare il numero di carri. La misura riguarda l'estensione stimata, non la distanza dalla capitale.",
+        "fonti": [
+          {
+            "nome": "Maxar Technologies, immagini e stima riprodotte da Military Times, 28 febbraio 2022",
+            "url": "https://www.militarytimes.com/flashpoints/ukraine/2022/02/28/russian-military-inching-toward-kyiv-satellite-images-show/",
+            "data": "2022-02-28"
+          }
+        ]
+      },
+      {
+        "id": "CA-E002",
+        "livello": "confermato",
+        "titolo": "La consistenza corazzata della forza d'invasione russa",
+        "motivazione": "RUSI, sezione II, Armour, p. 17: gli autori riportano 2.800 carri classificati come pronti al combattimento nella forza d'invasione, con un conteggio separato delle forze filorusse del Donbas. Il dato vale come ricostruzione esplicitamente attribuita, non come inventario nazionale o conteggio indipendente; le basi documentarie dello Stato maggiore ucraino non sono integralmente pubbliche.",
+        "fonti": [
+          {
+            "nome": "Zabrodskyi, Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons in Conventional Warfighting",
+            "url": "https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf",
+            "data": "2022-11-30"
+          }
+        ]
+      },
+      {
+        "id": "CA-E003",
+        "livello": "confermato",
+        "titolo": "Carri ucraini e precedente del Donbas",
+        "motivazione": "RUSI, Armour, p. 17: circa 900 carri e una trentina di battaglioni all'inizio dell'invasione, distribuiti anche in unità di diversa natura. Il rapporto colloca la diversificazione delle funzioni corazzate negli anni 2014–2022, documenta l'impiego indiretto già prebellico e distingue il ruolo di riserva contemplato dalla pianificazione dal suo esercizio effettivo. Si tratta di una ricostruzione attribuita allo stesso rapporto dell'indicatore precedente.",
+        "fonti": [
+          {
+            "nome": "Zabrodskyi, Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons in Conventional Warfighting",
+            "url": "https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf",
+            "data": "2022-11-30"
+          }
+        ]
+      },
+      {
+        "id": "CA-E004",
+        "livello": "plausibile",
+        "titolo": "Il progetto iniziale dell'invasione e la componente corazzata",
+        "motivazione": "La ricostruzione RUSI della pianificazione iniziale documenta l'aspettativa di una campagna rapida; il quadro cronologico AARC distingue il primo tentativo di occupazione della capitale dal successivo concentramento ad est. L'importanza della componente corazzata nel progetto deriva dalla lettura congiunta dell'organizzazione delle forze e degli obiettivi; non è una stima del suo contributo isolato.",
+        "fonti": [
+          {
+            "nome": "RUSI, Preliminary Lessons in Conventional Warfighting, sintesi e nota metodologica",
+            "url": "https://www.rusi.org/explore-our-research/publications/special-resources/preliminary-lessons-conventional-warfighting-russias-invasion-ukraine-february-july-2022",
+            "data": "2022-11-30"
+          },
+          {
+            "nome": "Australian Army Research Centre, Spotlight Brief 2/22, sintesi",
+            "url": "https://researchcentre.army.gov.au/library/strategic-analysis/spotlight-briefs/spotlight-brief-2/22",
+            "data": "2022-06-30"
+          }
+        ]
+      },
+      {
+        "id": "CA-E005",
+        "livello": "plausibile",
+        "titolo": "Differenze territoriali nella prima campagna",
+        "motivazione": "Il quadro retrospettivo AARC di febbraio–aprile descrive esiti geografici differenti. CSIS, Ground Operations, documenta i condizionamenti del territorio e le difficoltà associate alla campagna nelle regioni settentrionali. Le fonti supportano il concorso di condizioni ambientali e organizzative, senza ripartire il contributo di ciascuna.",
+        "fonti": [
+          {
+            "nome": "Australian Army Research Centre, An Operational Overview of the Russian Invasion of Ukraine February–June 2022, Spotlight Brief 2/22",
+            "url": "https://researchcentre.army.gov.au/sites/default/files/spotlight_brief_2-22_operational_overview_of_the_russian_invasion.pdf",
+            "data": "2022-06-30"
+          },
+          {
+            "nome": "Seth G. Jones, CSIS, Russia’s Ill-Fated Invasion of Ukraine, Ground Operations",
+            "url": "https://www.csis.org/analysis/russias-ill-fated-invasion-ukraine-lessons-modern-warfare",
+            "data": "2022-06-01"
+          }
+        ]
+      },
+      {
+        "id": "CA-E006",
+        "livello": "confermato",
+        "titolo": "La pluralità dei sistemi anticarro a disposizione dell'Ucraina",
+        "motivazione": "RUSI, sezione II, dati sull'armamento anticarro all'inizio del 2022, attesta la compresenza di dotazioni nazionali e sistemi ricevuti dall'estero. CSIS, Ground Operations, conferma nell'analisi storica l'impiego dei sistemi menzionati nel testo. L'evidenza riguarda disponibilità e presenza documentata, non prestazioni comparative.",
+        "fonti": [
+          {
+            "nome": "Zabrodskyi, Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons in Conventional Warfighting",
+            "url": "https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf",
+            "data": "2022-11-30"
+          },
+          {
+            "nome": "Seth G. Jones, CSIS, Russia’s Ill-Fated Invasion of Ukraine, Ground Operations",
+            "url": "https://www.csis.org/analysis/russias-ill-fated-invasion-ukraine-lessons-modern-warfare",
+            "data": "2022-06-01"
+          }
+        ]
+      },
+      {
+        "id": "CA-E007",
+        "livello": "plausibile",
+        "titolo": "Il ruolo delle formazioni di fanteria nel contrasto alla prima offensiva",
+        "motivazione": "CSIS, Ground Operations, documenta la partecipazione della fanteria ucraina dotata di armamento anticarro nelle campagne settentrionali del 2022. RUSI evidenzia contestualmente il rilievo di più componenti nella resistenza ucraina. L'inferenza relativa all'ampliamento delle capacità delle formazioni leggere è circoscritta a quell'esperienza storica; manca una misura autonoma dell'effetto.",
+        "fonti": [
+          {
+            "nome": "Seth G. Jones, CSIS, Russia’s Ill-Fated Invasion of Ukraine, Ground Operations",
+            "url": "https://www.csis.org/analysis/russias-ill-fated-invasion-ukraine-lessons-modern-warfare",
+            "data": "2022-06-01"
+          },
+          {
+            "nome": "RUSI, Preliminary Lessons in Conventional Warfighting, sintesi e nota metodologica",
+            "url": "https://www.rusi.org/explore-our-research/publications/special-resources/preliminary-lessons-conventional-warfighting-russias-invasion-ukraine-february-july-2022",
+            "data": "2022-11-30"
+          }
+        ]
+      },
+      {
+        "id": "CA-E008",
+        "livello": "confermato",
+        "titolo": "Mine antiveicolo nei primi mesi dell'invasione",
+        "motivazione": "Human Rights Watch, 15 giugno 2022, documenta impieghi di mine antiveicolo da parte di entrambi gli eserciti. Si tratta di una distinzione di categoria importante: il documento separa esplicitamente tale dato dalla propria valutazione sulle mine antipersona. La relazione con la limitazione del movimento ha qui valore descrittivo, senza letture quantitative o indicazioni d'impiego.",
+        "fonti": [
+          {
+            "nome": "Human Rights Watch, Ukraine: Russian Landmine Use Endangers Civilians",
+            "url": "https://www.hrw.org/news/2022/06/15/ukraine-russian-landmine-use-endangers-civilians",
+            "data": "2022-06-15"
+          },
+          {
+            "nome": "Human Rights Watch, Background Briefing on Landmine Use in Ukraine",
+            "url": "https://www.hrw.org/news/2022/06/15/background-briefing-landmine-use-ukraine",
+            "data": "2022-06-15"
+          }
+        ]
+      },
+      {
+        "id": "CA-E009",
+        "livello": "confermato",
+        "titolo": "Il contributo dell'artiglieria nel 2022 secondo RUSI",
+        "motivazione": "La sintesi del rapporto RUSI del 30 novembre 2022 attribuisce un ruolo importante a due brigate d'artiglieria nella difesa di Kyiv e riferisce parità nel volume di fuoco per il primo mese e mezzo, nonostante la maggiore consistenza complessiva russa. Il dato è quello riportato dagli autori sulla base di testimonianze e documenti ucraini non integralmente accessibili.",
+        "fonti": [
+          {
+            "nome": "RUSI, Preliminary Lessons in Conventional Warfighting, sintesi e nota metodologica",
+            "url": "https://www.rusi.org/explore-our-research/publications/special-resources/preliminary-lessons-conventional-warfighting-russias-invasion-ukraine-february-july-2022",
+            "data": "2022-11-30"
+          }
+        ]
+      },
+      {
+        "id": "CA-E010",
+        "livello": "confermato",
+        "titolo": "La 1ª brigata carri nella difesa di Chernihiv",
+        "motivazione": "AARC, Spotlight Brief 2/22, p. 16, registra esplicitamente il contributo della 1ª brigata carri e delle forze di difesa territoriale alla difesa di Chernihiv. La proposizione riguarda la partecipazione storica della formazione, non una quantificazione del contributo dei singoli carri.",
+        "fonti": [
+          {
+            "nome": "Australian Army Research Centre, An Operational Overview of the Russian Invasion of Ukraine February–June 2022, Spotlight Brief 2/22",
+            "url": "https://researchcentre.army.gov.au/sites/default/files/spotlight_brief_2-22_operational_overview_of_the_russian_invasion.pdf",
+            "data": "2022-06-30"
+          }
+        ]
+      },
+      {
+        "id": "CA-E011",
+        "livello": "confermato",
+        "titolo": "Sistemi senza equipaggio nella prima fase del 2022",
+        "motivazione": "La ricostruzione CNAS, Introduction e sezioni cronologiche, attesta gli impieghi dei sistemi citati nell'articolo e il ruolo dell'osservazione aerea nelle prime fasi del conflitto; RUSI documenta inoltre la presenza di UAV nell'apparato di osservazione ucraino già da prima dell'invasione. Il repertorio audiovisivo esaminato da CNAS è selettivo e inadatto a misurare l'efficacia complessiva.",
+        "fonti": [
+          {
+            "nome": "Stacie Pettyjohn, CNAS, Evolution Not Revolution: Drone Warfare in Russia's 2022 Invasion of Ukraine",
+            "url": "https://www.cnas.org/publications/reports/evolution-not-revolution",
+            "data": "2024-02-08"
+          },
+          {
+            "nome": "Zabrodskyi, Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons in Conventional Warfighting",
+            "url": "https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf",
+            "data": "2022-11-30"
+          }
+        ]
+      },
+      {
+        "id": "CA-E012",
+        "livello": "plausibile",
+        "titolo": "Difficoltà logistiche e conservazione della capacità corazzata",
+        "motivazione": "CSIS, Ground Operations, ricostruisce le difficoltà materiali e organizzative incontrate dalle formazioni russe; RUSI le inquadra nel divario fra il progetto militare iniziale e l'andamento della campagna. Le fonti descrivono un concorso di fattori e non quantificano in maniera distinta le perdite dipendenti dalle diverse cause.",
+        "fonti": [
+          {
+            "nome": "Seth G. Jones, CSIS, Russia’s Ill-Fated Invasion of Ukraine, Ground Operations",
+            "url": "https://www.csis.org/analysis/russias-ill-fated-invasion-ukraine-lessons-modern-warfare",
+            "data": "2022-06-01"
+          },
+          {
+            "nome": "RUSI, Preliminary Lessons in Conventional Warfighting, sintesi e nota metodologica",
+            "url": "https://www.rusi.org/explore-our-research/publications/special-resources/preliminary-lessons-conventional-warfighting-russias-invasion-ukraine-february-july-2022",
+            "data": "2022-11-30"
+          }
+        ]
+      },
+      {
+        "id": "CA-E013",
+        "livello": "confermato",
+        "titolo": "Abbandoni e acquisizione di mezzi nella prima campagna",
+        "motivazione": "CSIS documenta nel quadro della fase iniziale la presenza di mezzi abbandonati; il repertorio visuale Oryx distingue esemplari distrutti, danneggiati, abbandonati e catturati. Le categorie visuali attestano casi osservati; non identificano la causa di ogni singolo abbandono, né l'immediato ritorno in servizio dei mezzi catturati.",
+        "fonti": [
+          {
+            "nome": "Seth G. Jones, CSIS, Russia’s Ill-Fated Invasion of Ukraine, Ground Operations",
+            "url": "https://www.csis.org/analysis/russias-ill-fated-invasion-ukraine-lessons-modern-warfare",
+            "data": "2022-06-01"
+          },
+          {
+            "nome": "Oryx, Attack On Europe: Documenting Russian Equipment Losses During the Russian Invasion of Ukraine, repertorio aggiornato",
+            "url": "https://www.oryxspioenkop.com/2022/02/attack-on-europe-documenting-equipment.html"
+          }
+        ]
+      },
+      {
+        "id": "CA-E014",
+        "livello": "confermato",
+        "titolo": "Conclusione della campagna del nord",
+        "motivazione": "AARC, sintesi e introduzione, individua nell'inizio di aprile 2022 la conclusione della prima fase, caratterizzata dal tentativo russo di occupare Kyiv e altre località, e descrive la nuova centralità del Donbas. RUSI ricostruisce la stessa transizione. Il riposizionamento della componente corazzata è oggetto della sezione successiva.",
+        "fonti": [
+          {
+            "nome": "Australian Army Research Centre, Spotlight Brief 2/22, sintesi",
+            "url": "https://researchcentre.army.gov.au/library/strategic-analysis/spotlight-briefs/spotlight-brief-2/22",
+            "data": "2022-06-30"
+          },
+          {
+            "nome": "RUSI, Preliminary Lessons in Conventional Warfighting, sintesi e nota metodologica",
+            "url": "https://www.rusi.org/explore-our-research/publications/special-resources/preliminary-lessons-conventional-warfighting-russias-invasion-ukraine-february-july-2022",
+            "data": "2022-11-30"
+          }
+        ]
+      },
+      {
+        "id": "CA-E015",
+        "livello": "confermato",
+        "titolo": "Condizioni ereditate dalla prima campagna nel Donbas",
+        "motivazione": "RUSI, ricostruzione della campagna orientale, e AARC documentano la concentrazione delle operazioni nell'est e la persistenza delle conseguenze materiali e umane della campagna del nord. Il quadro non implica un bilancio esaustivo degli effettivi effettivamente disponibili.",
+        "fonti": [
+          {
+            "nome": "Zabrodskyi, Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons in Conventional Warfighting",
+            "url": "https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf",
+            "data": "2022-11-30"
+          },
+          {
+            "nome": "Australian Army Research Centre, An Operational Overview of the Russian Invasion of Ukraine February–June 2022, Spotlight Brief 2/22",
+            "url": "https://researchcentre.army.gov.au/sites/default/files/spotlight_brief_2-22_operational_overview_of_the_russian_invasion.pdf",
+            "data": "2022-06-30"
+          }
+        ]
+      },
+      {
+        "id": "CA-E016",
+        "livello": "plausibile",
+        "titolo": "Mutamento del peso relativo delle componenti russe nel Donbas",
+        "motivazione": "La ricostruzione di RUSI per la primavera–estate 2022, pp. 39–40, descrive il mutamento dell'impiego e l'accresciuto rilievo dell'artiglieria; CSIS rileva i problemi organizzativi e di disponibilità di personale delle formazioni russe. Il giudizio storico è qualitativo, senza una serie comparabile delle consistenze e delle attività.",
+        "fonti": [
+          {
+            "nome": "Zabrodskyi, Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons in Conventional Warfighting",
+            "url": "https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf",
+            "data": "2022-11-30"
+          },
+          {
+            "nome": "Seth G. Jones, CSIS, Russia’s Ill-Fated Invasion of Ukraine, Ground Operations",
+            "url": "https://www.csis.org/analysis/russias-ill-fated-invasion-ukraine-lessons-modern-warfare",
+            "data": "2022-06-01"
+          }
+        ]
+      },
+      {
+        "id": "CA-E017",
+        "livello": "confermato",
+        "titolo": "Il rapporto di volume di fuoco nel giugno 2022",
+        "motivazione": "RUSI riporta che in giugno il volume di fuoco russo superava quello ucraino di circa dieci volte; la sintesi collega il mutamento alle scorte di munizioni. Il dato si riferisce al volume di fuoco secondo la ricostruzione degli autori, non al numero di sistemi, al rapporto di efficacia né a ogni singolo teatro.",
+        "fonti": [
+          {
+            "nome": "RUSI, Preliminary Lessons in Conventional Warfighting, sintesi e nota metodologica",
+            "url": "https://www.rusi.org/explore-our-research/publications/special-resources/preliminary-lessons-conventional-warfighting-russias-invasion-ukraine-february-july-2022",
+            "data": "2022-11-30"
+          }
+        ]
+      },
+      {
+        "id": "CA-E018",
+        "livello": "confermato",
+        "titolo": "Diversificazione dell'impiego dei carri russi nel Donbas",
+        "motivazione": "RUSI, pp. 39–40, colloca già nella primavera–estate del 2022 il cambiamento delle funzioni dei carri russi, includendo il sostegno di fuoco e l'impiego indiretto. L'attestazione è narrativa e retrospettiva. Non fornisce una distribuzione statistica delle missioni o una data uniforme per tutte le formazioni.",
+        "fonti": [
+          {
+            "nome": "Zabrodskyi, Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons in Conventional Warfighting",
+            "url": "https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf",
+            "data": "2022-11-30"
+          }
+        ]
+      },
+      {
+        "id": "CA-E019",
+        "livello": "plausibile",
+        "titolo": "Sviluppo delle capacità di osservazione dei due eserciti",
+        "motivazione": "CNAS, parte cronologica, descrive come l'osservazione mediante UAV fosse presente da prima dell'invasione e divenisse progressivamente più diffusa nelle forze russe e ucraine, compresi i prodotti commerciali. RUSI documenta il precedente ucraino. Le fonti non consentono di ricavare volumi di impiego regionali o una misura del loro contributo distinto alle perdite di mezzi.",
+        "fonti": [
+          {
+            "nome": "Stacie Pettyjohn, CNAS, Evolution Not Revolution, sezioni cronologiche",
+            "url": "https://s3.us-east-1.amazonaws.com/files.cnas.org/documents/CNAS-Report-Defense-Ukraine-Drones-Final.pdf",
+            "data": "2024-02-08"
+          },
+          {
+            "nome": "Zabrodskyi, Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons in Conventional Warfighting",
+            "url": "https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf",
+            "data": "2022-11-30"
+          }
+        ]
+      },
+      {
+        "id": "CA-E020",
+        "livello": "confermato",
+        "titolo": "Dichiarazione polacca sulle prime consegne di carri",
+        "motivazione": "Il resoconto della Cancelleria del Presidente della Repubblica ricorda l'intervista di Duda nella prima metà del 2022; il rendiconto governativo, §17.2, precisa giugno, oltre 240 carri della famiglia menzionata. Il prospetto omogeneo del §17.1 contabilizza invece 240 carri trasferiti gratuitamente nell'intero 2022. Il testo sostiene correttamente la dichiarazione attribuita: le due cifre non vanno confuse con un consuntivo riconciliato.",
+        "fonti": [
+          {
+            "nome": "Cancelleria del Presidente della Repubblica di Polonia, Polska pomoc dla Ukrainy",
+            "url": "https://www.prezydent.pl/kancelaria/archiwum/andrzej-duda/aktualnosci/wydarzenia/polska-pomoc-dla-ukrainy-plen,93620",
+            "data": "2025-02-23"
+          },
+          {
+            "nome": "Cancelleria del Primo ministro polacco, Polish Aid to Ukraine 2022–2023, §§17.1–17.2",
+            "url": "https://www.gov.pl/attachment/556e0f43-5642-461c-96c6-8efad5df1ed2#page=29"
+          }
+        ]
+      },
+      {
+        "id": "CA-E021",
+        "livello": "confermato",
+        "titolo": "L'introduzione dei sistemi d'artiglieria statunitensi nell'estate 2022",
+        "motivazione": "La ricostruzione U.S. Army War College, cap. 1, p. 7, data le prime consegne di HIMARS a giugno 2022. CRS, novembre 2022, distingue l'assistenza iniziale dalle successive forniture d'artiglieria e rileva l'ampliamento delle risorse disponibili all'Ucraina. L'evidenza è storica e non quantifica l'effetto esclusivo del singolo sistema.",
+        "fonti": [
+          {
+            "nome": "Nagl e Hackett (a cura di), U.S. Army War College, A Long, Hard Year: Russia-Ukraine War Lessons Learned 2023, cap. 1, p. 7",
+            "url": "https://media.defense.gov/2026/Jan/12/2003855345/-1/-1/0/20260112_NAGL-HACKETT_RUSSIA-UKRAINEWAR2023_ONLINE_FINAL.PDF#page=41"
+          },
+          {
+            "nome": "Congressional Research Service, Ukrainian Military Performance and Outlook, IF12150, 3 novembre 2022",
+            "url": "https://www.everycrsreport.com/files/2022-11-03_IF12150_275b6f8fc17485ebaf1c9306c5f9d07fb4058d20.pdf",
+            "data": "2022-11-03"
+          }
+        ]
+      },
+      {
+        "id": "CA-E022",
+        "livello": "plausibile",
+        "titolo": "La controffensiva di Kherson",
+        "motivazione": "RUSI, luglio 2024, pp. 7–10, ricostruisce la controffensiva di Kherson nel quadro delle due offensive ucraine del 2022. CRS descrive il sostegno russo e le difficoltà della campagna. Il nesso fra pressione militare e deterioramento delle condizioni di sostegno della presenza russa è una ricostruzione multicausale, non una misura dell'apporto di ciascun sistema.",
+        "fonti": [
+          {
+            "nome": "Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons from Ukraine’s Offensive Operations, 2022–23",
+            "url": "https://static.rusi.org/lessons-learned-ukraine-offensive-2022-23.pdf",
+            "data": "2024-07-18"
+          },
+          {
+            "nome": "Andrew S. Bowen, Congressional Research Service, Russia’s War in Ukraine: Military and Intelligence Aspects, R47068, ed. 14 settembre 2023",
+            "url": "https://www.everycrsreport.com/files/2023-09-14_R47068_67e2d7cc937b02c44b855e09331513dc0ea52bbb.pdf",
+            "data": "2023-09-14"
+          }
+        ]
+      },
+      {
+        "id": "CA-E023",
+        "livello": "confermato",
+        "titolo": "La controffensiva di Kharkiv",
+        "motivazione": "CRS, Kharkiv Offensive, registra espressamente la partecipazione di carri e altri mezzi corazzati alle formazioni dell'offensiva ucraina di settembre 2022 e le condizioni del ripiegamento russo. RUSI, luglio 2024, pp. 7–10, pone la campagna in relazione con quella contemporanea di Kherson. Il rilievo dei carri non costituisce una quantificazione del loro apporto individuale.",
+        "fonti": [
+          {
+            "nome": "Andrew S. Bowen, Congressional Research Service, Russia’s War in Ukraine: Military and Intelligence Aspects, R47068, ed. 14 settembre 2023",
+            "url": "https://www.everycrsreport.com/files/2023-09-14_R47068_67e2d7cc937b02c44b855e09331513dc0ea52bbb.pdf",
+            "data": "2023-09-14"
+          },
+          {
+            "nome": "Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons from Ukraine’s Offensive Operations, 2022–23",
+            "url": "https://static.rusi.org/lessons-learned-ukraine-offensive-2022-23.pdf",
+            "data": "2024-07-18"
+          }
+        ]
+      },
+      {
+        "id": "CA-E024",
+        "livello": "confermato",
+        "titolo": "Mezzi catturati e possibilità di ripristino",
+        "motivazione": "Washington Post documenta visivamente esempi di mezzi russi abbandonati durante il ripiegamento di settembre 2022. CRS, novembre 2022, riconosce in termini generali il ruolo del recupero e delle riparazioni nell'alleviare le carenze materiali ucraine; RUSI, luglio 2024, p. 13 n. 35, registra le catture quale canale di acquisizione. Le fonti non stabiliscono quale quota dei mezzi catturati a Kharkiv fosse immediatamente impiegabile.",
+        "fonti": [
+          {
+            "nome": "Washington Post, verifica visiva dei mezzi abbandonati durante il ripiegamento russo da Kharkiv",
+            "url": "https://www.washingtonpost.com/investigations/2022/09/13/russia-retreat-abandoned-weapons-izyum/",
+            "data": "2022-09-13"
+          },
+          {
+            "nome": "Congressional Research Service, Ukrainian Military Performance and Outlook, IF12150, 3 novembre 2022",
+            "url": "https://www.everycrsreport.com/files/2022-11-03_IF12150_275b6f8fc17485ebaf1c9306c5f9d07fb4058d20.pdf",
+            "data": "2022-11-03"
+          },
+          {
+            "nome": "Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons from Ukraine’s Offensive Operations, 2022–23",
+            "url": "https://static.rusi.org/lessons-learned-ukraine-offensive-2022-23.pdf",
+            "data": "2024-07-18"
+          }
+        ]
+      },
+      {
+        "id": "CA-E025",
+        "livello": "confermato",
+        "titolo": "Il diverso ritmo storico di acquisizione territoriale nel 2022",
+        "motivazione": "CSIS, 12 ottobre 2023, sezione Defense Dominance, riporta stime di avanzata media pari a 590 metri al giorno nella campagna di Kherson e 7,5 chilometri al giorno in quella di Kharkiv. Il dato confronta due operazioni nel loro complesso: non misura velocità fisica dei carri o efficacia specifica della componente corazzata.",
+        "fonti": [
+          {
+            "nome": "Jones, McCabe e Palmer, CSIS, Seizing the Initiative in Ukraine: Waging War in a Defense Dominant World",
+            "url": "https://www.csis.org/analysis/seizing-initiative-ukraine-waging-war-defense-dominant-world",
+            "data": "2023-10-12"
+          }
+        ]
+      },
+      {
+        "id": "CA-E026",
+        "livello": "confermato",
+        "titolo": "Il ritiro russo dalla riva destra del Dnipro",
+        "motivazione": "CRS, edizione del 14 settembre 2023, passaggio dedicato alla conclusione della campagna di Kherson, documenta il ripiegamento russo del novembre 2022; il quadro cronologico CSIS conferma la riconquista ucraina della città. Il confronto con Kharkiv riguarda le differenti dinamiche storiche delle due operazioni, non il contributo isolato dei carri.",
+        "fonti": [
+          {
+            "nome": "Andrew S. Bowen, Congressional Research Service, Russia’s War in Ukraine: Military and Intelligence Aspects, R47068, ed. 14 settembre 2023",
+            "url": "https://www.everycrsreport.com/files/2023-09-14_R47068_67e2d7cc937b02c44b855e09331513dc0ea52bbb.pdf",
+            "data": "2023-09-14"
+          },
+          {
+            "nome": "CSIS, Land Domain Lessons from Russia-Ukraine, quadro cronologico",
+            "url": "https://www.csis.org/analysis/land-domain-lessons-russia-ukraine-conflict-focus"
+          }
+        ]
+      }
+    ]
+  }
+}
