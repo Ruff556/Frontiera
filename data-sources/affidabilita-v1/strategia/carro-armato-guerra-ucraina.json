@@ -879,6 +879,422 @@
             "data": "2024-07-18"
           }
         ]
+      },
+      {
+        "id": "CA-E054",
+        "livello": "confermato",
+        "titolo": "Le perdite materiali russe documentate nelle prime settimane di Avdiivka",
+        "motivazione": "L'indagine pubblicata il 23 ottobre 2023 documenta 109 mezzi nel conteggio visuale, in prevalenza corazzati. I casi a confidenza bassa o media sono esclusi; le immagini non consentono di stabilire tutte le perdite effettive o la sorte definitiva di ogni mezzo. La formulazione «almeno» rispecchia il limite inferiore.",
+        "fonti": [
+          {
+            "nome": "Frontelligence Insight, Avdiivka: Russian Losses from October 10th to October 20th, apertura e definizione del campione",
+            "url": "https://frontelligence.substack.com/p/avdiivka-russian-losses-from-october",
+            "data": "2023-10-23"
+          }
+        ]
+      },
+      {
+        "id": "CA-E055",
+        "livello": "confermato",
+        "titolo": "La trasformazione della battaglia di Avdiivka nell'autunno 2023",
+        "motivazione": "La ricostruzione di Kofman e il rapporto retrospettivo ISW descrivono il mutamento delle forme di combattimento osservato durante la battaglia; il secondo ne colloca l'accentuazione nel novembre 2023. Si tratta di una tendenza prevalente, con persistenza degli impieghi meccanizzati.",
+        "fonti": [
+          {
+            "nome": "Michael Kofman, Assessing Russian Military Adaptation in 2023, Carnegie, Postscript: The Russian Offensive in Avdiivka",
+            "url": "https://carnegieendowment.org/research/2024/10/assessing-russian-military-adaptation-in-2023",
+            "data": "2024-10-08"
+          },
+          {
+            "nome": "ISW e AEI CTP, Russia has Failed to Break Ukraine, 2025, p. 6",
+            "url": "https://understandingwar.org/wp-content/uploads/2025/04/Russia20has20Failed20to20Break20Ukraine20PDF.pdf#page=6"
+          }
+        ]
+      },
+      {
+        "id": "CA-E056",
+        "livello": "confermato",
+        "titolo": "La continuità d'impiego della 47ª brigata nel 2023",
+        "motivazione": "Kofman identifica la partecipazione della formazione alla difesa di Avdiivka dopo l'esperienza dell'offensiva estiva; la cronaca del novembre 2023 documenta i mezzi di provenienza occidentale menzionati. Le fonti supportano la transizione fra le due campagne, senza misurare il contributo individuale dei sistemi.",
+        "fonti": [
+          {
+            "nome": "Michael Kofman, Assessing Russian Military Adaptation in 2023, Carnegie, Postscript: The Russian Offensive in Avdiivka",
+            "url": "https://carnegieendowment.org/research/2024/10/assessing-russian-military-adaptation-in-2023",
+            "data": "2024-10-08"
+          },
+          {
+            "nome": "Militarnyi, Bradley IFVs and Leopard 2 Tanks Deployed to Defend Avdiivka",
+            "url": "https://militarnyi.com/en/news/bradley-ifvs-and-leopard-2-tanks-deployed-to-defend-avdiivka/",
+            "data": "2023-11-19"
+          }
+        ]
+      },
+      {
+        "id": "CA-E057",
+        "livello": "confermato",
+        "titolo": "Il logoramento della difesa di Avdiivka",
+        "motivazione": "Kofman documenta la concomitanza del logoramento del personale, della scarsità delle munizioni e della pressione aerea nella fase conclusiva della battaglia. OSW colloca la crisi di munizioni e avvicendamento nel quadro delle difficoltà generali ucraine. La relazione è storica e multifattoriale.",
+        "fonti": [
+          {
+            "nome": "Michael Kofman, Assessing Russian Military Adaptation in 2023, Carnegie, Postscript: The Russian Offensive in Avdiivka",
+            "url": "https://carnegieendowment.org/research/2024/10/assessing-russian-military-adaptation-in-2023",
+            "data": "2024-10-08"
+          },
+          {
+            "nome": "OSW, Defence and Determination. Ukraine during the Third Year of the Russian Invasion, ottobre 2024, pp. 11–14",
+            "url": "https://www.osw.waw.pl/sites/default/files/OSW%20REPORT_Defence%20and%20determination.%20Ukraine%20during%20the%20third%20year%20of%20the%20Russian%20invasion-www.pdf",
+            "data": "2024-10-29"
+          }
+        ]
+      },
+      {
+        "id": "CA-E058",
+        "livello": "confermato",
+        "titolo": "La decisione ucraina di ritirarsi da Avdiivka",
+        "motivazione": "La cronologia è attestata dall'OSW; il resoconto della Presidenza ucraina a Monaco del 17 febbraio documenta le ragioni dichiarate della decisione di ritirarsi, relative alla preservazione del personale e al rischio di accerchiamento.",
+        "fonti": [
+          {
+            "nome": "OSW, Ukrainian forces withdraw from Avdiivka, 20 febbraio",
+            "url": "https://www.osw.waw.pl/en/publikacje/analyses/2024-02-20/ukrainian-forces-withdraw-avdiivka-day-726-war",
+            "data": "2024-02-20"
+          },
+          {
+            "nome": "Presidenza ucraina, President at the Munich Security Conference: Withdrawal from Avdiivka allowed to save lives of Ukrainian warriors",
+            "url": "https://www.president.gov.ua/en/news/vidhid-z-avdiyivki-dav-zmogu-zberegti-zhittya-ukrayinskih-vo-89037",
+            "data": "2024-02-17"
+          }
+        ]
+      },
+      {
+        "id": "CA-E059",
+        "livello": "confermato",
+        "titolo": "L'esito territoriale e la stabilizzazione successiva",
+        "motivazione": "OSW ricostruisce l'esito della battaglia e colloca entro marzo la formazione di nuove posizioni difensive. Il rapporto contemporaneo del 5 marzo documenta la stabilizzazione locale; la conclusione riguarda il periodo indicato, non l'intero sviluppo successivo della guerra.",
+        "fonti": [
+          {
+            "nome": "OSW, Defence and Determination. Ukraine during the Third Year of the Russian Invasion, ottobre 2024, pp. 11–14",
+            "url": "https://www.osw.waw.pl/sites/default/files/OSW%20REPORT_Defence%20and%20determination.%20Ukraine%20during%20the%20third%20year%20of%20the%20Russian%20invasion-www.pdf",
+            "data": "2024-10-29"
+          },
+          {
+            "nome": "OSW, Ukrainian troops stabilise the frontline west of Avdiivka",
+            "url": "https://www.osw.waw.pl/en/publikacje/analyses/2024-03-05/ukrainian-troops-stabilise-frontline-west-avdiivka-day-740-war",
+            "data": "2024-03-05"
+          }
+        ]
+      },
+      {
+        "id": "CA-E060",
+        "livello": "plausibile",
+        "titolo": "La trasformazione delle condizioni informative del combattimento",
+        "motivazione": "RUSI, p. 36, documenta l'estensione delle attività di osservazione nel 2023 su entrambi i lati. Kofman ricostruisce la diffusione dei sistemi non pilotati e il loro inserimento nelle organizzazioni militari. La proposizione finale del testo costituisce una lettura storico-interpretativa di questi fenomeni.",
+        "fonti": [
+          {
+            "nome": "Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons from Ukraine’s Offensive Operations, 2022–23, §IV, p. 36",
+            "url": "https://static.rusi.org/lessons-learned-ukraine-offensive-2022-23.pdf#page=39",
+            "data": "2024-07-18"
+          },
+          {
+            "nome": "Michael Kofman, Assessing Russian Military Adaptation in 2023, Carnegie, Postscript: The Russian Offensive in Avdiivka",
+            "url": "https://carnegieendowment.org/research/2024/10/assessing-russian-military-adaptation-in-2023",
+            "data": "2024-10-08"
+          }
+        ]
+      },
+      {
+        "id": "CA-E061",
+        "livello": "plausibile",
+        "titolo": "La contrazione della scala di molti impieghi terrestri",
+        "motivazione": "Kofman e Lee discutono le trasformazioni osservate nella campagna ucraina del 2023, mentre Kofman ricostruisce il successivo caso russo di Avdiivka. Il nesso generale proposto è compatibile con entrambi i casi; la documentazione non consente di isolare il peso delle singole cause.",
+        "fonti": [
+          {
+            "nome": "Michael Kofman, Assessing Russian Military Adaptation in 2023, Carnegie, Postscript: The Russian Offensive in Avdiivka",
+            "url": "https://carnegieendowment.org/research/2024/10/assessing-russian-military-adaptation-in-2023",
+            "data": "2024-10-08"
+          },
+          {
+            "nome": "Michael Kofman e Rob Lee, Perseverance and Adaptation: Ukraine’s Counteroffensive at Three Months, settembre 2023",
+            "url": "https://warontherocks.com/perseverance-and-adaptation-ukraines-counteroffensive-at-three-months/"
+          }
+        ]
+      },
+      {
+        "id": "CA-E062",
+        "livello": "confermato",
+        "titolo": "L'esperienza accumulata dalla 47ª brigata",
+        "motivazione": "OSW, p. 14, indica espressamente la formazione quale esempio della maturazione successiva delle unità inizialmente preparate in pochi mesi. Il giudizio concerne l'esperienza acquisita dall'organizzazione; non è una misura standardizzata del rendimento individuale degli equipaggi.",
+        "fonti": [
+          {
+            "nome": "OSW, Defence and Determination. Ukraine during the Third Year of the Russian Invasion, ottobre 2024, pp. 11–14",
+            "url": "https://www.osw.waw.pl/sites/default/files/OSW%20REPORT_Defence%20and%20determination.%20Ukraine%20during%20the%20third%20year%20of%20the%20Russian%20invasion-www.pdf",
+            "data": "2024-10-29"
+          }
+        ]
+      },
+      {
+        "id": "CA-E063",
+        "livello": "confermato",
+        "titolo": "Le funzioni documentate dei mezzi occidentali nella difesa",
+        "motivazione": "Le Monde riporta testimonianze contemporanee sugli impieghi dei Bradley, comprese le funzioni di trasporto ed evacuazione. Militarnyi documenta la presenza dei Leopard e dei Bradley e l'osservazione aerea associata alla battaglia. Sono testimonianze individuali e riscontri giornalistici, non un campione rappresentativo delle prestazioni.",
+        "fonti": [
+          {
+            "nome": "Le Monde, War in Ukraine: Tanker blues on the Avdiivka front",
+            "url": "https://www.lemonde.fr/en/international/article/2023/12/31/war-in-ukraine-tanker-blues-on-the-avdiivka-front_6389424_4.html",
+            "data": "2023-12-31"
+          },
+          {
+            "nome": "Militarnyi, Bradley IFVs and Leopard 2 Tanks Deployed to Defend Avdiivka",
+            "url": "https://militarnyi.com/en/news/bradley-ifvs-and-leopard-2-tanks-deployed-to-defend-avdiivka/",
+            "data": "2023-11-19"
+          }
+        ]
+      },
+      {
+        "id": "CA-E064",
+        "livello": "plausibile",
+        "titolo": "La persistenza degli impieghi meccanizzati nella primavera 2024",
+        "motivazione": "ISW, 4 aprile, registra episodi di nuova attività meccanizzata fra la fine di marzo e l'inizio di aprile, sulla base dei resoconti disponibili. L'osservazione è circoscritta a singoli settori e non fornisce una serie completa della frequenza nazionale.",
+        "fonti": [
+          {
+            "nome": "ISW e AEI Critical Threats Project, Russian Offensive Campaign Assessment, 4 aprile 2024",
+            "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment_4-8/",
+            "data": "2024-04-04"
+          }
+        ]
+      },
+      {
+        "id": "CA-E065",
+        "livello": "confermato",
+        "titolo": "L'offensiva ucraina di Kursk nell'agosto 2024",
+        "motivazione": "Le analisi OSW e IISS dell'agosto 2024 descrivono l'avvio e i risultati territoriali iniziali dell'offensiva. Sono un caso storico circoscritto, utile a documentare la non uniformità delle trasformazioni della guerra terrestre.",
+        "fonti": [
+          {
+            "nome": "OSW, Ukrainian military action in Kursk oblast",
+            "url": "https://www.osw.waw.pl/en/publikacje/analyses/2024-08-07/ukrainian-military-action-kursk-oblast",
+            "data": "2024-08-07"
+          },
+          {
+            "nome": "IISS, Ukraine’s Kursk offensive: big stakes, big risks for both sides, agosto 2024",
+            "url": "https://www.iiss.org/online-analysis/military-balance/2024/08/ukraines-kursk-offensive-big-stakes-big-risks-for-both-sides"
+          }
+        ]
+      },
+      {
+        "id": "CA-E066",
+        "livello": "confermato",
+        "titolo": "La serie amministrativa ucraina sulle forniture del 2024",
+        "motivazione": "Nel comunicato del 11 dicembre il Ministero distingue le forniture delle diverse categorie e attribuisce alla struttura statale competente le consegne di FPV su sua commissione nei primi undici mesi del 2024. È un rendiconto ufficiale di consegne, distinto da produzione, contratti o effettivi impieghi.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino, MoD has delivered over 1.2 million drones, 11 dicembre 2024",
+            "url": "https://mod.gov.ua/en/news/the-ministry-of-defence-has-delivered-over-1-2-million-drones-to-the-defence-forces-by-the-end-of-december-an-additional-100-000-will-be-provided",
+            "data": "2024-12-11"
+          }
+        ]
+      },
+      {
+        "id": "CA-E067",
+        "livello": "confermato",
+        "titolo": "L'obiettivo industriale russo annunciato nel settembre 2024",
+        "motivazione": "Reuters riporta direttamente le dichiarazioni di Putin del 19 settembre. Il confronto riguarda l'obiettivo di produzione annuale rispetto alle consegne del 2023, categorie e periodi diversamente definiti. L'annuncio non certifica il raggiungimento dell'obiettivo.",
+        "fonti": [
+          {
+            "nome": "Reuters, Putin says Russia is ramping up drone production tenfold",
+            "url": "https://www.reuters.com/world/europe/putin-says-drone-supplies-russian-army-increase-tenfold-2024-2024-09-19/",
+            "data": "2024-09-19"
+          }
+        ]
+      },
+      {
+        "id": "CA-E068",
+        "livello": "confermato",
+        "titolo": "L'estensione dell'osservazione aerea nel 2024",
+        "motivazione": "Il rapporto RUSI, § Reconnaissance: Mass Observation, descrive la diffusione dei sistemi aerei non pilotati in differenti componenti organizzative dei due eserciti. La valutazione è tratta da osservazioni e interviste svolte tra novembre 2024 e gennaio 2025, non da una misurazione uniforme lungo l'intero fronte.",
+        "fonti": [
+          {
+            "nome": "Watling e Reynolds, RUSI, Tactical Developments During the Third Year of the Russo–Ukrainian War, pp. 13–14",
+            "url": "https://static.rusi.org/tactical-developments-third-year-russo-ukrainian-war-february-2205.pdf",
+            "data": "2025-02-14"
+          }
+        ]
+      },
+      {
+        "id": "CA-E069",
+        "livello": "plausibile",
+        "titolo": "Le stime RUSI relative al ruolo degli UAV nel 2024",
+        "motivazione": "Il rapporto riporta le grandezze attribuite agli autori nel testo e le contestualizza nella disponibilità delle altre risorse militari. Sono stime ottenute da osservazioni e interviste in un periodo definito, non un dataset censuario o una misura generalizzabile della prestazione dei singoli sistemi.",
+        "fonti": [
+          {
+            "nome": "Watling e Reynolds, RUSI, Tactical Developments During the Third Year of the Russo–Ukrainian War, pp. 9–10",
+            "url": "https://static.rusi.org/tactical-developments-third-year-russo-ukrainian-war-february-2205.pdf",
+            "data": "2025-02-14"
+          }
+        ]
+      },
+      {
+        "id": "CA-E070",
+        "livello": "plausibile",
+        "titolo": "Contrazione dell'impiego e perdite materiali russe nel 2024",
+        "motivazione": "ISW documenta osservazioni della fine del 2024 sulla contrazione dell'impiego dei corazzati. IISS pubblica le stime annuali ricordate nel testo e documenta il ricorso alle scorte preesistenti. IISS è la fonte delle stime riprese anche da ISW: non sono due conteggi indipendenti.",
+        "fonti": [
+          {
+            "nome": "IISS, Combat losses and manpower challenges underscore the importance of ‘mass’ in Ukraine",
+            "url": "https://www.iiss.org/online-analysis/military-balance/2025/02/combat-losses-and-manpower-challenges-underscore-the-importance-of-mass-in-ukraine/",
+            "data": "2025-02-10"
+          },
+          {
+            "nome": "ISW e AEI Critical Threats Project, Russian Offensive Campaign Assessment, 13 febbraio 2025",
+            "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-february-13-2025/",
+            "data": "2025-02-13"
+          }
+        ]
+      },
+      {
+        "id": "CA-E071",
+        "livello": "plausibile",
+        "titolo": "La riduzione degli impieghi meccanizzati nel 2025",
+        "motivazione": "Il rapporto ISW del 27 luglio basa la propria valutazione della frequenza relativa degli impieghi sui materiali pubblicamente disponibili. La fonte documenta la tendenza osservata, con limiti di copertura e selezione delle evidenze visive.",
+        "fonti": [
+          {
+            "nome": "ISW e AEI Critical Threats Project, Russian Offensive Campaign Assessment, 27 luglio 2025",
+            "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-july-27-2025",
+            "data": "2025-07-27"
+          }
+        ]
+      },
+      {
+        "id": "CA-E072",
+        "livello": "plausibile",
+        "titolo": "Le perdite documentate da Oryx nelle estati 2024 e 2025",
+        "motivazione": "La pubblicazione IStories e la sua tabella di elaborazione supportano esattamente i valori riportati; le riduzioni calcolate sono 69,0% e 69,5%. Il repertorio comprende mezzi documentati come distrutti, danneggiati o catturati. La frequenza d'impiego è una spiegazione plausibile, non quantificabile separatamente da disponibilità, sopravvivenza e copertura delle immagini.",
+        "fonti": [
+          {
+            "nome": "IStories, The Russian Army is Losing Way Less Equipment Now. What’s the Reason?",
+            "url": "https://istories.media/en/stories/2025/09/09/less-equipment-losses/",
+            "data": "2025-09-09"
+          },
+          {
+            "nome": "IStories, visualizzazione dei dati Oryx, confronto delle estati 2022–2025",
+            "url": "https://static.istories.media/iframes/7bc1fbe7fda74009bd23760bd5c50b37/index.html",
+            "data": "2025-09-09"
+          }
+        ]
+      },
+      {
+        "id": "CA-E073",
+        "livello": "plausibile",
+        "titolo": "Episodi di rinnovato impiego meccanizzato nell'autunno 2025",
+        "motivazione": "ISW del 14 ottobre descrive un aumento locale degli episodi osservati, insieme alla persistenza di forme di combattimento già documentate nei mesi precedenti. È una valutazione riferita a un intervallo e a settori specifici, non un'inversione generalizzata della tendenza.",
+        "fonti": [
+          {
+            "nome": "ISW e AEI Critical Threats Project, Russian Offensive Campaign Assessment, 14 ottobre 2025",
+            "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-october-14-2025",
+            "data": "2025-10-14"
+          }
+        ]
+      },
+      {
+        "id": "CA-E074",
+        "livello": "plausibile",
+        "titolo": "La persistenza episodica della manovra corazzata",
+        "motivazione": "L'analisi IISS dell'aprile 2026 descrive il mutamento della frequenza degli impieghi e la persistenza di episodi meccanizzati. Il giudizio è una valutazione qualitativa riferita al periodo dell'analisi, non la dimostrazione di una legge generale.",
+        "fonti": [
+          {
+            "nome": "IISS, Attrition and adaptation: Ukraine’s evolving war effort, aprile 2026",
+            "url": "https://www.iiss.org/online-analysis/military-balance/2026/04/attrition-and-adaptation-ukraines-evolving-war-effort/"
+          }
+        ]
+      },
+      {
+        "id": "CA-E075",
+        "livello": "plausibile",
+        "titolo": "Il resoconto ufficiale ucraino del dicembre 2026",
+        "motivazione": "Il comunicato del 26 dicembre e il successivo riepilogo ministeriale documentano la dichiarazione della parte ucraina circa il recente episodio. Il dato rimane un bilancio di parte, non una verifica indipendente; le due pubblicazioni dipendono dalla medesima fonte originaria. L'inferenza sostenibile è la compresenza di diverse categorie di mezzi.",
+        "fonti": [
+          {
+            "nome": "1º Corpo Azov della Guardia nazionale ucraina, comunicato del 26 dicembre 2026",
+            "url": "https://azov.army/en/news/enemy-assault-ahead-of-christmas-hundreds-of-occupiers-eliminated-and-piles-of-burned-equipment/",
+            "data": "2026-12-26"
+          },
+          {
+            "nome": "Ministero della Difesa ucraino, Christmas ceasefire in Ukraine, riepilogo delle dichiarazioni ufficiali",
+            "url": "https://mod.gov.ua/en/explainers/christmas-ceasefire-ukraine-russian-violations"
+          }
+        ]
+      },
+      {
+        "id": "CA-E076",
+        "livello": "plausibile",
+        "titolo": "Un ulteriore episodio riportato nel dicembre 2026",
+        "motivazione": "Interfax-Ukraine riporta il 24 dicembre le dichiarazioni del comando ucraino e la sua valutazione comparativa rispetto al periodo precedente. Il resoconto stabilisce l'attribuzione della dichiarazione; manca una serie indipendente comparabile che ne verifichi il primato.",
+        "fonti": [
+          {
+            "nome": "Interfax-Ukraine, Ukraine repels largest Russian mechanized push at Orikhiv, aggiornamento del 24 dicembre",
+            "url": "https://en.interfax.com.ua/news/general/1257447.html",
+            "data": "2026-12-24"
+          }
+        ]
+      },
+      {
+        "id": "CA-E077",
+        "livello": "plausibile",
+        "titolo": "La diversificazione dei mezzi terrestri",
+        "motivazione": "Il contributo di McGovern documenta la diffusione storica di piattaforme leggere presso entrambi gli eserciti e propone una lettura qualitativa delle ragioni della trasformazione. Il contributo non quantifica il peso relativo dei fattori industriali e organizzativi.",
+        "fonti": [
+          {
+            "nome": "Darragh McGovern, RUSI, Drones Drive Battlefield Motorcycle Tactical Shift",
+            "url": "https://www.rusi.org/explore-our-research/publications/commentary/drones-drive-battlefield-motorcycle-tactical-shift",
+            "data": "2025-08-21"
+          }
+        ]
+      },
+      {
+        "id": "CA-E078",
+        "livello": "confermato",
+        "titolo": "La presenza di veicoli di derivazione civile",
+        "motivazione": "Due cronache distinte, del 2024 e del 2025, riportano documentazione audiovisiva relativa alla presenza di autoveicoli civili adattati. La rilevazione di casi individuali non consente di stimarne la diffusione complessiva.",
+        "fonti": [
+          {
+            "nome": "Militarnyi, Russian Troops Attempt Assault in Modified Lada Cars",
+            "url": "https://militarnyi.com/en/news/russian-troops-attempt-assault-in-modified-lada-cars/",
+            "data": "2024-10-27"
+          },
+          {
+            "nome": "Reuters, Russian forces roll 'Mad Max'-style into battered Ukrainian city of Pokrovsk, video shows",
+            "url": "https://www.reuters.com/world/europe/moscows-forces-push-south-ukrainian-city-kupiansk-russian-commander-says-2025-11-11/",
+            "data": "2025-11-11"
+          }
+        ]
+      },
+      {
+        "id": "CA-E079",
+        "livello": "plausibile",
+        "titolo": "Pervasività della minaccia e trasformazione della funzione delle piattaforme",
+        "motivazione": "Il contributo RUSI di novembre 2026 discute la relazione fra diffusione dei sistemi non pilotati e ruolo delle altre componenti militari. La distinzione fra efficacia individuale e pervasività della minaccia è una lettura interpretativa delle osservazioni riportate, non una misura generalizzabile.",
+        "fonti": [
+          {
+            "nome": "Jack Watling e Robert Tollast, RUSI, Integrating Tactical UAVs into the Infantry Battalion",
+            "url": "https://www.rusi.org/explore-our-research/publications/research-papers/integrating-tactical-uavs-infantry-battalion",
+            "data": "2026-11-19"
+          }
+        ]
+      },
+      {
+        "id": "CA-E080",
+        "livello": "confermato",
+        "titolo": "La ripresa dell'iniziativa russa ad Avdiivka",
+        "motivazione": "OSW documenta l'avvio della campagna; Kofman, nel Postscript dedicato ad Avdiivka, ricostruisce il recupero della capacità di organizzare operazioni offensive su scala maggiore rispetto al periodo precedente. La frase attribuisce correttamente il giudizio all'autore.",
+        "fonti": [
+          {
+            "nome": "OSW, Battle of Avdiivka. Day 596 of the war",
+            "url": "https://www.osw.waw.pl/en/publikacje/analyses/2023-10-13/battle-avdiivka-day-596-war",
+            "data": "2023-10-13"
+          },
+          {
+            "nome": "Michael Kofman, Assessing Russian Military Adaptation in 2023, Carnegie, Postscript: The Russian Offensive in Avdiivka",
+            "url": "https://carnegieendowment.org/research/2024/10/assessing-russian-military-adaptation-in-2023",
+            "data": "2024-10-08"
+          }
+        ]
       }
     ]
   }
