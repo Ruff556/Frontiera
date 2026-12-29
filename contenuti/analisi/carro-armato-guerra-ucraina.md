@@ -105,6 +105,30 @@ immagini_inline:
     fonte: "https://armyinform.com.ua/2023/08/23/nad-vyzvolenym-selom-robotyne-nashi-voyiny-vstanovyly-derzhavnyj-prapor/"
     licenza: "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/"
     fit: contain
+  t62_museo:
+    file: "/immagini/strategia/carro/t62-museo-kyiv-2006.webp"
+    alt: "Un carro T-62 esposto in un museo di Kyiv."
+    didascalia: "Un T-62 nella collezione museale di Kyiv, 1º ottobre 2006."
+    credito: "Gutsul / Wikimedia Commons (ridimensionamento e conversione WebP)"
+    fonte: "https://commons.wikimedia.org/wiki/File:T62.jpg"
+    licenza: "CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/"
+    fit: contain
+  leopard_protezione:
+    file: "/immagini/strategia/carro/leopard-2a4-ucraina-2025.webp"
+    alt: "Un Leopard 2A4 ucraino fotografato all’aperto."
+    didascalia: "Un Leopard 2A4 ucraino con protezioni aggiuntive, in una fotografia pubblicata il 2 gennaio 2025."
+    credito: "Ruslan Tarasov / ArmyInform (ridimensionamento e conversione WebP)"
+    fonte: "https://commons.wikimedia.org/wiki/File:Leopard_2_UA_ERA_Kontakt-1.jpg"
+    licenza: "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/"
+    fit: contain
+  challenger_protezione:
+    file: "/immagini/strategia/carro/challenger-2-ucraina-2024.webp"
+    alt: "Un Challenger 2 ucraino fotografato all’aperto."
+    didascalia: "Un Challenger 2 ucraino con protezioni aggiuntive, in una fotografia pubblicata il 21 novembre 2024."
+    credito: "Oleksandr Marchenko / ArmyInform (ridimensionamento e conversione WebP)"
+    fonte: "https://commons.wikimedia.org/wiki/File:CR2_82_slatarmor.webp"
+    licenza: "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/"
+    fit: contain
 ---
 Fin dalle prime settimane dell'invasione su vasta scala dell'Ucraina, le forze corazzate hanno occupato un posto di rilievo nelle operazioni militari dei due paesi. Protagoniste delle offensive russe del 2022, così come delle successive controffensive ucraine, queste forze hanno conosciuto, nel corso del conflitto, importanti trasformazioni nelle dimensioni e nelle modalità del loro impiego.
 
@@ -365,7 +389,7 @@ Ulteriori considerazioni possono essere svolte a proposito delle capacità contr
 
 A dare una misura della differenza fra gli ordini di grandezza economici propri di tali sistemi concorrono le stime pubblicate nel dicembre del 2024 dall'ispettorato generale del Dipartimento della Difesa statunitense, che attribuivano ai singoli missili Javelin forniti all'Ucraina un **valore unitario di circa 79.000 dollari**, a fronte di costi di produzione degli FPV ucraini stimati nell'ordine delle **poche centinaia di dollari**. {% affV1 "CA-E085" %} Al di là delle differenti capacità dei sistemi e dei criteri attraverso cui ne vengono determinati i costi, tale divario assume particolare rilevanza in relazione alle possibilità di acquisizione e di reintegrazione delle risorse destinate all'esercizio del fuoco controcarro. Come approfondito nell'articolo dedicato alla genealogia degli FPV, alla realizzazione di queste possibilità ha concorso la disponibilità di componenti di derivazione commerciale, sulla quale si è sviluppata la produzione su larga scala di tali sistemi.
 
-Come osservato nella precedente sezione, alla diffusione degli FPV sul campo ucraino non corrisponde necessariamente una loro elevata efficacia nella distruzione dei mezzi corazzati attraverso i singoli ingaggi. Ciononostante, la **disponibilità materiale** di tali sistemi e la diffusione delle **capacità** attraverso cui ne viene realizzato l'impiego hanno conferito loro un ruolo di crescente importanza nella determinazione delle condizioni operative delle forze terrestri. Nello studio pubblicato nell'ottobre del 2025 dal Royal United Services Institute, Jack Watling riconduceva proprio all'ampiezza delle risorse materiali, umane e organizzative destinate dalle forze ucraine all'impiego degli UAV la costituzione di un'**estesa fascia del campo** nella quale queste potevano **esercitare sistematicamente** le proprie capacità di fuoco attraverso tali sistemi. {% affV1 "CA-E080" %}
+Come osservato nella precedente sezione, alla diffusione degli FPV sul campo ucraino non corrisponde necessariamente una loro elevata efficacia nella distruzione dei mezzi corazzati attraverso i singoli ingaggi. Ciononostante, la **disponibilità materiale** di tali sistemi e la diffusione delle **capacità** attraverso cui ne viene realizzato l'impiego hanno conferito loro un ruolo di crescente importanza nella determinazione delle condizioni operative delle forze terrestri. Nello studio pubblicato nell'ottobre del 2025 dal Royal United Services Institute, Jack Watling riconduceva proprio all'ampiezza delle risorse materiali, umane e organizzative destinate dalle forze ucraine all'impiego degli UAV la costituzione di un'**estesa fascia del campo** nella quale queste potevano **esercitare sistematicamente** le proprie capacità di fuoco attraverso tali sistemi. {% affV1 "CA-E105" %}
 
 Gli effetti di questa trasformazione non si esauriscono nelle perdite materiali direttamente riconducibili all'impiego degli UAV. La stessa possibilità di essere individuate e di divenire oggetto del fuoco avversario condiziona infatti la libertà con cui le forze terrestri possono operare sul campo, **anche in assenza di un effettivo ingaggio.** {% affV1 "CA-E081" %}
 
@@ -382,6 +406,8 @@ Tali trasformazioni interessano tanto la **composizione delle forze corazzate** 
 All'inizio dell'invasione su larga scala, le caratteristiche dei mezzi corazzati dei due eserciti riflettevano in larga misura gli sviluppi intervenuti nei decenni precedenti nella concezione e nell'ammodernamento dei carri armati di origine sovietica. Fra le risorse attraverso le quali veniva perseguito l'incremento delle capacità di protezione di tali mezzi figuravano da tempo i sistemi di **corazzatura reattiva esplosiva** (*Explosive Reactive Armour*, ERA), fra i quali i sistemi appartenenti alla famiglia Kontakt. Già negli ultimi mesi del 2021 erano inoltre osservabili, su alcuni carri armati russi, le prime configurazioni di protezione aggiuntiva costituite da strutture metalliche sopraelevate rispetto alla torretta. {% affV1 "CA-E086" %}
 
 Nel corso del 2022, al progressivo logoramento delle forze corazzate russe si accompagnava il **recupero di mezzi** appartenenti a generazioni precedenti rispetto a quelle su cui si fondavano le capacità delle formazioni inizialmente destinate all'invasione. Già nell'estate dello stesso anno veniva documentato l'impiego dei **T-62**, mentre nel marzo del 2023 il Conflict Intelligence Team individuava il trasferimento dalle riserve russe di mezzi appartenenti alla famiglia dei **T-54 e T-55**, la cui concezione risaliva ai primi anni successivi alla Seconda guerra mondiale. {% affV1 "CA-E087" %}
+
+{% figura immagini_inline.t62_museo, "2/4", "left" %}
 
 Il recupero di mezzi di più remota concezione si collocava nel quadro di un **più ampio processo di ricostituzione** delle risorse corazzate russe. Secondo le stime pubblicate dall'International Institute for Strategic Studies nel febbraio del 2024, nel corso del solo 2023 la Russia aveva provveduto alla riattivazione di un numero di carri armati compreso fra 1.180 e 1.280 unità. A tale processo si accompagnava la **prosecuzione della produzione e dell'ammodernamento di mezzi di più recente concezione**. {% affV1 "CA-E088" %}
 
@@ -401,6 +427,8 @@ Al contrasto di tale minaccia concorrono tanto sistemi protettivi progettati per
 
 Già nel luglio del 2023 veniva documentata l'installazione di elementi di corazzatura reattiva di tipo Kontakt-1 su alcuni dei **Leopard 2A4** in dotazione alle forze ucraine. {% affV1 "CA-E090" %} Nel maggio del 2024 analoghe integrazioni venivano documentate sui **Leopard 1A5DK**, attraverso l'impiego dei sistemi Kontakt-1 e Nizh, e sugli **M1A1 Abrams**, sui quali elementi di corazzatura reattiva di origine sovietica trovavano impiego congiuntamente a quelli del sistema statunitense ARAT-1 (*Abrams Reactive Armor Tile*). {% affV1 "CA-E091" %}
 
+{% figura immagini_inline.leopard_protezione, "2/4", "right" %}
+
 All'integrazione delle capacità di protezione dei mezzi attraverso sistemi di consolidato impiego si accompagnava lo sviluppo di ulteriori configurazioni protettive, destinate a contrastare in particolare la minaccia rappresentata dai sistemi aerei senza equipaggio.
 
 Dalla parte russa, nell'agosto del 2023, in occasione dell'esposizione internazionale Army-2023, venivano presentati carri armati appartenenti alle famiglie T-72, T-80 e T-90 dotati di **gabbie metalliche di protezione**. A meno di due anni dalla comparsa delle prime gabbie sopraelevate rispetto alle torrette di alcuni carri russi, tali soluzioni trovavano così riscontro anche nelle configurazioni dei mezzi proposte dall'industria della difesa russa. {% affV1 "CA-E092" %}
@@ -408,6 +436,8 @@ Dalla parte russa, nell'agosto del 2023, in occasione dell'esposizione internazi
 Un analogo coinvolgimento delle risorse industriali nello sviluppo delle configurazioni protettive dei mezzi era osservabile dalla parte ucraina. Nel maggio del 2024 il gruppo siderurgico Metinvest annunciava l'avvio della **produzione in serie di sistemi di protezione contro gli FPV**, destinati ai carri armati T-64, T-72 e M1 Abrams. Alla data dell'annuncio erano stati realizzati e consegnati alle forze ucraine oltre 25 sistemi protettivi, sette dei quali destinati agli Abrams. Fra gli elementi ai quali il produttore riconduceva lo sviluppo di configurazioni differenti per ciascun modello figurava l'esigenza di accrescerne le capacità di protezione senza comprometterne le altre caratteristiche funzionali. {% affV1 "CA-E093" %}
 
 L'impiego di strutture protettive aggiuntive interessava anche i **Challenger 2** forniti dal Regno Unito, sui quali già nei primi mesi del 2024 venivano documentate protezioni a griglia. {% affV1 "CA-E094" %} La diffusione di tali soluzioni presso le forze corazzate ucraine interessava dunque mezzi appartenenti a differenti generazioni e dotati di caratteristiche protettive originarie anche considerevolmente differenti.
+
+{% figura immagini_inline.challenger_protezione, "2/4", "left" %}
 
 Alle modifiche delle caratteristiche protettive dei mezzi attraverso l'introduzione di ulteriori strutture materiali si accompagnava l'installazione di **apparati di guerra elettronica**, destinati a contrastare l'impiego degli UAV attraverso il disturbo dei loro collegamenti radio. Già nel febbraio del 2025 Watling e Reynolds rilevavano l'ampia diffusione di tali apparati sui veicoli impiegati dai due eserciti nelle aree interessate dai combattimenti. {% affV1 "CA-E098" %}
 

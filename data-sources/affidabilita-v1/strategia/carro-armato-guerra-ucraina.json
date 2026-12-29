@@ -1295,6 +1295,377 @@
             "data": "2024-10-08"
           }
         ]
+      },
+      {
+        "id": "CA-E081",
+        "livello": "plausibile",
+        "titolo": "Osservazione persistente e libertà d'azione",
+        "motivazione": "RUSI e CNAS documentano il mutamento delle condizioni generali del campo legato alla diffusione degli UAV. L'effetto sulle scelte degli utilizzatori anche senza un singolo ingaggio è una sintesi interpretativa, non una misura distinta della probabilità di ingaggio.",
+        "fonti": [
+          {
+            "nome": "Jack Watling e Robert Tollast, RUSI, Integrating Tactical UAVs into the Infantry Battalion",
+            "url": "https://www.rusi.org/explore-our-research/publications/research-papers/integrating-tactical-uavs-infantry-battalion",
+            "data": "2026-11-19"
+          },
+          {
+            "nome": "Stacie Pettyjohn, CNAS, Evolution Not Revolution, conclusioni e introduzione",
+            "url": "https://www.cnas.org/publications/reports/evolution-not-revolution",
+            "data": "2024-02-08"
+          }
+        ]
+      },
+      {
+        "id": "CA-E082",
+        "livello": "confermato",
+        "titolo": "L'estensione delle aree minate nella controffensiva del 2023",
+        "motivazione": "Nel rapporto Stormbreak, p. 15, gli autori documentano il cambiamento della configurazione delle aree minate durante la campagna del 2023 e ne discutono gli effetti sulle operazioni. Il riferimento storico è circoscritto alle osservazioni dello studio.",
+        "fonti": [
+          {
+            "nome": "Jack Watling e Nick Reynolds, RUSI, Stormbreak: Fighting Through Russian Defences in Ukraine’s 2023 Offensive, p. 15",
+            "url": "https://static.rusi.org/Stormbreak-Special-Report-web-final_0.pdf",
+            "data": "2023-09-04"
+          }
+        ]
+      },
+      {
+        "id": "CA-E083",
+        "livello": "plausibile",
+        "titolo": "L'osservazione aerea e il ruolo dell'artiglieria",
+        "motivazione": "Pettyjohn identifica la ricognizione come una funzione centrale dei droni in Ucraina e descrive la relazione fra la diffusione di questi sistemi e le prestazioni dell'artiglieria. La continuità materiale e la trasformazione della funzione costituiscono l'elaborazione interpretativa del testo.",
+        "fonti": [
+          {
+            "nome": "Stacie Pettyjohn, CNAS, Evolution Not Revolution, conclusioni e introduzione",
+            "url": "https://www.cnas.org/publications/reports/evolution-not-revolution",
+            "data": "2024-02-08"
+          }
+        ]
+      },
+      {
+        "id": "CA-E084",
+        "livello": "plausibile",
+        "titolo": "La diffusione dei piccoli UAV e degli FPV",
+        "motivazione": "Il rapporto CNAS ricostruisce la diffusione qualitativa dei sistemi commerciali e degli FPV a perdere e ne colloca il ruolo entro l'evoluzione delle forze terrestri. La documentazione usata dalla ricerca non consente una stima rappresentativa dell'efficacia dei singoli sistemi, né un confronto sperimentale uniforme.",
+        "fonti": [
+          {
+            "nome": "Stacie Pettyjohn, CNAS, Evolution Not Revolution, conclusioni e introduzione",
+            "url": "https://www.cnas.org/publications/reports/evolution-not-revolution",
+            "data": "2024-02-08"
+          }
+        ]
+      },
+      {
+        "id": "CA-E085",
+        "livello": "confermato",
+        "titolo": "Differenti ordini di grandezza economici",
+        "motivazione": "La tabella 1 del DoD OIG (p. 6, dati al 31 maggio 2024) riporta una valutazione contabile unitaria arrotondata correttamente nel testo. Kirkegaard, Bruegel, Policy Brief 10/2025, p. 7, riporta una stima dei costi di produzione degli FPV nel 2025. Le due grandezze hanno perimetri e date differenti; il confronto riguarda esclusivamente gli ordini di grandezza, non un rapporto fra costi per risultato militare.",
+        "fonti": [
+          {
+            "nome": "DoD OIG, DODIG-2025-050, tabella 1, p. 6",
+            "url": "https://media.defense.gov/2024/Dec/11/2003606256/-1/-1/1/DODIG-2025-050_REDACTED%20SECURE.PDF#page=14",
+            "data": "2024-12-11"
+          },
+          {
+            "nome": "Jacob Funk Kirkegaard, Bruegel, Ukraine: European democracy’s affordable arsenal, Policy Brief 10/2025, p. 7, 2025-03",
+            "url": "https://www.bruegel.org/sites/default/files/2025-03/PB%2010%202025.pdf#page=7"
+          }
+        ]
+      },
+      {
+        "id": "CA-E086",
+        "livello": "confermato",
+        "titolo": "Precedenti storici delle protezioni aggiuntive",
+        "motivazione": "La documentazione Bellingcat del 2015 attesta la presenza storica delle corazzature reattive. Newdick ricostruisce la comparsa delle gabbie russe alla fine del 2021 e la loro presenza nelle esposizioni del 2023. Si tratta di attestazioni cronologiche di configurazioni osservate.",
+        "fonti": [
+          {
+            "nome": "Bellingcat, archivio documentario sui mezzi corazzati, 28 maggio 2015",
+            "url": "https://www.bellingcat.com/resources/2015/05/28/tankspotting-how-to-identify-the-t-72b3/",
+            "data": "2015-05-28"
+          },
+          {
+            "nome": "Thomas Newdick, The War Zone, ‘Cope Cages’ Go Mainstream At Russia’s Arms Bazaar",
+            "url": "https://www.twz.com/cope-cages-go-mainstream-at-russias-arms-bazaar",
+            "data": "2023-08-14"
+          }
+        ]
+      },
+      {
+        "id": "CA-E087",
+        "livello": "confermato",
+        "titolo": "Ritorno di mezzi sovietici dalle riserve",
+        "motivazione": "Conflict Intelligence Team, marzo 2023, documenta il trasferimento di mezzi T-54/55 sulla base di immagini e ricorda le attestazioni relative ai T-62 già nell'estate precedente. Il trasferimento dei T-54/55 è distinto dal loro successivo impiego.",
+        "fonti": [
+          {
+            "nome": "Conflict Intelligence Team, From Hibernation to Humiliation? Russia Brings T-54 Tanks Out of Retirement",
+            "url": "https://notes.citeam.org/t-54?s=1",
+            "data": "2023-03-22"
+          }
+        ]
+      },
+      {
+        "id": "CA-E088",
+        "livello": "confermato",
+        "titolo": "Ricostituzione delle risorse corazzate nel 2023",
+        "motivazione": "La valutazione IISS di febbraio 2024, richiamata nel successivo approfondimento di giugno, stima 1.180–1.280 carri provenienti dai depositi nel 2023. È una stima della quota di risorse recuperate, separata dalla produzione ex novo e dagli ammodernamenti.",
+        "fonti": [
+          {
+            "nome": "IISS, Equipment losses in Russia’s war on Ukraine mount, 2024-02",
+            "url": "https://www.iiss.org/online-analysis/military-balance/2024/02/equipment-losses-in-russias-war-on-ukraine-mount/"
+          },
+          {
+            "nome": "IISS, Russian T-90M production: less than meets the eye, 2024-06",
+            "url": "https://www.iiss.org/online-analysis/military-balance/2024/06/russian-t-90m-production-less-than-meets-the-eye/"
+          }
+        ]
+      },
+      {
+        "id": "CA-E089",
+        "livello": "plausibile",
+        "titolo": "La differenziazione storica delle funzioni attribuite ai mezzi",
+        "motivazione": "Il rapporto Ifri, cap. I, distingue il ritorno delle piattaforme più datate dalla trasformazione della loro destinazione. Gli esempi individuali riportati dall'autore provengono anche da cronache e fonti aperte secondarie; non costituiscono una serie rappresentativa.",
+        "fonti": [
+          {
+            "nome": "Léo Péria-Peigné, Ifri, Main Battle Tank: Obsolescence or Renaissance?, cap. I, Russian innovations",
+            "url": "https://www.ifri.org/sites/default/files/2026-02/ifri_peria-peigne_main_battle_tank_2025.pdf",
+            "data": "2025-11-17"
+          }
+        ]
+      },
+      {
+        "id": "CA-E090",
+        "livello": "confermato",
+        "titolo": "Adattamenti osservati sui Leopard 2A4",
+        "motivazione": "La cronaca di Militarnyi del luglio 2023 descrive e attribuisce la documentazione fotografica a mezzi ucraini dotati di protezioni aggiuntive. L'attestazione concerne l'esistenza di singoli esemplari, senza misura di diffusione o risultati prestazionali.",
+        "fonti": [
+          {
+            "nome": "Militarnyi, Ukrainian Leopard 2A4s have been equipped with reactive armor",
+            "url": "https://militarnyi.com/en/news/ukrainian-leopard-2a4s-have-been-equipped-with-reactive-armor/",
+            "data": "2023-07-02"
+          }
+        ]
+      },
+      {
+        "id": "CA-E091",
+        "livello": "plausibile",
+        "titolo": "Adattamenti osservati su Leopard 1 e Abrams",
+        "motivazione": "Le due cronache di maggio 2024 attestano l'introduzione di protezioni aggiuntive su piattaforme occidentali di generazioni differenti. L'identificazione delle singole tipologie da fotografie rimane attribuita agli autori, anche quando l'aspetto esterno non consente una distinzione certa; nessuna valutazione tecnica della configurazione.",
+        "fonti": [
+          {
+            "nome": "Militarnyi, Ukrainian Leopard 1A5DK Tanks Strengthened with Nizh and Kontakt-1 ERA",
+            "url": "https://militarnyi.com/en/news/ukrainian-leopard-1a5dk-tanks-strengthened-with-nizh-and-kontakt-1-era/",
+            "data": "2024-05-19"
+          },
+          {
+            "nome": "Militarnyi, Ukrainian M1A1 Abrams SA-UKR equipped with Kontakt-1 reactive armor",
+            "url": "https://militarnyi.com/en/news/ukrainian-m1a1-abrams-sa-ukr-equipped-with-kontakt-1-reactive-armor/",
+            "data": "2024-05-22"
+          }
+        ]
+      },
+      {
+        "id": "CA-E092",
+        "livello": "confermato",
+        "titolo": "Le protezioni aggiuntive all'esposizione Army-2023",
+        "motivazione": "La cronaca fotografica pubblicata il 14 agosto 2023 attesta la presenza all'esposizione di veicoli delle tre famiglie indicate. È documentata la configurazione espositiva, non un livello di diffusione nelle forze russe.",
+        "fonti": [
+          {
+            "nome": "Thomas Newdick, The War Zone, ‘Cope Cages’ Go Mainstream At Russia’s Arms Bazaar",
+            "url": "https://www.twz.com/cope-cages-go-mainstream-at-russias-arms-bazaar",
+            "data": "2023-08-14"
+          }
+        ]
+      },
+      {
+        "id": "CA-E093",
+        "livello": "confermato",
+        "titolo": "Il coinvolgimento industriale ucraino",
+        "motivazione": "Il comunicato del 24 maggio 2024 dichiara l'avvio della produzione in serie, oltre 25 sistemi realizzati e consegnati, sette per gli Abrams, e descrive gli obiettivi dichiarati dall'impresa. Il dato è una dichiarazione del produttore correttamente attribuita, non un audit indipendente o una misura di efficacia.",
+        "fonti": [
+          {
+            "nome": "Metinvest, Ready for Abrams Tanks: Steel Front Launches Production of Anti-FPV Drone Screens",
+            "url": "https://metinvest.media/en/page/pdhodyat-dlya-tankv-abrams-staleviy-front-rozpochav-vipusk-dlya-zsu-stalevih-ekranv-protid-fpv-dronam",
+            "data": "2024-05-24"
+          }
+        ]
+      },
+      {
+        "id": "CA-E094",
+        "livello": "confermato",
+        "titolo": "Protezioni aggiuntive sui Challenger 2",
+        "motivazione": "Army Recognition del 10 marzo 2024 documenta la presenza di protezioni aggiuntive su Challenger 2 ucraini. Il riferimento stabilisce l'esistenza di casi riportati, senza generalizzazione all'intero parco.",
+        "fonti": [
+          {
+            "nome": "Army Recognition, Ukrainian Soldiers Enhance Protection of British-Donated Challenger 2 Tanks",
+            "url": "https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2024/ukrainian-soldiers-enhance-protection-of-british-donated-challenger-2-tanks-against-russian-threats",
+            "data": "2024-03-10"
+          }
+        ]
+      },
+      {
+        "id": "CA-E095",
+        "livello": "confermato",
+        "titolo": "L'integrazione industriale delle modifiche in Russia",
+        "motivazione": "Il comunicato Rostec di maggio 2025 annuncia consegne di nuove partite di mezzi e menziona protezioni aggiuntive e il rapporto con le esperienze riferite dai reparti. Confermata l'esistenza dell'annuncio attribuito; non risultano una verifica indipendente di ciascuna consegna o misure di efficacia.",
+        "fonti": [
+          {
+            "nome": "Rostec, Uralvagonzavod Delivered the T-90M and T-72B3M Tanks to the Field on the Eve of the Victory Day, 2025-05",
+            "url": "https://www.rostec.ru/en/media/news/uralvagonzavod-delivered-the-t-90m-and-t-72b3m-tanks-to-the-field-on-the-eve-of-the-victory-day/"
+          }
+        ]
+      },
+      {
+        "id": "CA-E096",
+        "livello": "non-verificato",
+        "titolo": "La diffusione delle munizioni di derivazione preesistente",
+        "motivazione": "Il contributo CNAS inquadra storicamente la diffusione degli FPV armati. La verifica documentaria qui svolta riguarda la diffusione generale, non la ricostruzione delle specifiche configurazioni delle munizioni o dei loro meccanismi. L'intero enunciato richiede pertanto una verifica ulteriore oppure una formulazione puramente storica.",
+        "fonti": [
+          {
+            "nome": "Stacie Pettyjohn, CNAS, Evolution Not Revolution, conclusioni e introduzione",
+            "url": "https://www.cnas.org/publications/reports/evolution-not-revolution",
+            "data": "2024-02-08"
+          }
+        ]
+      },
+      {
+        "id": "CA-E097",
+        "livello": "non-verificato",
+        "titolo": "Le categorie delle protezioni aggiuntive",
+        "motivazione": "Le cronache storiche e i comunicati industriali documentano la presenza delle categorie di protezione citate. Il riferimento RAND proposto non identifica una pubblicazione precisa. I documenti consultati consentono di attestare l'adozione e la finalità dichiarata, non di validare nel presente audit il dettaglio tecnico degli effetti descritto nel paragrafo.",
+        "fonti": [
+          {
+            "nome": "Thomas Newdick, The War Zone, ‘Cope Cages’ Go Mainstream At Russia’s Arms Bazaar",
+            "url": "https://www.twz.com/cope-cages-go-mainstream-at-russias-arms-bazaar",
+            "data": "2023-08-14"
+          },
+          {
+            "nome": "Metinvest, Ready for Abrams Tanks: Steel Front Launches Production of Anti-FPV Drone Screens",
+            "url": "https://metinvest.media/en/page/pdhodyat-dlya-tankv-abrams-staleviy-front-rozpochav-vipusk-dlya-zsu-stalevih-ekranv-protid-fpv-dronam",
+            "data": "2024-05-24"
+          }
+        ]
+      },
+      {
+        "id": "CA-E098",
+        "livello": "plausibile",
+        "titolo": "Diffusione dei sistemi di guerra elettronica sui veicoli",
+        "motivazione": "Il rapporto di febbraio 2025, sezione Long-Range Strike, Air Defence and Electronic Protection, documenta la diffusione qualitativa dei dispositivi sui veicoli osservati. Le interviste e il campione di osservazioni non equivalgono a un censimento dei due eserciti.",
+        "fonti": [
+          {
+            "nome": "Jack Watling e Nick Reynolds, RUSI, Tactical Developments During the Third Year of the Russo–Ukrainian War",
+            "url": "https://www.rusi.org/explore-our-research/publications/special-resources/tactical-developments-during-third-year-russo-ukrainian-war",
+            "data": "2025-02-14"
+          }
+        ]
+      },
+      {
+        "id": "CA-E099",
+        "livello": "plausibile",
+        "titolo": "Le configurazioni denominate turtle tanks",
+        "motivazione": "Rogoway pubblicò l'8 aprile 2024 una cronaca basata su immagini relative a un'esperienza russa; Reuters documentò successivamente un caso individuale. L'esistenza storica della configurazione è attestata; l'interpretazione delle conseguenze funzionali resta qualitativa.",
+        "fonti": [
+          {
+            "nome": "Tyler Rogoway, The War Zone, Bizarre ‘Turtle Tank’ Appears In Ukraine With Shell Covering It Nearly Completely",
+            "url": "https://www.twz.com/land/bizarre-turtle-tank-appears-in-ukraine-with-shell-covering-it-nearly-completely",
+            "data": "2024-04-08"
+          },
+          {
+            "nome": "Reuters, Ukraine captures Russian ‘barn’ tank modified against drone threat",
+            "url": "https://www.reuters.com/world/europe/ukraine-captures-russian-barn-tank-modified-against-drone-threat-2024-06-21/",
+            "data": "2024-06-21"
+          }
+        ]
+      },
+      {
+        "id": "CA-E100",
+        "livello": "plausibile",
+        "titolo": "Un caso individuale documentato da Reuters",
+        "motivazione": "Reuters esamina un esemplare catturato nel giugno 2024. La destinazione funzionale del mezzo è riferita dagli interlocutori ucraini dell'agenzia e resta distinta dalla documentazione visiva del veicolo.",
+        "fonti": [
+          {
+            "nome": "Reuters, Ukraine captures Russian ‘barn’ tank modified against drone threat",
+            "url": "https://www.reuters.com/world/europe/ukraine-captures-russian-barn-tank-modified-against-drone-threat-2024-06-21/",
+            "data": "2024-06-21"
+          }
+        ]
+      },
+      {
+        "id": "CA-E101",
+        "livello": "plausibile",
+        "titolo": "La riconversione funzionale di mezzi recuperati",
+        "motivazione": "Ifri, cap. I, sezione Russian innovations, ricostruisce casi di riutilizzo e di riconversione; nota 49, cronaca del settembre 2025. La valutazione sulla scala circoscritta delle sperimentazioni appartiene all'autore e non deriva da un censimento.",
+        "fonti": [
+          {
+            "nome": "Léo Péria-Peigné, Ifri, Main Battle Tank: Obsolescence or Renaissance?, cap. I, Russian innovations",
+            "url": "https://www.ifri.org/sites/default/files/2026-02/ifri_peria-peigne_main_battle_tank_2025.pdf",
+            "data": "2025-11-17"
+          },
+          {
+            "nome": "Reuters, Ukraine captures Russian ‘barn’ tank modified against drone threat",
+            "url": "https://www.reuters.com/world/europe/ukraine-captures-russian-barn-tank-modified-against-drone-threat-2024-06-21/",
+            "data": "2024-06-21"
+          }
+        ]
+      },
+      {
+        "id": "CA-E102",
+        "livello": "plausibile",
+        "titolo": "Le valutazioni degli equipaggi sulla conservazione delle funzioni",
+        "motivazione": "Nella sezione Armour and Protected Mobility Watling riporta valutazioni qualitative ucraine sulla relazione fra protezione e altre caratteristiche dei mezzi. Il giudizio riguarda gli interlocutori e i casi studiati; non è una dimostrazione di superiorità o una prescrizione progettuale.",
+        "fonti": [
+          {
+            "nome": "Jack Watling, RUSI, Emergent Approaches to Combined Arms Manoeuvre in Ukraine",
+            "url": "https://www.rusi.org/explore-our-research/publications/insights-papers/emergent-approaches-combined-arms-manoeuvre-ukraine",
+            "data": "2025-10-23"
+          }
+        ]
+      },
+      {
+        "id": "CA-E103",
+        "livello": "plausibile",
+        "titolo": "Specializzazione funzionale e compromessi fra caratteristiche",
+        "motivazione": "Il sommario editoriale di Mosser (RUSI Journal, 9 marzo 2026) conferma l'argomento generale della specializzazione per funzioni. Il testo completo non è stato verificato; l'attribuzione dell'esempio specifico all'autore resta da controllare. La lettura proposta trova un precedente nei casi storici discussi da Ifri.",
+        "fonti": [
+          {
+            "nome": "Josiah Mosser, RUSI Journal, Principles of Modern Tank Design, abstract",
+            "url": "https://www.rusi.org/explore-our-research/publications/rusi-journal/principles-modern-tank-design",
+            "data": "2026-03-09"
+          },
+          {
+            "nome": "Léo Péria-Peigné, Ifri, Main Battle Tank: Obsolescence or Renaissance?, cap. I, Russian innovations",
+            "url": "https://www.ifri.org/sites/default/files/2026-02/ifri_peria-peigne_main_battle_tank_2025.pdf",
+            "data": "2025-11-17"
+          }
+        ]
+      },
+      {
+        "id": "CA-E104",
+        "livello": "plausibile",
+        "titolo": "La diffusione delle configurazioni soprannominate hedgehog armor",
+        "motivazione": "Le cronache fotografiche RFE/RL del dicembre 2025 e gennaio 2026 documentano l'esistenza e la diffusione qualitativa osservata di queste configurazioni. Le testimonianze sulle conseguenze meccaniche e protettive non costituiscono dati indipendenti di prestazione.",
+        "fonti": [
+          {
+            "nome": "Amos Chapple, RFE/RL, Hedgehogs In The Fog",
+            "url": "https://www.rferl.org/amp/russia-ukraine-invasion-hedgehog-armor-fpv-drone-evolution-war/33614379.html",
+            "data": "2025-12-05"
+          },
+          {
+            "nome": "Amos Chapple, RFE/RL, New Photos Show Evolution Of ‘Hedgehog Armor’ In Ukraine",
+            "url": "https://www.rferl.org/a/ukraine-russia-invasion-hedgehog-armor-photos/33660328.html",
+            "data": "2026-01-26"
+          }
+        ]
+      },
+      {
+        "id": "CA-E105",
+        "livello": "plausibile",
+        "titolo": "La crescente pervasività delle capacità aeree senza equipaggio",
+        "motivazione": "Watling, nel quadro delle trasformazioni del 2024–2025, ricostruisce la crescita delle risorse e delle infrastrutture organizzative dedicate agli UAV e il conseguente mutamento delle condizioni del campo. L'ampiezza descritta è una valutazione osservativa riferita al periodo trattato, non una grandezza costante o uniformemente misurata.",
+        "fonti": [
+          {
+            "nome": "Jack Watling, RUSI, Emergent Approaches to Combined Arms Manoeuvre in Ukraine",
+            "url": "https://www.rusi.org/explore-our-research/publications/insights-papers/emergent-approaches-combined-arms-manoeuvre-ukraine",
+            "data": "2025-10-23"
+          }
+        ]
       }
     ]
   }
