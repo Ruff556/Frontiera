@@ -129,6 +129,22 @@ immagini_inline:
     fonte: "https://commons.wikimedia.org/wiki/File:CR2_82_slatarmor.webp"
     licenza: "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/"
     fit: contain
+  turtle_catturato:
+    file: "/immagini/strategia/carro/turtle-catturato-2024.webp"
+    alt: "Militari ucraini davanti a un carro russo catturato, dalla caratteristica sagoma avvolgente."
+    didascalia: "Un turtle tank russo catturato dalle forze ucraine, in una fotografia pubblicata il 17 giugno 2024."
+    credito: "ArmyInform (ridimensionamento e conversione WebP)"
+    fonte: "https://commons.wikimedia.org/wiki/File:Ukrainian_soldiers_captured_Russian_%22turtle%22_tank.jpg"
+    licenza: "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/"
+    fit: contain
+  leopard1_addestramento:
+    file: "/immagini/strategia/carro/leopard-1a5-addestramento-2023.webp"
+    alt: "Due Leopard 1A5 ucraini durante l’addestramento."
+    didascalia: "Due Leopard 1A5 ucraini durante l’addestramento, in una fotografia pubblicata il 21 settembre 2023."
+    credito: "ArmyInform (ridimensionamento e conversione WebP)"
+    fonte: "https://commons.wikimedia.org/wiki/File:UA_Leopard_1A5_02.jpg"
+    licenza: "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/"
+    fit: contain
 ---
 Fin dalle prime settimane dell'invasione su vasta scala dell'Ucraina, le forze corazzate hanno occupato un posto di rilievo nelle operazioni militari dei due paesi. Protagoniste delle offensive russe del 2022, così come delle successive controffensive ucraine, queste forze hanno conosciuto, nel corso del conflitto, importanti trasformazioni nelle dimensioni e nelle modalità del loro impiego.
 
@@ -453,6 +469,8 @@ Nell'aprile del 2024 veniva documentata, presso le forze russe, la comparsa dei 
 
 Nel giugno dello stesso anno Reuters documentava uno di tali mezzi, realizzato a partire da un T-62 e catturato dalle forze ucraine, sul quale alle estese protezioni metalliche si accompagnava la presenza di apparati di guerra elettronica. Secondo le testimonianze raccolte dall'agenzia, il mezzo trovava impiego presso le forze russe principalmente nell'esercizio di funzioni di trasporto del personale e delle risorse materiali destinate alle operazioni. {% affV1 "CA-E100" %}
 
+{% figura immagini_inline.turtle_catturato, "2/4", "right" %}
+
 Particolare interesse assume, in relazione alle configurazioni realizzate dalle forze russe, la valutazione delle stesse da parte delle formazioni corazzate ucraine. Nello studio pubblicato nell'ottobre del 2025 dal Royal United Services Institute, Jack Watling rilevava il **giudizio fortemente negativo** espresso dalle forze ucraine in merito alle limitazioni funzionali dei *turtle tanks* e l'importanza da queste attribuita alla **conservazione delle possibilità di movimento della torretta** e, più in generale, delle caratteristiche di **mobilità** dei mezzi, anche nel quadro dello sviluppo di ulteriori capacità protettive. {% affV1 "CA-E102" %}
 
 In uno studio pubblicato nel marzo del 2026 sul *RUSI Journal*, Josiah Mosser considerava invece le configurazioni dei *turtle tanks* russi nel quadro della ricerca di mezzi destinati all'esercizio di specifiche funzioni, riconoscendo loro maggiori capacità di sopravvivenza rispetto ai carri russi non sottoposti a tali modifiche, pur a fronte delle importanti limitazioni delle caratteristiche funzionali dei mezzi. {% affV1 "CA-E103" %}
@@ -461,7 +479,7 @@ Il riconoscimento di una possibile utilità di tali configurazioni non esaurisce
 
 Il processo di trasformazione delle configurazioni protettive dei mezzi proseguiva intanto presso entrambi gli eserciti. Nell'**autunno del 2025** veniva documentata la diffusione di ulteriori strutture protettive caratterizzate dalla presenza di fasci di filamenti metallici ricavati da cavi d'acciaio, il cui aspetto irto conferiva a tali configurazioni la denominazione di **hedgehog armor**. Ancora nei primi mesi del 2026 Radio Free Europe/Radio Liberty documentava l'evoluzione di queste protezioni e raccoglieva testimonianze relative alla capacità di alcuni dei mezzi così equipaggiati di resistere a **decine di ingaggi** attraverso FPV. Alle testimonianze relative alle loro capacità protettive si accompagnavano tuttavia quelle riguardanti le **difficoltà di natura meccanica associate all'incremento della massa** dei mezzi. {% affV1 "CA-E104" %}
 
-La capacità di resistere a numerosi ingaggi attraverso FPV non costituisce, d'altra parte, una caratteristica esclusiva dei mezzi sottoposti a trasformazioni così radicali. Nel gennaio del 2025 veniva documentato attraverso materiale audiovisivo il caso di un Leopard 1A5 ucraino dotato di protezioni aggiuntive, sottoposto a ripetuti ingaggi prima della sua immobilizzazione. {% affV1 "CA-E105" %} Nello studio precedentemente richiamato, Watling documentava inoltre il caso di un plotone ucraino che impiegava da oltre un anno quattro carri armati di produzione russa, i quali, pur essendo secondo gli equipaggi ripetutamente colpiti nel corso delle operazioni, si mantenevano in buone condizioni attraverso la periodica sostituzione delle protezioni. {% affV1 "CA-E102" %} Ancora nel novembre del 2026 ArmyInform riportava la testimonianza di un membro dell'equipaggio di un Leopard 2A6 della 21ª brigata meccanizzata, secondo il quale il mezzo, pur avendo subito dodici impatti da armi di diversa tipologia e riportato importanti danni, era riuscito a fare ritorno autonomamente. {% affV1 "CA-E106" %}
+La capacità di resistere a numerosi ingaggi attraverso FPV non costituisce, d'altra parte, una caratteristica esclusiva dei mezzi sottoposti a trasformazioni così radicali. Nel gennaio del 2025 veniva documentato attraverso materiale audiovisivo il caso di un Leopard 1A5 ucraino dotato di protezioni aggiuntive, sottoposto a ripetuti ingaggi prima della sua immobilizzazione. {% affV1 "CA-E120" %} Nello studio precedentemente richiamato, Watling documentava inoltre il caso di un plotone ucraino che impiegava da oltre un anno quattro carri armati di produzione russa, i quali, pur essendo secondo gli equipaggi ripetutamente colpiti nel corso delle operazioni, si mantenevano in buone condizioni attraverso la periodica sostituzione delle protezioni. {% affV1 "CA-E121" %} Ancora nel novembre del 2026 ArmyInform riportava la testimonianza di un membro dell'equipaggio di un Leopard 2A6 della 21ª brigata meccanizzata, secondo il quale il mezzo, pur avendo subito dodici impatti da armi di diversa tipologia e riportato importanti danni, era riuscito a fare ritorno autonomamente. {% affV1 "CA-E106" %}
 
 Pur non consentendo di stabilire la superiorità di determinate configurazioni protettive rispetto ad altre, tali testimonianze contribuiscono a circoscrivere i termini nei quali valutarne l'efficacia. La capacità di resistere agli ingaggi costituisce infatti soltanto una delle caratteristiche rilevanti nella valutazione della sopravvivenza di un mezzo sul campo, alla quale concorrono anche la conservazione delle sue capacità funzionali e le possibilità di recupero e riparazione dello stesso.
 
@@ -504,7 +522,7 @@ Se la guerra in Ucraina appare oggi caratterizzata dalla difficoltà di sviluppa
 
 Nelle condizioni nelle quali trovano espressione le operazioni terrestri nella fase più recente della guerra in Ucraina, una parte considerevole della trasformazione dell'impiego dei carri armati interessa la **scala delle formazioni** attraverso le quali questi concorrono alle operazioni e le funzioni loro attribuite.
 
-Nello studio pubblicato nell'ottobre del 2025 dal RUSI, Watling rilevava come, pur a fronte delle enormi difficoltà connesse all'impiego delle grandi formazioni corazzate, i comandanti delle brigate ucraine **continuassero ad attribuire notevole importanza alla disponibilità di tali mezzi**. In particolare, nell'impiego di formazioni corazzate di dimensioni contenute, Watling riconosceva il carattere indispensabile del contributo fornito attraverso la loro potenza di fuoco alle operazioni condotte dalla fanteria. {% affV1 "CA-E102" %}
+Nello studio pubblicato nell'ottobre del 2025 dal RUSI, Watling rilevava come, pur a fronte delle enormi difficoltà connesse all'impiego delle grandi formazioni corazzate, i comandanti delle brigate ucraine **continuassero ad attribuire notevole importanza alla disponibilità di tali mezzi**. In particolare, nell'impiego di formazioni corazzate di dimensioni contenute, Watling riconosceva il carattere indispensabile del contributo fornito attraverso la loro potenza di fuoco alle operazioni condotte dalla fanteria. {% affV1 "CA-E122" %}
 
 Una trasformazione analoga delle funzioni attribuite ai carri è osservabile presso le forze russe. Ancora nel dicembre del 2026, in uno studio pubblicato dall'Adapt Institute, Matej Bazovský individuava nelle funzioni di **supporto di fuoco** uno dei principali ambiti d'impiego dei carri armati russi, rilevando tanto il loro contributo alle operazioni offensive condotte dalla fanteria attraverso il **fuoco diretto** quanto il loro impiego attraverso il **fuoco indiretto**. A tali funzioni continuavano ad accompagnarsi, con minore frequenza, gli impieghi dei carri nel quadro di operazioni volte alla **rottura delle difese** ucraine. {% affV1 "CA-E112" %}
 
@@ -522,6 +540,8 @@ Nel settembre del 2026, in un reportage pubblicato dalla testata ucraina Frontli
 
 In significativo contrasto con tale testimonianza si pongono le esperienze documentate ancora nel dicembre dello stesso anno presso la 5ª brigata meccanizzata pesante ucraina. In un articolo pubblicato il 6 dicembre su Euromaidan Press, David Axe rilevava infatti la **persistenza dell'impiego offensivo** dei carri Leopard 1A5 della brigata. {% affV1 "CA-E117" %} In relazione a tale esperienza assume particolare interesse la valutazione espressa nel corso dello stesso anno dal Ministero della Difesa ucraino in merito al Leopard 1A5, alla cui **mobilità**, **relativa facilità di manutenzione** e considerevole **potenza di fuoco** veniva attribuito un valore di pregio, proprio nel quadro delle operazioni caratteristiche di una guerra di posizione. {% affV1 "CA-E113" %}
 
+{% figura immagini_inline.leopard1_addestramento, "2/4", "left" %}
+
 La compresenza di esperienze tanto differenti testimonia come la trasformazione dell'impiego dei carri armati non si identifichi con la sostituzione di un precedente modello d'impiego attraverso un nuovo modello comune alle formazioni impegnate nel conflitto. Piuttosto, alla considerevole contrazione di alcune delle forme d'impiego precedentemente osservabili si accompagna una pluralità di esperienze attraverso le quali le forze terrestri **continuano a ricercare possibilità di esercizio delle capacità dei mezzi corazzati**.
 
 ### Un ruolo residuo?
@@ -534,7 +554,7 @@ La testimonianza interessa uno degli elementi centrali nella valutazione del ruo
 
 D'altra parte, nelle considerazioni conclusive dello studio pubblicato nel novembre del 2025 dall'Ifri, Péria-Peigné rilevava come nessun altro sistema fosse ancora in grado di assumere la pluralità delle funzioni esercitate dai carri armati. {% affV1 "CA-E119" %} Se il contributo fornito da alcuni dei carri impiegati nel conflitto poteva trovare espressione attraverso sistemi d'artiglieria dedicati, non altrettanto poteva dirsi dell'intero contributo fornito dalle forze corazzate alle operazioni terrestri.
 
-Un ulteriore elemento rilevante nella valutazione di tale contributo è costituito dalla **disponibilità operativa dei mezzi**. Nello studio precedentemente richiamato, Watling rilevava come all'apprezzamento espresso dagli equipaggi ucraini nei confronti delle capacità di sopravvivenza dei carri di produzione occidentale si accompagnassero le difficoltà riscontrate dai comandanti nel mantenerne elevata la disponibilità, in relazione alle difficoltà di recupero e riparazione dei mezzi danneggiati nel corso delle operazioni. {% affV1 "CA-E102" %}
+Un ulteriore elemento rilevante nella valutazione di tale contributo è costituito dalla **disponibilità operativa dei mezzi**. Nello studio precedentemente richiamato, Watling rilevava come all'apprezzamento espresso dagli equipaggi ucraini nei confronti delle capacità di sopravvivenza dei carri di produzione occidentale si accompagnassero le difficoltà riscontrate dai comandanti nel mantenerne elevata la disponibilità, in relazione alle difficoltà di recupero e riparazione dei mezzi danneggiati nel corso delle operazioni. {% affV1 "CA-E123" %}
 
 Il valore delle capacità espresse dal singolo carro deve pertanto essere considerato anche in relazione alle possibilità di esercizio di tali capacità nel corso della guerra. Alle elevate capacità di un mezzo può infatti corrispondere un contributo complessivo alle operazioni assai più contenuto, laddove al suo impiego si accompagnino prolungati periodi di indisponibilità.
 

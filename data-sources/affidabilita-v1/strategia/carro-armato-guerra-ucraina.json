@@ -1622,7 +1622,7 @@
         "id": "CA-E103",
         "livello": "plausibile",
         "titolo": "Specializzazione funzionale e compromessi fra caratteristiche",
-        "motivazione": "Il sommario editoriale di Mosser (RUSI Journal, 9 marzo 2026) conferma l'argomento generale della specializzazione per funzioni. Il testo completo non è stato verificato; l'attribuzione dell'esempio specifico all'autore resta da controllare. La lettura proposta trova un precedente nei casi storici discussi da Ifri.",
+        "motivazione": "Il sommario editoriale di Mosser (RUSI Journal, 9 marzo 2026) conferma l'argomento generale della specializzazione per funzioni. Il testo completo non è stato verificato: l'attribuzione dell'esempio specifico e il confronto di sopravvivenza richiedono riscontro. Ifri documenta la diversificazione delle configurazioni storicamente osservate, senza fornire un confronto controllato delle prestazioni.",
         "fonti": [
           {
             "nome": "Josiah Mosser, RUSI Journal, Principles of Modern Tank Design, abstract",
@@ -1659,6 +1659,243 @@
         "livello": "plausibile",
         "titolo": "La crescente pervasività delle capacità aeree senza equipaggio",
         "motivazione": "Watling, nel quadro delle trasformazioni del 2024–2025, ricostruisce la crescita delle risorse e delle infrastrutture organizzative dedicate agli UAV e il conseguente mutamento delle condizioni del campo. L'ampiezza descritta è una valutazione osservativa riferita al periodo trattato, non una grandezza costante o uniformemente misurata.",
+        "fonti": [
+          {
+            "nome": "Jack Watling, RUSI, Emergent Approaches to Combined Arms Manoeuvre in Ukraine",
+            "url": "https://www.rusi.org/explore-our-research/publications/insights-papers/emergent-approaches-combined-arms-manoeuvre-ukraine",
+            "data": "2025-10-23"
+          }
+        ]
+      },
+      {
+        "id": "CA-E106",
+        "livello": "non-verificato",
+        "titolo": "Testimonianza di equipaggio pubblicata da ArmyInform",
+        "motivazione": "ArmyInform pubblica il 23 novembre 2026 una raccolta di testimonianze sul materiale tedesco. La singola narrazione è di fonte militare e non è stata verificata indipendentemente; non consente una valutazione documentaria delle prestazioni protettive. Per una formulazione circoscritta, limitarsi all'esistenza di testimonianze di equipaggio.",
+        "fonti": [
+          {
+            "nome": "ArmyInform, From IRIS-T to Leopard: why Ukrainian troops trust German weapons",
+            "url": "https://armyinform.com.ua/en/2026/11/23/from-iris-t-to-leopard-why-ukrainian-troops-trust-german-weapons/",
+            "data": "2026-11-23"
+          }
+        ]
+      },
+      {
+        "id": "CA-E107",
+        "livello": "plausibile",
+        "titolo": "Il reportage sulle attività delle officine militari",
+        "motivazione": "Le Monde ha pubblicato un reportage sulle attività di manutenzione e trasformazione dei veicoli presso officine ucraine. La versione francese è datata 22 dicembre, quella inglese 23 dicembre. Il resoconto attesta le attività descritte, non un confronto controllato dell'efficacia delle configurazioni; eventuali giudizi di superiorità protettiva non sono verificati.",
+        "fonti": [
+          {
+            "nome": "Emmanuel Grynszpan, Le Monde, Inside the workshops where Ukraine’s army turns armored vehicles into drone-resistant 'hedgehogs'",
+            "url": "https://www.lemonde.fr/en/international/article/2026/12/23/war-in-ukraine-inside-the-workshops-where-the-ukrainian-army-turns-its-armored-vehicles-into-drone-resistant-hedgehogs_6810790_4.html",
+            "data": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "id": "CA-E108",
+        "livello": "confermato",
+        "titolo": "Il progetto iniziale dell'invasione nella ricostruzione RUSI",
+        "motivazione": "RUSI, novembre 2022, esamina la centralità attribuita alla rapidità del conseguimento degli obiettivi e l'esito negativo della campagna iniziale. È una ricostruzione storica attribuita agli autori, in parte fondata su materiali non pubblici dello Stato maggiore ucraino.",
+        "fonti": [
+          {
+            "nome": "Zabrodskyi, Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons in Conventional Warfighting",
+            "url": "https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf",
+            "data": "2022-11-30"
+          }
+        ]
+      },
+      {
+        "id": "CA-E109",
+        "livello": "confermato",
+        "titolo": "Kursk quale eccezione rispetto alle dinamiche precedenti",
+        "motivazione": "L'analisi IISS dell'agosto 2024 considera l'offensiva ucraina nel Kursk un'eccezione rispetto alle tendenze osservabili nel conflitto, insieme alla precedente campagna di Kharkiv. Il significato della comparazione è storico, non una previsione sulla possibilità di ripetere quegli esiti.",
+        "fonti": [
+          {
+            "nome": "IISS, Ukraine’s Kursk offensive: big stakes, big risks for both sides",
+            "url": "https://www.iiss.org/online-analysis/military-balance/2024/08/ukraines-kursk-offensive-big-stakes-big-risks-for-both-sides",
+            "data": "2024-08-22"
+          }
+        ]
+      },
+      {
+        "id": "CA-E110",
+        "livello": "confermato",
+        "titolo": "Il bilancio ISW delle operazioni russe della primavera–estate 2026",
+        "motivazione": "Il bilancio ISW del 1º settembre 2026 rileva esplicitamente il mancato conseguimento di una manovra su scala operativa. È la valutazione dell'istituto relativa alla campagna considerata, non una conclusione universale sulla guerra.",
+        "fonti": [
+          {
+            "nome": "ISW, Russian Offensive Campaign Assessment, September 1, 2026",
+            "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-september-1-2026/",
+            "data": "2026-09-01"
+          }
+        ]
+      },
+      {
+        "id": "CA-E111",
+        "livello": "confermato",
+        "titolo": "Il bilancio ISW del dicembre 2026",
+        "motivazione": "ISW, 7 dicembre, attribuisce alle forze ucraine il recupero di alcuni elementi limitati della manovra meccanizzata, qualificando la portata del risultato al livello tattico. Si documenta la valutazione attribuita all'istituto, non una misurazione autonoma o una previsione.",
+        "fonti": [
+          {
+            "nome": "ISW, Russian Offensive Campaign Assessment, December 7, 2026",
+            "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-7-2026/",
+            "data": "2026-12-07"
+          }
+        ]
+      },
+      {
+        "id": "CA-E112",
+        "livello": "plausibile",
+        "titolo": "La trasformazione funzionale nella lettura dell'Adapt Institute",
+        "motivazione": "L'analisi dell'Adapt Institute del 2 dicembre ricostruisce qualitativamente la diversificazione delle funzioni della componente corazzata russa. Il rapporto relativo tra le funzioni non è misurato da una serie omogenea; la proposizione conserva il carattere attribuito di una valutazione specialistica.",
+        "fonti": [
+          {
+            "nome": "Matej Bazovský, Adapt Institute, Robotisation of the Russian tank forces",
+            "url": "https://www.adaptinstitute.org/russian-robotic-tanks/02/12/2026/",
+            "data": "2026-12-02"
+          }
+        ]
+      },
+      {
+        "id": "CA-E113",
+        "livello": "confermato",
+        "titolo": "La valutazione ministeriale ucraina sul Leopard 1",
+        "motivazione": "Il comunicato del ministero ucraino del 13 maggio 2026 contiene un giudizio qualitativo sul ruolo del sistema e sulle sue caratteristiche generali nel quadro della guerra di posizione. Il documento attesta il punto di vista ministeriale, non una verifica comparativa di prestazioni.",
+        "fonti": [
+          {
+            "nome": "Ministero della Difesa ucraino, From Marder to IRIS-T: German weapons Ukraine has received since the start of the full-scale invasion",
+            "url": "https://mod.gov.ua/en/news/from-marder-to-iris-t-german-weapons-ukraine-has-received-since-the-start-of-the-full-scale-invasion",
+            "data": "2026-05-13"
+          }
+        ]
+      },
+      {
+        "id": "CA-E114",
+        "livello": "confermato",
+        "titolo": "La diversificazione storica degli impieghi ucraini prima del 2022",
+        "motivazione": "Ifri, p. 21, ricostruisce il precedente del Donbas 2014–2022, collocandolo nel contesto delle carenze di artiglieria, e la successiva formalizzazione nelle attività formative. RUSI, novembre 2022, p. 17, attesta la diversificazione preesistente. L'evidenza è storica e non certifica l'efficacia dell'impiego.",
+        "fonti": [
+          {
+            "nome": "Léo Péria-Peigné, Ifri, Main Battle Tank: Obsolescence or Renaissance?, p. 21",
+            "url": "https://www.ifri.org/sites/default/files/2026-02/ifri_peria-peigne_main_battle_tank_2025.pdf",
+            "data": "2025-11-17"
+          },
+          {
+            "nome": "Zabrodskyi, Watling, Danylyuk e Reynolds, RUSI, Preliminary Lessons in Conventional Warfighting",
+            "url": "https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf",
+            "data": "2022-11-30"
+          }
+        ]
+      },
+      {
+        "id": "CA-E115",
+        "livello": "confermato",
+        "titolo": "La trasformazione istituzionale delle brigate carri",
+        "motivazione": "La pagina istituzionale Tank Troops delle Forze terrestri ucraine attribuisce al periodo 2024–2025 la riorganizzazione delle brigate carri in brigate meccanizzate pesanti, con maggiore rilievo della componente di fanteria. È una descrizione del mutamento organizzativo; non attesta la disponibilità effettiva dei singoli reparti.",
+        "fonti": [
+          {
+            "nome": "Forze terrestri ucraine, Tank Troops, Branches of Forces, consultato il 30 dicembre 2026",
+            "url": "https://landforces.mil.gov.ua/en/about/ground-forces/tank-troops/"
+          }
+        ]
+      },
+      {
+        "id": "CA-E116",
+        "livello": "plausibile",
+        "titolo": "Una testimonianza giornalistica sulla contrazione degli impieghi",
+        "motivazione": "Frontliner pubblica una testimonianza individuale relativa alla riduzione degli impieghi corazzati. Non costituisce una serie nazionale né una verifica autonoma dell'effettiva disponibilità delle formazioni. Per conservare il significato comparativo, si suggerisce una formulazione generale attribuita senza indicazioni sulla situazione operativa delle singole unità.",
+        "fonti": [
+          {
+            "nome": "Frontliner, Where have armored vehicles gone from the line of contact?",
+            "url": "https://frontliner.ua/en/where-have-armored-vehicles-gone-from-the-line-of-contact/"
+          }
+        ]
+      },
+      {
+        "id": "CA-E117",
+        "livello": "plausibile",
+        "titolo": "Persistenza di impieghi corazzati nelle testimonianze giornalistiche",
+        "motivazione": "Il contributo di David Axe del 6 dicembre descrive la persistenza di impieghi corazzati in casi circoscritti. È una ricostruzione giornalistica, non un censimento né una verifica della disponibilità o dell'efficacia di una specifica formazione.",
+        "fonti": [
+          {
+            "nome": "David Axe, Euromaidan Press, Ukraine’s 5th Brigade still believes tanks should be tanks",
+            "url": "https://euromaidanpress.com/2026/12/06/5th-heavy-mechanized-brigade/",
+            "data": "2026-12-06"
+          }
+        ]
+      },
+      {
+        "id": "CA-E118",
+        "livello": "confermato",
+        "titolo": "Un giudizio individuale riportato da Reuters",
+        "motivazione": "Reuters, 24 febbraio 2026, riporta la valutazione individuale di un comandante in merito al ridimensionamento delle forze corazzate. L'indicatore qualifica l'attribuzione della testimonianza, non valida la proposta né la generalizza alle forze ucraine.",
+        "fonti": [
+          {
+            "nome": "Reuters, Drones dominate Ukraine battlefield four years into fighting",
+            "url": "https://www.reuters.com/business/aerospace-defense/drones-dominate-ukraine-battlefield-four-years-into-fighting-2026-02-24/",
+            "data": "2026-02-24"
+          }
+        ]
+      },
+      {
+        "id": "CA-E119",
+        "livello": "confermato",
+        "titolo": "La valutazione di Ifri sulla pluralità delle funzioni",
+        "motivazione": "Nelle conclusioni del rapporto Ifri l'autore esprime esplicitamente il giudizio che nessun altro sistema assuma ancora la pluralità delle funzioni dei carri. È la valutazione analitica dell'autore, non un confronto sistematico tra tutte le alternative.",
+        "fonti": [
+          {
+            "nome": "Léo Péria-Peigné, Ifri, Main Battle Tank: Obsolescence or Renaissance?, conclusioni",
+            "url": "https://www.ifri.org/sites/default/files/2026-02/ifri_peria-peigne_main_battle_tank_2025.pdf",
+            "data": "2025-11-17"
+          }
+        ]
+      },
+      {
+        "id": "CA-E120",
+        "livello": "plausibile",
+        "titolo": "Il caso documentato dalla cronaca audiovisiva del gennaio 2025",
+        "motivazione": "Thomas Newdick riferisce il 24 gennaio 2025 dell'episodio discusso da Militarnyi a partire da un montaggio di immagini russe. La fonte attesta la pubblicazione del caso; lo stesso articolo segnala l'incertezza sull'identità del veicolo nell'intera sequenza. Non si può ricavare una misura di prestazione protettiva o una successione definitivamente accertata degli eventi.",
+        "fonti": [
+          {
+            "nome": "Thomas Newdick, The War Zone, resoconto sul Leopard 1 del gennaio 2025",
+            "url": "https://www.twz.com/land/ukrainian-leopard-1-tank-survived-a-dozen-drone-strikes-report",
+            "data": "2025-01-24"
+          }
+        ]
+      },
+      {
+        "id": "CA-E121",
+        "livello": "non-verificato",
+        "titolo": "Una testimonianza individuale sulla continuità d'impiego",
+        "motivazione": "Il rapporto RUSI è stato identificato, ma i dettagli di prestazione protettiva e la relativa attribuzione causale non sono stati sottoposti a verifica indipendente. Il caso non sostiene una misura generale delle capacità protettive. Si raccomanda di limitare il passaggio a considerazioni generali sulla continuità d'impiego e manutenzione.",
+        "fonti": [
+          {
+            "nome": "Jack Watling, RUSI, Emergent Approaches to Combined Arms Manoeuvre in Ukraine",
+            "url": "https://www.rusi.org/explore-our-research/publications/insights-papers/emergent-approaches-combined-arms-manoeuvre-ukraine",
+            "data": "2025-10-23"
+          }
+        ]
+      },
+      {
+        "id": "CA-E122",
+        "livello": "confermato",
+        "titolo": "Il valore attribuito alla componente corazzata dai comandanti intervistati",
+        "motivazione": "Watling, sezione Armour and Protected Mobility, p. 16, riferisce esplicitamente il persistente apprezzamento dei comandanti per l'utilità delle forze corazzate. È una valutazione circoscritta alle testimonianze raccolte e non dimostra l'indispensabilità generale delle unità.",
+        "fonti": [
+          {
+            "nome": "Jack Watling, RUSI, Emergent Approaches to Combined Arms Manoeuvre in Ukraine",
+            "url": "https://www.rusi.org/explore-our-research/publications/insights-papers/emergent-approaches-combined-arms-manoeuvre-ukraine",
+            "data": "2025-10-23"
+          }
+        ]
+      },
+      {
+        "id": "CA-E123",
+        "livello": "plausibile",
+        "titolo": "Manutenzione e disponibilità nel quadro della valutazione RUSI",
+        "motivazione": "Il rapporto di Watling discute il rapporto tra capacità dei mezzi, difficoltà manutentive e disponibilità nel tempo. La ricostruzione è qualitativa e circoscritta all'esperienza osservata; non confronta statisticamente l'efficienza delle diverse flotte.",
         "fonti": [
           {
             "nome": "Jack Watling, RUSI, Emergent Approaches to Combined Arms Manoeuvre in Ukraine",
